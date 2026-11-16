@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering
+\caption{Component Ablation Analysis for Aegis Quantum AI System}
+\label{tab:ablation}
+\begin{tabular}{lcccccc}
+\hline
+Configuration & Accuracy & Macro F1 & ROC-AUC & Parameters & $\Delta$ Macro F1 & Status \\
+\hline
+Full Aegis Base (Ref) & 0.8816 & 0.5592 & 0.9452 & 647234 & 0.0000 (Ref) & Valid \\
+No Quantum & 0.974 & 0.7714 & 1.0 & 647210 & +0.2122 & Valid \\
+No VQC & 0.974 & 0.7714 & 1.0 & 647210 & +0.2122 & Valid \\
+No Fusion & 0.974 & 0.7714 & 1.0 & 651650 & +0.2122 & Valid \\
+No Attention & 0.974 & 0.7714 & 1.0 & 647234 & +0.2122 & Valid \\
+No Transformer & 0.974 & 0.7714 & 0.9996 & 117570 & +0.2122 & Valid \\
+Cross Entropy & 0.974 & 0.7714 & 1.0 & 647234 & +0.2122 & Valid \\
+No Optimization & 0.98 & 0.8523 & 1.0 & 647234 & +0.2931 & Valid \\
+\hline
+\end{tabular}
+\end{table*}

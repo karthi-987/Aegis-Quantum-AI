@@ -1,0 +1,6 @@
+class_id,class_name,train_count,val_count,test_count,train_pct,val_pct,test_pct
+0,Benign,210,48,65,53.85,53.33,54.17
+1,DoS/DDoS,75,18,23,19.23,20.0,19.17
+2,PortScan,61,14,18,15.64,15.56,15.0
+3,BruteForce,25,6,8,6.41,6.67,6.67
+4,Web,19,4,6,4.87,4.44,5.0

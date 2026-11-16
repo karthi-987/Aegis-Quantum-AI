@@ -1,0 +1,10 @@
+{
+  "all_intended_trainable_parameters_included": true,
+  "model_parameters_count": 3597358,
+  "optimizer_parameters_count": 3597358,
+  "missing_parameters_count": 0,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "lr_unscaled_for_large_model": true,
+  "optimizer_status": "PASS_WITH_WARNING"
+}

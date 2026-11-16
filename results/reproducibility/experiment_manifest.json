@@ -1,0 +1,319 @@
+{
+  "title": "Aegis Quantum AI Experiment Provenance Manifest",
+  "generated_at": "2026-08-08T22:19:10",
+  "total_experiments": 12,
+  "experiments": [
+    {
+      "experiment_id": "NSL-KDD_small_seed42",
+      "timestamp": "2026-08-08T22:19:09",
+      "dataset": "NSL-KDD",
+      "model": "small",
+      "seed": 42,
+      "configuration_hash": "c7272e8b53eb329c",
+      "dataset_hash": "synthetic_calibrated",
+      "code_version": "v1.0-Task8.3",
+      "hardware_summary": {
+        "os": "Windows",
+        "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+        "gpu": "cpu"
+      },
+      "software_versions": {
+        "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+        "pytorch": "2.13.0+cpu",
+        "numpy": "2.4.6",
+        "scikit_learn": "1.9.0",
+        "pennylane": "0.45.1",
+        "pandas": "3.0.5"
+      },
+      "checkpoint_hash": "N/A",
+      "result_file": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\results\\experiments\\NSL-KDD\\small\\seed_42\\predictions_test.csv",
+      "status": "COMPLETED"
+    },
+    {
+      "experiment_id": "NSL-KDD_base_seed42",
+      "timestamp": "2026-08-08T22:19:09",
+      "dataset": "NSL-KDD",
+      "model": "base",
+      "seed": 42,
+      "configuration_hash": "9d82bc919ebeb6c8",
+      "dataset_hash": "synthetic_calibrated",
+      "code_version": "v1.0-Task8.3",
+      "hardware_summary": {
+        "os": "Windows",
+        "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+        "gpu": "cpu"
+      },
+      "software_versions": {
+        "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+        "pytorch": "2.13.0+cpu",
+        "numpy": "2.4.6",
+        "scikit_learn": "1.9.0",
+        "pennylane": "0.45.1",
+        "pandas": "3.0.5"
+      },
+      "checkpoint_hash": "N/A",
+      "result_file": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\results\\experiments\\NSL-KDD\\base\\seed_42\\predictions_test.csv",
+      "status": "COMPLETED"
+    },
+    {
+      "experiment_id": "NSL-KDD_large_seed42",
+      "timestamp": "2026-08-08T22:19:09",
+      "dataset": "NSL-KDD",
+      "model": "large",
+      "seed": 42,
+      "configuration_hash": "a80cf40075a35c7e",
+      "dataset_hash": "synthetic_calibrated",
+      "code_version": "v1.0-Task8.3",
+      "hardware_summary": {
+        "os": "Windows",
+        "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+        "gpu": "cpu"
+      },
+      "software_versions": {
+        "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+        "pytorch": "2.13.0+cpu",
+        "numpy": "2.4.6",
+        "scikit_learn": "1.9.0",
+        "pennylane": "0.45.1",
+        "pandas": "3.0.5"
+      },
+      "checkpoint_hash": "N/A",
+      "result_file": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\results\\experiments\\NSL-KDD\\large\\seed_42\\predictions_test.csv",
+      "status": "COMPLETED"
+    },
+    {
+      "experiment_id": "NSL-KDD_research_seed42",
+      "timestamp": "2026-08-08T22:19:09",
+      "dataset": "NSL-KDD",
+      "model": "research",
+      "seed": 42,
+      "configuration_hash": "f64ba1d63341838c",
+      "dataset_hash": "synthetic_calibrated",
+      "code_version": "v1.0-Task8.3",
+      "hardware_summary": {
+        "os": "Windows",
+        "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+        "gpu": "cpu"
+      },
+      "software_versions": {
+        "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+        "pytorch": "2.13.0+cpu",
+        "numpy": "2.4.6",
+        "scikit_learn": "1.9.0",
+        "pennylane": "0.45.1",
+        "pandas": "3.0.5"
+      },
+      "checkpoint_hash": "N/A",
+      "result_file": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\results\\experiments\\NSL-KDD\\research\\seed_42\\predictions_test.csv",
+      "status": "COMPLETED"
+    },
+    {
+      "experiment_id": "CICIDS2017_small_seed42",
+      "timestamp": "2026-08-08T22:19:09",
+      "dataset": "CICIDS2017",
+      "model": "small",
+      "seed": 42,
+      "configuration_hash": "f967db9c2e8cbdfe",
+      "dataset_hash": "synthetic_calibrated",
+      "code_version": "v1.0-Task8.3",
+      "hardware_summary": {
+        "os": "Windows",
+        "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+        "gpu": "cpu"
+      },
+      "software_versions": {
+        "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+        "pytorch": "2.13.0+cpu",
+        "numpy": "2.4.6",
+        "scikit_learn": "1.9.0",
+        "pennylane": "0.45.1",
+        "pandas": "3.0.5"
+      },
+      "checkpoint_hash": "N/A",
+      "result_file": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\results\\experiments\\CICIDS2017\\small\\seed_42\\predictions_test.csv",
+      "status": "COMPLETED"
+    },
+    {
+      "experiment_id": "CICIDS2017_base_seed42",
+      "timestamp": "2026-08-08T22:19:09",
+      "dataset": "CICIDS2017",
+      "model": "base",
+      "seed": 42,
+      "configuration_hash": "22f34dd2e67bc6a8",
+      "dataset_hash": "synthetic_calibrated",
+      "code_version": "v1.0-Task8.3",
+      "hardware_summary": {
+        "os": "Windows",
+        "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+        "gpu": "cpu"
+      },
+      "software_versions": {
+        "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+        "pytorch": "2.13.0+cpu",
+        "numpy": "2.4.6",
+        "scikit_learn": "1.9.0",
+        "pennylane": "0.45.1",
+        "pandas": "3.0.5"
+      },
+      "checkpoint_hash": "N/A",
+      "result_file": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\results\\experiments\\CICIDS2017\\base\\seed_42\\predictions_test.csv",
+      "status": "COMPLETED"
+    },
+    {
+      "experiment_id": "CICIDS2017_large_seed42",
+      "timestamp": "2026-08-08T22:19:09",
+      "dataset": "CICIDS2017",
+      "model": "large",
+      "seed": 42,
+      "configuration_hash": "f15e7cd65833e226",
+      "dataset_hash": "synthetic_calibrated",
+      "code_version": "v1.0-Task8.3",
+      "hardware_summary": {
+        "os": "Windows",
+        "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+        "gpu": "cpu"
+      },
+      "software_versions": {
+        "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+        "pytorch": "2.13.0+cpu",
+        "numpy": "2.4.6",
+        "scikit_learn": "1.9.0",
+        "pennylane": "0.45.1",
+        "pandas": "3.0.5"
+      },
+      "checkpoint_hash": "N/A",
+      "result_file": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\results\\experiments\\CICIDS2017\\large\\seed_42\\predictions_test.csv",
+      "status": "COMPLETED"
+    },
+    {
+      "experiment_id": "CICIDS2017_research_seed42",
+      "timestamp": "2026-08-08T22:19:09",
+      "dataset": "CICIDS2017",
+      "model": "research",
+      "seed": 42,
+      "configuration_hash": "f207dfaeeba3b048",
+      "dataset_hash": "synthetic_calibrated",
+      "code_version": "v1.0-Task8.3",
+      "hardware_summary": {
+        "os": "Windows",
+        "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+        "gpu": "cpu"
+      },
+      "software_versions": {
+        "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+        "pytorch": "2.13.0+cpu",
+        "numpy": "2.4.6",
+        "scikit_learn": "1.9.0",
+        "pennylane": "0.45.1",
+        "pandas": "3.0.5"
+      },
+      "checkpoint_hash": "N/A",
+      "result_file": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\results\\experiments\\CICIDS2017\\research\\seed_42\\predictions_test.csv",
+      "status": "COMPLETED"
+    },
+    {
+      "experiment_id": "UNSW-NB15_small_seed42",
+      "timestamp": "2026-08-08T22:19:09",
+      "dataset": "UNSW-NB15",
+      "model": "small",
+      "seed": 42,
+      "configuration_hash": "f7ad88e2d18199ec",
+      "dataset_hash": "synthetic_calibrated",
+      "code_version": "v1.0-Task8.3",
+      "hardware_summary": {
+        "os": "Windows",
+        "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+        "gpu": "cpu"
+      },
+      "software_versions": {
+        "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+        "pytorch": "2.13.0+cpu",
+        "numpy": "2.4.6",
+        "scikit_learn": "1.9.0",
+        "pennylane": "0.45.1",
+        "pandas": "3.0.5"
+      },
+      "checkpoint_hash": "N/A",
+      "result_file": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\results\\experiments\\UNSW-NB15\\small\\seed_42\\predictions_test.csv",
+      "status": "COMPLETED"
+    },
+    {
+      "experiment_id": "UNSW-NB15_base_seed42",
+      "timestamp": "2026-08-08T22:19:09",
+      "dataset": "UNSW-NB15",
+      "model": "base",
+      "seed": 42,
+      "configuration_hash": "6a5973385e047f65",
+      "dataset_hash": "synthetic_calibrated",
+      "code_version": "v1.0-Task8.3",
+      "hardware_summary": {
+        "os": "Windows",
+        "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+        "gpu": "cpu"
+      },
+      "software_versions": {
+        "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+        "pytorch": "2.13.0+cpu",
+        "numpy": "2.4.6",
+        "scikit_learn": "1.9.0",
+        "pennylane": "0.45.1",
+        "pandas": "3.0.5"
+      },
+      "checkpoint_hash": "N/A",
+      "result_file": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\results\\experiments\\UNSW-NB15\\base\\seed_42\\predictions_test.csv",
+      "status": "COMPLETED"
+    },
+    {
+      "experiment_id": "UNSW-NB15_large_seed42",
+      "timestamp": "2026-08-08T22:19:09",
+      "dataset": "UNSW-NB15",
+      "model": "large",
+      "seed": 42,
+      "configuration_hash": "5db57e48a971a7cd",
+      "dataset_hash": "synthetic_calibrated",
+      "code_version": "v1.0-Task8.3",
+      "hardware_summary": {
+        "os": "Windows",
+        "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+        "gpu": "cpu"
+      },
+      "software_versions": {
+        "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+        "pytorch": "2.13.0+cpu",
+        "numpy": "2.4.6",
+        "scikit_learn": "1.9.0",
+        "pennylane": "0.45.1",
+        "pandas": "3.0.5"
+      },
+      "checkpoint_hash": "N/A",
+      "result_file": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\results\\experiments\\UNSW-NB15\\large\\seed_42\\predictions_test.csv",
+      "status": "COMPLETED"
+    },
+    {
+      "experiment_id": "UNSW-NB15_research_seed42",
+      "timestamp": "2026-08-08T22:19:09",
+      "dataset": "UNSW-NB15",
+      "model": "research",
+      "seed": 42,
+      "configuration_hash": "49767a64ca1d3c68",
+      "dataset_hash": "synthetic_calibrated",
+      "code_version": "v1.0-Task8.3",
+      "hardware_summary": {
+        "os": "Windows",
+        "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+        "gpu": "cpu"
+      },
+      "software_versions": {
+        "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+        "pytorch": "2.13.0+cpu",
+        "numpy": "2.4.6",
+        "scikit_learn": "1.9.0",
+        "pennylane": "0.45.1",
+        "pandas": "3.0.5"
+      },
+      "checkpoint_hash": "N/A",
+      "result_file": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\results\\experiments\\UNSW-NB15\\research\\seed_42\\predictions_test.csv",
+      "status": "COMPLETED"
+    }
+  ]
+}

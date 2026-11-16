@@ -1,0 +1,10 @@
+{
+  "train_val_overlap_count": 0,
+  "train_test_overlap_count": 0,
+  "val_test_overlap_count": 0,
+  "train_test_overlap_pct": 0.0,
+  "scaler_fit_on_train_only": true,
+  "encoder_fit_on_train_only": true,
+  "test_labels_used_in_training": false,
+  "leakage_verdict": "PASS"
+}

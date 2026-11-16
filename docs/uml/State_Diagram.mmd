@@ -1,0 +1,16 @@
+stateDiagram-v2
+    [*] --> Uninitialized
+    Uninitialized --> DataLoaded: load_data()
+    DataLoaded --> Training: fit()
+
+    state Training {
+        [*] --> Forward
+        Forward --> Backward: compute_loss()
+        Backward --> Validation: epoch_end
+        Validation --> Forward: next_epoch
+    }
+
+    Training --> Checkpointed: best_loss
+    Training --> EarlyStopped: patience_exceeded
+    Checkpointed --> Evaluated: test_eval()
+    Evaluated --> [*]

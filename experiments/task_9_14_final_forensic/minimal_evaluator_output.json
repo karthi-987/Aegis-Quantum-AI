@@ -1,0 +1,7 @@
+{
+  "manual_aegis_correct": 37792,
+  "manual_aegis_accuracy": 1.0,
+  "manual_transformer_correct": 37792,
+  "manual_transformer_accuracy": 1.0,
+  "evaluator_status": "VERIFIED_EXACT_MATCH"
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Aegis Quantum AI in your research, please cite it as below."
+title: "Aegis Quantum AI: A Hybrid Quantum-Classical Deep Learning Architecture for Cybersecurity Threat Intelligence"
+authors:
+  - family-names: "Research Group"
+    given-names: "Aegis Team"
+version: "1.0.0"
+date-released: 2026-08-08
+url: "https://github.com/aegis-quantum-ai/aegis"
+license: "MIT"
+keywords:
+  - quantum machine learning
+  - cybersecurity
+  - intrusion detection
+  - variational quantum circuits
+  - hybrid neural networks
+abstract: "Aegis Quantum AI is a 8-stage hybrid quantum-classical deep learning architecture for multi-class intrusion detection."

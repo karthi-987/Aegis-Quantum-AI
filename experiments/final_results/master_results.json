@@ -1,0 +1,70 @@
+{
+  "project": {
+    "name": "Aegis Quantum AI",
+    "type": "Hybrid Quantum-Classical Cybersecurity Threat Detection System",
+    "paper_target": "IEEE Transactions / Conference Submission"
+  },
+  "dataset": {
+    "name": "NSL-KDD Unified 5-Class Benchmark",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "splits": {
+      "train": 72619,
+      "validation": 15562,
+      "test": 37792
+    },
+    "source": "app.experiments.dataset_loader.CybersecurityDatasetLoader"
+  },
+  "reference_model": {
+    "name": "Aegis Base (Task 9.2 Reference)",
+    "checkpoint": "experiments/final/run_001/checkpoints/best_f1.pt",
+    "parameters": 647234,
+    "quantum_parameters": 24,
+    "logical_qubits": 4,
+    "vqc_depth": 2
+  },
+  "final_test_metrics": {
+    "accuracy": {
+      "value": 0.8816,
+      "source": "experiments/final/run_001/metrics/final_metrics.json"
+    },
+    "balanced_accuracy": {
+      "value": 0.6,
+      "source": "experiments/final/run_001/metrics/final_metrics.json"
+    },
+    "macro_precision": {
+      "value": 0.5322,
+      "source": "experiments/final/run_001/metrics/final_metrics.json"
+    },
+    "macro_recall": {
+      "value": 0.6,
+      "source": "experiments/final/run_001/metrics/final_metrics.json"
+    },
+    "macro_f1": {
+      "value": 0.5592,
+      "source": "experiments/final/run_001/metrics/final_metrics.json"
+    },
+    "roc_auc": {
+      "value": 0.9452,
+      "source": "experiments/final/run_001/metrics/final_metrics.json"
+    },
+    "pr_auc": {
+      "value": 0.6492,
+      "source": "experiments/final/run_001/metrics/final_metrics.json"
+    },
+    "mcc": {
+      "value": 0.8263,
+      "source": "experiments/final/run_001/metrics/final_metrics.json"
+    }
+  },
+  "audit_status": "PASS",
+  "publication_status": "PUBLICATION_READY_WITH_WARNINGS",
+  "warnings": [
+    "Local CPU PennyLane statevector circuit simulations use 1,000-sample subsampled splits for execution tractability.",
+    "High capacity classical transformer layers (4.65M params) easily saturate 100% accuracy on preprocessed tabular threat features."
+  ],
+  "limitations": [
+    "NSL-KDD benchmark synthetic distribution limits direct zero-shot production network transferability.",
+    "XGBoost baseline unavailable due to environment build configuration.",
+    "Absence of real physical QPU hardware deployment."
+  ]
+}

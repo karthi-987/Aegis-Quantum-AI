@@ -1,0 +1,54 @@
+{
+    "timestamp": "2026-08-04T16:07:01.396818+00:00",
+    "summary": {
+        "history": {
+            "train_loss": [
+                1.0615,
+                1.0439
+            ],
+            "val_loss": [
+                1.0993,
+                1.1038
+            ],
+            "train_acc": [
+                0.2,
+                0.2667
+            ],
+            "val_acc": [
+                0.1333,
+                0.0667
+            ],
+            "learning_rate": [
+                0.0015996959971844046,
+                0.00015996959971844048
+            ]
+        },
+        "best_val_loss": 1.0993,
+        "total_epochs": 2,
+        "total_elapsed_sec": 1.68,
+        "stopped_early": false,
+        "evaluation_summary": {
+            "accuracy": 0.3333,
+            "balanced_accuracy": 0.4167,
+            "precision_macro": 0.3667,
+            "precision_micro": 0.3333,
+            "precision_weighted": 0.2556,
+            "recall_macro": 0.4167,
+            "recall_micro": 0.3333,
+            "recall_weighted": 0.3333,
+            "f1_macro": 0.3723,
+            "f1_micro": 0.3333,
+            "f1_weighted": 0.2697,
+            "matthews_correlation_coefficient": 0.1749,
+            "cohen_kappa": 0.1477,
+            "top3_accuracy": 0.7333,
+            "top5_accuracy": 1.0
+        },
+        "evaluation_report_paths": {
+            "evaluation_report_json": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_160658_082A\\reports\\evaluation\\evaluation_report.json",
+            "metrics_json": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_160658_082A\\reports\\evaluation\\metrics.json",
+            "classification_report_txt": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_160658_082A\\reports\\evaluation\\classification_report.txt",
+            "evaluation_summary_csv": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_160658_082A\\reports\\evaluation\\evaluation_summary.csv"
+        }
+    }
+}

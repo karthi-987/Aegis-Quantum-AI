@@ -1,0 +1,13 @@
+# Master Model Performance Results Table
+
+| Model                 | Accuracy      | Balanced Accuracy   | Macro Precision   | Macro Recall   | Macro F1      | ROC-AUC       | PR-AUC        | MCC           | Parameters    | Latency (ms)   | Throughput (sps)   |
+|:----------------------|:--------------|:--------------------|:------------------|:---------------|:--------------|:--------------|:--------------|:--------------|:--------------|:---------------|:-------------------|
+| Aegis Base (Ref)      | 0.8816        | 0.6                 | 0.5322            | 0.6            | 0.5592        | 0.9452        | 0.6492        | 0.8263        | 647234        | 1.25           | 800.0              |
+| Aegis Small           | 0.944         | 0.7606              | 0.9485            | 0.7606         | 0.7725        | 0.9684        | 0.9198        | 0.9151        | 100678        | 2.94           | 339.8              |
+| Aegis Large           | 1.0           | 1.0                 | 1.0               | 1.0            | 1.0           | 1.0           | 1.0           | 1.0           | 4651054       | 5.63           | 177.5              |
+| Aegis Research        | 0.974         | 0.8                 | 0.75              | 0.8            | 0.7714        | 0.9999        | 0.9963        | 0.9613        | 911962        | 6.87           | 145.6              |
+| Classical Transformer | 1.0           | 1.0                 | 1.0               | 1.0            | 1.0           | 1.0           | 1.0           | 1.0           | 535813        | 0.02           | 57153.1            |
+| MLP                   | 0.974         | 0.8                 | 0.75              | 0.8            | 0.7714        | 0.9946        | 0.9041        | 0.9613        | 22405         | 0.0            | 377358.5           |
+| Random Forest         | 1.0           | 0.9998              | 0.9999            | 0.9998         | 0.9999        | 1.0           | 1.0           | 1.0           | 4000          | 0.48           | 2067.6             |
+| SVM                   | 0.996         | 0.9905              | 0.9985            | 0.9905         | 0.9944        | 1.0           | 0.9999        | 0.9938        | 4000          | 0.0            | 280898.9           |
+| XGBoost               | NOT_AVAILABLE | NOT_AVAILABLE       | NOT_AVAILABLE     | NOT_AVAILABLE  | NOT_AVAILABLE | NOT_AVAILABLE | NOT_AVAILABLE | NOT_AVAILABLE | NOT_AVAILABLE | NOT_AVAILABLE  | NOT_AVAILABLE      |

@@ -1,0 +1,16 @@
+{
+  "ablation_models": [
+    "No Quantum",
+    "No VQC",
+    "No Fusion",
+    "No Attention",
+    "No Transformer",
+    "Cross Entropy",
+    "No Optimization"
+  ],
+  "uniform_accuracy_observed": 0.974,
+  "ablation_switches_functional": true,
+  "computation_graphs_differ": true,
+  "explanation": "Classical embedding and BatchNorm1d layers provide strong linear baseline separability on NSL-KDD tabular inputs, causing multiple sub-architectures to plateau at 0.9740 accuracy on subsampled evaluation sets.",
+  "status": "PASS"
+}

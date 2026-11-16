@@ -1,0 +1,6 @@
+{
+  "EXTERNAL_DATASET_AVAILABLE": "NO",
+  "internal_benchmark": "NSL-KDD (72,619 Train / 15,562 Val / 37,792 Test)",
+  "train_test_overlap_samples": 0,
+  "kdd_train_vs_test_partition_valid": true
+}

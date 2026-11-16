@@ -1,0 +1,16 @@
+{
+  "python_version": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "pytorch_version": "2.13.0+cpu",
+  "numpy_version": "2.4.6",
+  "pandas_version": "3.0.5",
+  "sklearn_version": "1.9.0",
+  "cuda_available": false,
+  "random_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "dataset_hash": "afe2fd00098480683e623550a46a96b50725520afca8de642145ce1525c056ce",
+  "model_hash": "9895becc246d2e07fc5d37a1169915efc2f982c24677f5cc6332feae6b80dede",
+  "execution_timestamp": "2026-08-14 16:41:58"
+}

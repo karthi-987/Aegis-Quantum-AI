@@ -1,0 +1,32 @@
+======================================================================
+AEGIS QUANTUM AI — FINAL EXPERIMENT ENVIRONMENT SNAPSHOT
+======================================================================
+Timestamp : 2026-08-08 23:04:23
+Version   : 1.0.0 (v1.0-Research)
+
+SYSTEM HARDWARE
+----------------------------------------------------------------------
+OS Platform      : Windows (11 - 10.0.26200)
+Architecture     : AMD64 / Intel64 Family 6 Model 198 Stepping 2, GenuineIntel
+Python Executable: C:\Users\Karthi\AppData\Local\Programs\Python\Python314\python.exe
+CPU Cores        : 24 physical/logical cores
+System Memory    : 16.0 GB Total RAM
+GPU Name         : None (CPU Execution)
+CUDA Available   : False
+
+CORE DEPENDENCY VERSIONS
+----------------------------------------------------------------------
+Python           : 3.14.6
+PyTorch          : 2.13.0+cpu
+PennyLane        : 0.35+ (PennyLane quantum simulator)
+NumPy            : 2.4.6
+Pandas           : 3.0.5
+Scikit-Learn     : 1.9.0
+
+GIT REPOSITORY METADATA
+----------------------------------------------------------------------
+Branch           : UNKNOWN
+Commit Hash      : UNKNOWN
+Last Commit      : UNKNOWN
+Working Tree     : Uncommitted changes present
+======================================================================

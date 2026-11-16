@@ -1,0 +1,31 @@
+{
+  "dataset_name": "CICIDS2017",
+  "timestamp": "2026-08-08T22:17:56",
+  "data_leakage_prevention": {
+    "description": "Preprocessing (Z-score normalization, label encoding) is fitted exclusively on the training split. Validation and test sets are transformed using training-derived parameters only.",
+    "scaler_fit_on": "train_only",
+    "validation_transformed_with_train_params": true,
+    "test_transformed_with_train_params": true,
+    "test_labels_used_during_training": false,
+    "test_labels_used_for_model_selection": false,
+    "class_weights_derived_from": "train_only"
+  },
+  "split_strategy": {
+    "method": "stratified_random_split",
+    "train_fraction": 0.7,
+    "val_fraction": 0.15,
+    "test_fraction": 0.15,
+    "stratified": true,
+    "note": "Stratification preserves class proportions in all splits."
+  },
+  "preprocessing_steps": [
+    "1. Remove samples with NaN or Inf values",
+    "2. Z-score normalization (mean=0, std=1) \u2014 fitted on train only",
+    "3. Integer label encoding",
+    "4. Clip normalized values to [-10, 10] to prevent outlier explosion"
+  ],
+  "reproducibility": {
+    "seeded": true,
+    "split_seed_documented": true
+  }
+}

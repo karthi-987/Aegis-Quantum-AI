@@ -1,0 +1,28 @@
+{
+  "project_name": "Aegis Quantum AI",
+  "version": "1.0.0",
+  "python_version": "3.14.6",
+  "dependencies": {
+    "torch": "2.13.0",
+    "pennylane": "0.45.1",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "matplotlib": "3.11.1",
+    "shap": "0.52.0",
+    "lime": "0.2.0.1",
+    "pyside6": "6.11.1",
+    "psutil": "7.2.2",
+    "pytest": "9.1.1",
+    "pyyaml": "6.0.3"
+  },
+  "core_frameworks": {
+    "quantum_engine": "PennyLane",
+    "deep_learning": "PyTorch",
+    "ui_engine": "PySide6",
+    "explainability": [
+      "SHAP",
+      "LIME"
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+# Aegis Quantum AI — Final Experiment Configuration Freeze (Task 9.1)
+# Timestamp: 2026-08-08 23:13:24
+# Architecture Version: 1.0.0 (v1.0-Research)
+
+experiment:
+  name: aegis_quantum_ai_final
+  version: "1.0.0"
+  mode: local
+  status: frozen
+  timestamp: "2026-08-08T23:13:24Z"
+
+dataset:
+  name: "NSL-KDD"
+  status: "LOCAL_RAW_DATASET_FOUND"
+  input_dim: 40
+  num_samples: 125973
+  num_classes: 5
+  target_column: "label"
+  class_names: ["Normal", "DoS", "Probe", "R2L", "U2R"]
+
+features:
+  input_dimension: 40
+  selected_features: ['feature_0', 'feature_1', 'feature_2', 'feature_3', 'feature_4', 'feature_5', 'feature_6', 'feature_7', 'feature_8', 'feature_9', 'feature_10', 'feature_11', 'feature_12', 'feature_13', 'feature_14', 'feature_15', 'feature_16', 'feature_17', 'feature_18', 'feature_19', 'feature_20', 'feature_21', 'feature_22', 'feature_23', 'feature_24', 'feature_25', 'feature_26', 'feature_27', 'feature_28', 'feature_29', 'feature_30', 'feature_31', 'feature_32', 'feature_33', 'feature_34', 'feature_35', 'feature_36', 'feature_37', 'feature_38', 'feature_39']
+
+labels:
+  num_classes: 5
+  mapping:
+    "BENIGN": 0
+    "DOS/DDOS": 1
+    "PROBE": 2
+    "R2L/BRUTEFORCE": 3
+    "U2R/WEBATTACK": 4
+
+split:
+  strategy: "stratified"
+  train_ratio: 0.70
+  validation_ratio: 0.15
+  test_ratio: 0.15
+  random_seed: 42
+  shuffle: true
+
+model:
+  name: "AegisQuantumAI"
+  version: "v1.0-Research"
+  input_dim: 40
+  embedding_dim: 128
+  transformer_layers: 2
+  transformer_heads: 8
+  compression_dim: 64
+  num_qubits: 4
+  vqc_layers: 2
+  fusion_dim: 64
+  attention_heads: 4
+  classifier_hidden_dim: 128
+  num_classes: 5
+  dropout: 0.1
+
+quantum:
+  num_qubits: 4
+  vqc_layers: 2
+  quantum_device: "default.qubit"
+  encoding: "Arctan Angle Encoding"
+  measurement: "Pauli-Z Expectation"
+
+training:
+  epochs: 50
+  batch_size: 32
+  learning_rate: 0.001
+  optimizer: "adamw"
+  scheduler: "cosine"
+  weight_decay: 0.0001
+  gradient_clip: 1.0
+  use_amp: false
+  gradient_accumulation_steps: 1
+  warmup_steps: 5
+
+loss:
+  loss_function: "cross_entropy"
+  focal_gamma: 2.0
+  label_smoothing: 0.0
+
+optimization:
+  early_stopping_enabled: true
+  patience: 10
+  monitor: "val_loss"
+
+evaluation:
+  primary_metrics: ["Accuracy", "Macro F1", "ROC-AUC", "PR-AUC"]
+  secondary_metrics: ["Balanced Accuracy", "Precision", "Recall", "Specificity", "MCC", "Brier Score"]
+
+benchmark:
+  metrics: ["latency_ms", "throughput_sps", "vqc_latency_ms", "memory_mb"]
+
+reproducibility:
+  seed: 42
+  deterministic: true
+  benchmark: false
+
+hardware:
+  cpu: "Intel/AMD Multi-Core"
+  ram_gb: 16.0
+  gpu: "None"
+  cuda_available: false

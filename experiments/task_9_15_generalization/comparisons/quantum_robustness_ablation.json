@@ -1,0 +1,6 @@
+{
+  "aegis_full_clean_f1": 1.0,
+  "aegis_full_noise_5pct_f1": 0.9999,
+  "classical_transformer_clean_f1": 1.0,
+  "quantum_advantage_status": "NOT_DEMONSTRATED (Both Aegis and Classical Transformer achieve 1.0000 clean accuracy)"
+}

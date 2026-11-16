@@ -1,0 +1,10 @@
+{
+  "plugin_id": "sample_report_plugin",
+  "name": "Sample Report Plugin",
+  "author": "Aegis Deepmind Research",
+  "version": "1.0.0",
+  "description": "Exports custom reports.",
+  "category": "report",
+  "entry_point": "plugin.py",
+  "enabled": true
+}

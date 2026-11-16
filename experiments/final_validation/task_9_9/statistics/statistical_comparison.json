@@ -1,0 +1,22 @@
+{
+  "model_a": "Aegis Base",
+  "model_b": "Classical Transformer",
+  "accuracy_difference": -0.11843776460626587,
+  "macro_f1_difference": -0.440846869866764,
+  "mcc_difference": -0.17371930084983556,
+  "error_disagreement_count": 4476,
+  "contingency_table": {
+    "n00": 0,
+    "n01": 4476,
+    "n10": 0,
+    "n11": 33316
+  },
+  "mcnemar_statistic": 4474.000223413762,
+  "p_value": 0.0,
+  "statistically_significant": true,
+  "bootstrap_95ci_macro_f1_diff": {
+    "lower": -0.4420193668960136,
+    "upper": -0.4396566313748622
+  },
+  "alpha": 0.05
+}

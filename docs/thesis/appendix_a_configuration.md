@@ -1,0 +1,3 @@
+# Appendix A — Model & Hyperparameter Configuration
+
+Full configuration parameters for Aegis presets...

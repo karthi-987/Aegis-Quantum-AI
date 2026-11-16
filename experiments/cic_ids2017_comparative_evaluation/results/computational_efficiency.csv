@@ -1,0 +1,8 @@
+model,train_time_sec,avg_latency_ms,median_latency_ms,p95_latency_ms,throughput_samples_per_sec,cpu_memory_mb,gpu_memory_mb,parameters,checkpoint_size_kb,execution_mode,quantum_simulation_overhead_factor
+Aegis Quantum AI,444.26,8.411,8.337,8.831,118.9,643.09,N/A,648677,5085.64,Simulated (PennyLane statevector),1.8x (Statevector QNode)
+Random Forest,0.32,15.173,15.087,15.921,65.9,643.1,N/A,0,0.0,Classical Digital,1.0x
+XGBoost,2.32,4.826,5.067,5.626,207.2,643.1,N/A,0,0.0,Classical Digital,1.0x
+Multilayer Perceptron,2.98,0.057,0.057,0.06,17419.8,643.1,N/A,14668,0.0,Classical Digital,1.0x
+GraphSAGE,0.12,0.052,0.052,0.054,19211.6,643.11,N/A,14220,0.0,Classical Digital,1.0x
+GTAE-IDS,6.26,0.346,0.338,0.423,2889.7,643.11,N/A,85524,0.0,Classical Digital,1.0x
+GraphDDoS,2.21,0.088,0.083,0.122,11310.7,643.18,N/A,11916,0.0,Classical Digital,1.0x

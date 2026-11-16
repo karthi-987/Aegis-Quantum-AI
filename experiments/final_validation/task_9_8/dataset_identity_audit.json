@@ -1,0 +1,21 @@
+{
+  "dataset_name": "NSL-KDD",
+  "total_rows": 125973,
+  "raw_features_count": 40,
+  "class_count": 5,
+  "class_labels": [
+    "Normal",
+    "DoS",
+    "Probe",
+    "R2L",
+    "U2R"
+  ],
+  "splits": {
+    "train_samples": 72619,
+    "validation_samples": 15562,
+    "full_test_samples": 37792,
+    "subsampled_test_samples": 500
+  },
+  "raw_test_hash": "8128b8d930c240e497f9dfc7ec26e9cf12bca5391be1cae3f319eb92feedfaec",
+  "scaled_test_hash": "50535f6a0c2bf83e7859fe17cec3d98e3f273fe8c4db0207cf8ddb92bd965a8e"
+}

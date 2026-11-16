@@ -1,0 +1,22 @@
+{
+  "experiment_name": "aegis_quantum_ai_final",
+  "version": "1.0.0",
+  "freeze_timestamp": "2026-08-08T23:04:23Z",
+  "git_commit": "UNKNOWN",
+  "git_branch": "UNKNOWN",
+  "dataset_name": "NSL-KDD",
+  "primary_seed": 42,
+  "recommended_seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "checksums": {
+    "configs/final_experiment.yaml": "a9f9a8b251f2295e636f245ccc3da3920aecc4cb4220e445b0eb72ebbd18f68c",
+    "experiments/final/dataset_profile.json": "fe6d47f2940463b594547c8c45eb50f06a1310d8a4c378c462f3ee3e045b2409",
+    "experiments/final/environment.txt": "5629bc245de8045e2fec28786d59be640e6471c4504c15f8665e5a615802135b"
+  },
+  "status": "FROZEN_READY_FOR_TASK_9_2"
+}

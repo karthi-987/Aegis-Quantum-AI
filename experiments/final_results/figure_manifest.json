@@ -1,0 +1,100 @@
+{
+  "figures": [
+    {
+      "filename": "model_accuracy_comparison.png",
+      "source_data": "experiments/comparison/results/model_comparison.json",
+      "description": "Bar chart of test accuracy across classical baselines and Aegis variants",
+      "metric": "Accuracy",
+      "experiment": "Task 9.3",
+      "publication_purpose": "Fig. 1 Main performance comparison"
+    },
+    {
+      "filename": "model_macro_f1_comparison.png",
+      "source_data": "experiments/comparison/results/model_comparison.json",
+      "description": "Bar chart of Macro F1 score across models",
+      "metric": "Macro F1",
+      "experiment": "Task 9.3",
+      "publication_purpose": "Fig. 2 Class-balanced threat detection comparison"
+    },
+    {
+      "filename": "model_roc_auc_comparison.png",
+      "source_data": "experiments/comparison/results/model_comparison.json",
+      "description": "ROC-AUC comparative bar chart",
+      "metric": "ROC-AUC",
+      "experiment": "Task 9.3",
+      "publication_purpose": "Fig. 3 Threat discrimination capability"
+    },
+    {
+      "filename": "model_pr_auc_comparison.png",
+      "source_data": "experiments/comparison/results/model_comparison.json",
+      "description": "Precision-Recall AUC comparative chart",
+      "metric": "PR-AUC",
+      "experiment": "Task 9.3",
+      "publication_purpose": "Fig. 4 Imbalanced threat PR performance"
+    },
+    {
+      "filename": "ablation_macro_f1_drop.png",
+      "source_data": "experiments/comparison/results/ablation_results.json",
+      "description": "Ablation Macro F1 impact relative to reference",
+      "metric": "Macro F1 Drop",
+      "experiment": "Task 9.3",
+      "publication_purpose": "Fig. 5 Architectural component importance"
+    },
+    {
+      "filename": "parameter_comparison.png",
+      "source_data": "experiments/comparison/results/model_comparison.json",
+      "description": "Log-scale parameter count comparison across models",
+      "metric": "Parameters",
+      "experiment": "Task 9.3",
+      "publication_purpose": "Fig. 6 Model capacity comparison"
+    },
+    {
+      "filename": "inference_latency_comparison.png",
+      "source_data": "experiments/comparison/results/model_comparison.json",
+      "description": "Inference latency in milliseconds per batch",
+      "metric": "Latency (ms)",
+      "experiment": "Task 9.3",
+      "publication_purpose": "Fig. 7 Computational latency overhead"
+    },
+    {
+      "filename": "throughput_comparison.png",
+      "source_data": "experiments/comparison/results/model_comparison.json",
+      "description": "Throughput in samples per second (log scale)",
+      "metric": "Throughput (sps)",
+      "experiment": "Task 9.3",
+      "publication_purpose": "Fig. 8 Real-time threat processing throughput"
+    },
+    {
+      "filename": "quantum_contribution.png",
+      "source_data": "experiments/comparison/results/quantum_contribution.json",
+      "description": "Quantum vs classical parameter and performance contribution",
+      "metric": "Quantum Contribution",
+      "experiment": "Task 9.3",
+      "publication_purpose": "Fig. 9 Quantum layer impact"
+    },
+    {
+      "filename": "confusion_matrix.png",
+      "source_data": "experiments/final/run_001/metrics/test_predictions.csv",
+      "description": "5-Class threat confusion matrix for Aegis Base",
+      "metric": "Confusion Matrix",
+      "experiment": "Task 9.2",
+      "publication_purpose": "Fig. 10 Threat confusion breakdown"
+    },
+    {
+      "filename": "roc_curve.png",
+      "source_data": "experiments/final/run_001/metrics/test_predictions.csv",
+      "description": "Multiclass ROC curve for 5 threat categories",
+      "metric": "ROC Curve",
+      "experiment": "Task 9.2",
+      "publication_purpose": "Fig. 11 Multiclass ROC curves"
+    },
+    {
+      "filename": "pr_curve.png",
+      "source_data": "experiments/final/run_001/metrics/test_predictions.csv",
+      "description": "Precision-Recall curves per threat category",
+      "metric": "PR Curve",
+      "experiment": "Task 9.2",
+      "publication_purpose": "Fig. 12 Multiclass PR curves"
+    }
+  ]
+}

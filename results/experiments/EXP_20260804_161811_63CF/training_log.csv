@@ -1,0 +1,2 @@
+epoch,loss,accuracy,precision,recall,f1_score,throughput,avg_grad_norm,epoch_time_sec,learning_rate
+1,1.5986,0.2333,0.1956,0.2029,0.1533,90.18,1.1791,0.33,0.00034371846748088426

@@ -1,0 +1,54 @@
+{
+  "sample_dataset_plugin": {
+    "plugin_id": "sample_dataset_plugin",
+    "name": "Sample Dataset Plugin",
+    "author": "Aegis Deepmind Research",
+    "version": "1.0.0",
+    "description": "Loads custom cybersecurity threat dataset.",
+    "dependencies": [],
+    "category": "dataset",
+    "api_version": "1.0.0",
+    "entry_point": "plugin.py",
+    "enabled": true,
+    "installed_at": ""
+  },
+  "sample_model_plugin": {
+    "plugin_id": "sample_model_plugin",
+    "name": "Sample Model Plugin",
+    "author": "Aegis Deepmind Research",
+    "version": "1.0.0",
+    "description": "Registers alternative neural network model architecture.",
+    "dependencies": [],
+    "category": "model",
+    "api_version": "1.0.0",
+    "entry_point": "plugin.py",
+    "enabled": true,
+    "installed_at": ""
+  },
+  "sample_report_plugin": {
+    "plugin_id": "sample_report_plugin",
+    "name": "Sample Report Plugin",
+    "author": "Aegis Deepmind Research",
+    "version": "1.0.0",
+    "description": "Exports custom reports.",
+    "dependencies": [],
+    "category": "report",
+    "api_version": "1.0.0",
+    "entry_point": "plugin.py",
+    "enabled": true,
+    "installed_at": ""
+  },
+  "sample_visualization_plugin": {
+    "plugin_id": "sample_visualization_plugin",
+    "name": "Sample Visualization Plugin",
+    "author": "Aegis Deepmind Research",
+    "version": "1.0.0",
+    "description": "Renders custom threat attention charts.",
+    "dependencies": [],
+    "category": "visualization",
+    "api_version": "1.0.0",
+    "entry_point": "plugin.py",
+    "enabled": true,
+    "installed_at": ""
+  }
+}

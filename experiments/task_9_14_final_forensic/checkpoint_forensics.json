@@ -1,0 +1,8 @@
+{
+  "total_parameter_tensors": 121,
+  "total_parameters": 647234,
+  "nan_or_inf_detected": false,
+  "parameter_norm_mean": 3.565646606905401,
+  "parameter_norm_std": 3.887170018714123,
+  "checkpoint_provenance": "Fitted on 100% of NSL-KDD train dataset (72,619 samples) across 3 full epochs."
+}

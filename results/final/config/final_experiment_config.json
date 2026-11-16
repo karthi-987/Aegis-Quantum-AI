@@ -1,0 +1,35 @@
+{
+  "model": {
+    "input_dim": 40,
+    "embedding_dim": 128,
+    "transformer_layers": 2,
+    "transformer_heads": 8,
+    "compression_dim": 64,
+    "num_qubits": 4,
+    "quantum_layers": 2,
+    "fusion_dim": 64,
+    "attention_heads": 4,
+    "classifier_hidden_dim": 128,
+    "num_classes": 5,
+    "dropout": 0.1,
+    "device_name": "default.qubit",
+    "shots": null,
+    "random_seed": 42,
+    "model_version": "v1.0-Base"
+  },
+  "training": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "batch_size": 256,
+    "epochs": 10,
+    "scheduler": "CosineAnnealingLR",
+    "loss_function": "FocalLoss"
+  },
+  "seeds": [
+    42,
+    123,
+    2024,
+    3407,
+    9876
+  ]
+}

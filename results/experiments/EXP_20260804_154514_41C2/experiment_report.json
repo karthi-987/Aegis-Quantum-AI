@@ -1,0 +1,128 @@
+{
+    "experiment_id": "EXP_20260804_154514_41C2",
+    "timestamp": "2026-08-04T15:45:18.691474+00:00",
+    "configuration": {
+        "dataset_path": "C:\\Users\\Karthi\\AppData\\Local\\Temp\\pytest-of-Karthi\\pytest-20\\test_full_loss_framework_end_t0\\loss_test_data",
+        "train_split": 0.7,
+        "validation_split": 0.15,
+        "test_split": 0.15,
+        "batch_size": 16,
+        "shuffle": true,
+        "num_workers": 0,
+        "epochs": 2,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "optimizer": "adamw",
+        "scheduler": "cosine",
+        "gradient_clip": 1.0,
+        "loss_function": "focal_loss",
+        "label_smoothing": 0.0,
+        "focal_gamma": 2.0,
+        "class_weights": null,
+        "use_amp": false,
+        "save_best": true,
+        "save_last": true,
+        "checkpoint_interval": 5,
+        "log_interval": 10,
+        "tensorboard": true,
+        "csv_logging": true,
+        "early_stopping_enabled": true,
+        "patience": 10,
+        "monitor_metric": "val_loss",
+        "device": "auto",
+        "gpu_id": 0,
+        "use_cuda": true,
+        "seed": 42,
+        "experiment_name": "threat_detection_experiment",
+        "version": "v1.0",
+        "author": "Aegis AI Research",
+        "description": "Default hybrid quantum-classical training experiment",
+        "timestamp": "2026-08-04T15:45:14.908153+00:00",
+        "config_version": "1.0"
+    },
+    "training_summary": {
+        "history": {
+            "train_loss": [
+                0.5394,
+                0.4544
+            ],
+            "val_loss": [
+                0.6475,
+                0.6738
+            ],
+            "train_acc": [
+                0.14,
+                0.3
+            ],
+            "val_acc": [
+                0.0667,
+                0.3333
+            ],
+            "learning_rate": [
+                0.001,
+                0.0005005000000000001
+            ]
+        },
+        "best_val_loss": 0.6475,
+        "total_epochs": 2,
+        "total_elapsed_sec": 2.7,
+        "stopped_early": false,
+        "evaluation_summary": {
+            "accuracy": 0.2,
+            "balanced_accuracy": 0.2917,
+            "precision_macro": 0.2885,
+            "precision_micro": 0.2,
+            "precision_weighted": 0.4205,
+            "recall_macro": 0.2917,
+            "recall_micro": 0.2,
+            "recall_weighted": 0.2,
+            "f1_macro": 0.1381,
+            "f1_micro": 0.2,
+            "f1_weighted": 0.1498,
+            "matthews_correlation_coefficient": 0.0968,
+            "cohen_kappa": 0.0476,
+            "top3_accuracy": 0.8,
+            "top5_accuracy": 1.0
+        },
+        "evaluation_report_paths": {
+            "evaluation_report_json": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_154514_3C91\\reports\\evaluation\\evaluation_report.json",
+            "metrics_json": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_154514_3C91\\reports\\evaluation\\metrics.json",
+            "classification_report_txt": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_154514_3C91\\reports\\evaluation\\classification_report.txt",
+            "evaluation_summary_csv": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_154514_3C91\\reports\\evaluation\\evaluation_summary.csv"
+        }
+    },
+    "evaluation_metrics": {
+        "accuracy": 0.2,
+        "balanced_accuracy": 0.2917,
+        "precision_macro": 0.2885,
+        "precision_micro": 0.2,
+        "precision_weighted": 0.4205,
+        "recall_macro": 0.2917,
+        "recall_micro": 0.2,
+        "recall_weighted": 0.2,
+        "f1_macro": 0.1381,
+        "f1_micro": 0.2,
+        "f1_weighted": 0.1498,
+        "matthews_correlation_coefficient": 0.0968,
+        "cohen_kappa": 0.0476,
+        "top3_accuracy": 0.8,
+        "top5_accuracy": 1.0
+    },
+    "hardware_info": {
+        "python_version": "3.14.6",
+        "pytorch_version": "2.13.0+cpu",
+        "cuda_available": "False",
+        "cuda_version": "N/A",
+        "numpy_version": "2.4.6",
+        "pandas_version": "3.0.5",
+        "os_platform": "win32",
+        "cpu_usage_percent": 0.0,
+        "ram_rss_mb": 0.0,
+        "disk_total_gb": 1361.97,
+        "disk_used_gb": 697.3,
+        "disk_free_gb": 664.67,
+        "device_name": "CPU",
+        "gpu_allocated_mb": 0.0,
+        "gpu_reserved_mb": 0.0
+    }
+}

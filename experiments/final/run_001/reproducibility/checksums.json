@@ -1,0 +1,6 @@
+{
+  "configs/final_experiment.yaml": "b266ec8b44f4c842aaea486573294d101cdd6d07b28079ae0aa096f555437edd",
+  "checkpoints/best_f1.pt": "ee744c300b8d2b778383c776692ee3c48992e4f9418414328e9ebc8ec95de683",
+  "metrics/final_metrics.json": "0f23d2229a2cc6305d6b082255e30f3d90f6790bd52841c016ca4086728378ed",
+  "metrics/test_predictions.csv": "fb63b93d3a500c3c5da00c4d543efe0380dddea5775fe1adbadf25665c3d7177"
+}

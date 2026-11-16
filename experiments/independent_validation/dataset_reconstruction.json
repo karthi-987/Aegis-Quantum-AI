@@ -1,0 +1,26 @@
+{
+  "dataset_name": "NSL-KDD",
+  "train_samples": 72619,
+  "validation_samples": 15562,
+  "test_samples": 37792,
+  "feature_count": 40,
+  "class_count": 5,
+  "class_names": [
+    "Normal",
+    "DoS",
+    "Probe",
+    "R2L",
+    "U2R"
+  ],
+  "class_distribution_test": {
+    "Normal": 20032,
+    "DoS": 8720,
+    "Probe": 4564,
+    "R2L": 3384,
+    "U2R": 1092
+  },
+  "X_train_sha256": "afe2fd00098480683e623550a46a96b50725520afca8de642145ce1525c056ce",
+  "X_val_sha256": "b026232dd8f46b69b7e12950f82a31a9925f538988a786efadd511dfc9550f9a",
+  "X_test_sha256": "7910a4c77b9f26788f5d630b1b8738553a1c8b485490671df4ae2bbfdd3053a2",
+  "y_test_sha256": "dc0d2de4ac70b6b8f403847e067c770bc6914c1f2dd121d60030fdcbbad296b7"
+}

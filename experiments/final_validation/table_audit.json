@@ -1,0 +1,95 @@
+{
+  "tables": [
+    {
+      "Table Artifact": "model_comparison.csv",
+      "Exists": true,
+      "Size (Bytes)": 1487,
+      "Status": "VALID"
+    },
+    {
+      "Table Artifact": "model_comparison.json",
+      "Exists": true,
+      "Size (Bytes)": 5991,
+      "Status": "VALID"
+    },
+    {
+      "Table Artifact": "model_comparison.md",
+      "Exists": true,
+      "Size (Bytes)": 2082,
+      "Status": "VALID"
+    },
+    {
+      "Table Artifact": "model_comparison.tex",
+      "Exists": true,
+      "Size (Bytes)": 2704,
+      "Status": "VALID"
+    },
+    {
+      "Table Artifact": "model_comparison.html",
+      "Exists": true,
+      "Size (Bytes)": 5678,
+      "Status": "VALID"
+    },
+    {
+      "Table Artifact": "ablation_results.csv",
+      "Exists": true,
+      "Size (Bytes)": 589,
+      "Status": "VALID"
+    },
+    {
+      "Table Artifact": "ablation_results.json",
+      "Exists": true,
+      "Size (Bytes)": 1976,
+      "Status": "VALID"
+    },
+    {
+      "Table Artifact": "ablation_results.md",
+      "Exists": true,
+      "Size (Bytes)": 826,
+      "Status": "VALID"
+    },
+    {
+      "Table Artifact": "ablation_results.tex",
+      "Exists": true,
+      "Size (Bytes)": 978,
+      "Status": "VALID"
+    },
+    {
+      "Table Artifact": "ablation_results.html",
+      "Exists": true,
+      "Size (Bytes)": 2078,
+      "Status": "VALID"
+    },
+    {
+      "Table Artifact": "quantum_contribution.csv",
+      "Exists": true,
+      "Size (Bytes)": 245,
+      "Status": "VALID"
+    },
+    {
+      "Table Artifact": "quantum_contribution.json",
+      "Exists": true,
+      "Size (Bytes)": 656,
+      "Status": "VALID"
+    },
+    {
+      "Table Artifact": "quantum_contribution.md",
+      "Exists": true,
+      "Size (Bytes)": 366,
+      "Status": "VALID"
+    },
+    {
+      "Table Artifact": "computational_comparison.json",
+      "Exists": true,
+      "Size (Bytes)": 3822,
+      "Status": "VALID"
+    },
+    {
+      "Table Artifact": "computational_comparison.md",
+      "Exists": true,
+      "Size (Bytes)": 1391,
+      "Status": "VALID"
+    }
+  ],
+  "audit_status": "PASS"
+}

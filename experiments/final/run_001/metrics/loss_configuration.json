@@ -1,0 +1,6 @@
+{
+  "loss_name": "CrossEntropyLoss",
+  "focal_gamma": 2.0,
+  "label_smoothing": 0.0,
+  "class_weighting": "None"
+}

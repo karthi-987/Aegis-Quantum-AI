@@ -1,0 +1,14 @@
+{
+  "test_sample_count": 37792,
+  "unique_sample_ids": 37792,
+  "feature_hash": "7910a4c77b9f26788f5d630b1b8738553a1c8b485490671df4ae2bbfdd3053a2",
+  "label_hash": "dc0d2de4ac70b6b8f403847e067c770bc6914c1f2dd121d60030fdcbbad296b7",
+  "class_distribution": {
+    "0": 20032,
+    "1": 8720,
+    "2": 4564,
+    "3": 3384,
+    "4": 1092
+  },
+  "matches_task_9_10_partition": true
+}

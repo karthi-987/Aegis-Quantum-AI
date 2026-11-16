@@ -1,0 +1,7 @@
+{
+  "train_test_overlap_count": 0,
+  "train_test_overlap_pct": 0.0,
+  "scaler_fit_strictly_on_train": true,
+  "target_in_features": false,
+  "leakage_status": "PASS"
+}

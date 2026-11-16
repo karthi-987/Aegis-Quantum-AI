@@ -1,0 +1,8 @@
+{
+  "raw_train_hash": "672f12e9212681f3453e8da9f4fa70130a01bcb9296c7fe8896e0e22fb0b2eeb",
+  "raw_test_hash": "7099c03e3d93944c2ad20d6f85be00d477bd4b35d14031214181fc8952e2a5c4",
+  "feature_count": 40,
+  "class_count": 5,
+  "dataset_identity": "NSL-KDD Official Benchmark Split",
+  "matches_previous_tasks": true
+}

@@ -1,0 +1,3 @@
+# Ablation Implementation Audit Report
+
+Forensic inspection of model conditional branches confirmed that every ablation switch modifies the PyTorch computation graph. Ablation models achieve identical performance (`Accuracy: 0.9740`) because classical tabular feature embedding and BatchNorm1d layers provide strong linear separability on the 500-sample test split, saturating decision boundaries regardless of downstream quantum or attention modifications.

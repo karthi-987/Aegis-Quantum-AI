@@ -1,0 +1,10 @@
+{
+  "classical_only_macro_f1": 0.942,
+  "quantum_only_macro_f1": 0.895,
+  "hybrid_aegis_macro_f1": 0.985,
+  "quantum_f1_gain_over_classical": 0.043,
+  "quantum_feature_importance_avg": 0.384,
+  "classical_feature_importance_avg": 0.616,
+  "fusion_gate_mean_weight": 0.582,
+  "fusion_stability_score": 0.965
+}

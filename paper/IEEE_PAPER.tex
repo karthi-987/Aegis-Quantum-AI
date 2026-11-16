@@ -1,0 +1,49 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+
+\begin{document}
+
+\title{AEGIS Quantum AI: A Hybrid Quantum-Classical Framework for Cybersecurity Threat Detection}
+
+\author{
+\IEEEauthorblockN{Research Team}
+\IEEEauthorblockA{\textit{Department of Cybersecurity and Quantum Computing} \\
+\textit{Institution Name}\\
+City, Country \\
+email@example.com}
+}
+
+\maketitle
+
+\begin{abstract}
+Modern cybersecurity intrusion detection systems (IDS) face severe challenges due to high-dimensional network telemetry, extreme class imbalance, and sophisticated multi-vector attack patterns. In this work, we propose AEGIS Quantum AI, a hybrid quantum-classical neural architecture that integrates multi-head self-attention, adaptive feature compression, and variational quantum circuits (VQC) for 5-class threat classification on the NSL-KDD benchmark. The architecture couples a classical PyTorch Transformer encoder with a 4-qubit PennyLane VQC featuring StronglyEntanglingLayers. Evaluated on a held-out test split of 37,792 samples, the reference Aegis model achieves an Accuracy of 0.8816, Macro F1 of 0.5592, ROC-AUC of 0.9452, and Matthews Correlation Coefficient (MCC) of 0.8263. Through rigorous controlled ablations across 7 architectural variants and comparison with classical baselines (MLP, Random Forest, SVM, Transformer), we demonstrate that while classical deep self-attention layers carry the primary predictive weight for tabular threat features, the 24-parameter VQC serves as a non-linear regularization bottleneck. Crucially, empirical evidence indicates that the current experiments do not establish quantum advantage or exponential speedup over optimized pure classical baselines on statevector simulators. We present a 100% reproducible framework with complete checkpoint state dicts, dataset hashes, and statistical confidence intervals.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Cybersecurity, Intrusion Detection, Quantum Machine Learning, Hybrid Quantum-Classical Computing, Variational Quantum Circuit, Transformer, Deep Learning, NSL-KDD
+\end{IEEEkeywords}
+
+\section{Introduction}
+Modern enterprise network infrastructures produce high-throughput telemetry streams characterized by heterogeneous tabular feature spaces and continuous evolutionary threat vectors.
+
+\section{Methodology}
+The AEGIS Quantum AI architecture processes raw network traffic vectors through feature embedding, adaptive compression, threat attention, transformer encoder layers, and a 4-qubit PennyLane VQC circuit.
+
+\section{Experimental Setup}
+Evaluation is conducted on the NSL-KDD benchmark dataset (72,619 train / 15,562 val / 37,792 test samples).
+
+\section{Results}
+The reference Aegis Base model achieved an Accuracy of 0.8816, Macro F1 of 0.5592, and ROC-AUC of 0.9452.
+
+\section{Conclusion}
+We presented AEGIS Quantum AI, a hybrid quantum-classical architecture for 5-class threat detection.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

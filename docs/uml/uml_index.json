@@ -1,0 +1,169 @@
+{
+  "generated_at": "2026-08-04T17:22:08.577385+00:00",
+  "total_diagrams": 9,
+  "diagrams": [
+    {
+      "diagram_id": "Class_Diagram",
+      "diagram_type": "class",
+      "title": "System Class Architecture",
+      "caption": "UML Diagram: System Class Architecture. UML Class diagram defining all classical, quantum, fusion, trainer, and pipeline classes.",
+      "file_paths": {
+        "puml": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Class_Diagram.puml",
+        "mmd": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Class_Diagram.mmd",
+        "svg": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Class_Diagram.svg",
+        "png": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Class_Diagram.png",
+        "pdf": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Class_Diagram.pdf"
+      },
+      "created_at": "2026-08-04T17:22:06.715964+00:00",
+      "tags": [
+        "class",
+        "architecture",
+        "uml"
+      ]
+    },
+    {
+      "diagram_id": "Sequence_Training",
+      "diagram_type": "sequence",
+      "title": "Training Lifecycle Sequence",
+      "caption": "UML Diagram: Training Sequence. UML Sequence diagram depicting interaction between AegisTrainer, DataPipeline, AegisQuantumAI, and ExperimentTracker.",
+      "file_paths": {
+        "puml": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Sequence_Training.puml",
+        "mmd": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Sequence_Training.mmd",
+        "svg": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Sequence_Training.svg",
+        "png": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Sequence_Training.png",
+        "pdf": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Sequence_Training.pdf"
+      },
+      "created_at": "2026-08-04T17:22:07.048150+00:00",
+      "tags": [
+        "sequence",
+        "training"
+      ]
+    },
+    {
+      "diagram_id": "Sequence_Inference",
+      "diagram_type": "sequence",
+      "title": "Inference Lifecycle Sequence",
+      "caption": "UML Diagram: Inference Sequence. UML Sequence diagram depicting SOC Analyst interaction with API, Feature Scaler, AegisModel, and XAI Explainer.",
+      "file_paths": {
+        "puml": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Sequence_Inference.puml",
+        "mmd": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Sequence_Inference.mmd",
+        "svg": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Sequence_Inference.svg",
+        "png": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Sequence_Inference.png",
+        "pdf": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Sequence_Inference.pdf"
+      },
+      "created_at": "2026-08-04T17:22:07.266490+00:00",
+      "tags": [
+        "sequence",
+        "inference"
+      ]
+    },
+    {
+      "diagram_id": "Activity_Training",
+      "diagram_type": "activity",
+      "title": "Training Workflow Activity",
+      "caption": "UML Diagram: Training Activity Diagram. UML Activity diagram detailing data ingestion, forward PQC execution, loss optimization loop, and evaluation.",
+      "file_paths": {
+        "puml": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Activity_Training.puml",
+        "mmd": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Activity_Training.mmd",
+        "svg": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Activity_Training.svg",
+        "png": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Activity_Training.png",
+        "pdf": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Activity_Training.pdf"
+      },
+      "created_at": "2026-08-04T17:22:07.476372+00:00",
+      "tags": [
+        "activity",
+        "training"
+      ]
+    },
+    {
+      "diagram_id": "Activity_Inference",
+      "diagram_type": "activity",
+      "title": "Inference Activity Diagram",
+      "caption": "UML Diagram: Inference Activity Diagram. UML Activity diagram depicting parallel classical-quantum branch execution and SOC threat alert dispatching.",
+      "file_paths": {
+        "puml": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Activity_Inference.puml",
+        "mmd": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Activity_Inference.mmd",
+        "svg": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Activity_Inference.svg",
+        "png": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Activity_Inference.png",
+        "pdf": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Activity_Inference.pdf"
+      },
+      "created_at": "2026-08-04T17:22:07.647859+00:00",
+      "tags": [
+        "activity",
+        "inference"
+      ]
+    },
+    {
+      "diagram_id": "Component_Diagram",
+      "diagram_type": "component",
+      "title": "System Component Architecture",
+      "caption": "UML Diagram: System Component Diagram. UML Component diagram outlining structural modules and interface dependencies across AI, Training, Benchmarking, XAI, and UI.",
+      "file_paths": {
+        "puml": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Component_Diagram.puml",
+        "mmd": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Component_Diagram.mmd",
+        "svg": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Component_Diagram.svg",
+        "png": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Component_Diagram.png",
+        "pdf": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Component_Diagram.pdf"
+      },
+      "created_at": "2026-08-04T17:22:07.824508+00:00",
+      "tags": [
+        "component",
+        "architecture"
+      ]
+    },
+    {
+      "diagram_id": "Deployment_Diagram",
+      "diagram_type": "deployment",
+      "title": "System Deployment Architecture",
+      "caption": "UML Diagram: Deployment Topology Diagram. UML Deployment diagram mapping hardware nodes across Research Workstation, GPU CUDA Server, Quantum Simulator, and Cloud SOC.",
+      "file_paths": {
+        "puml": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Deployment_Diagram.puml",
+        "mmd": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Deployment_Diagram.mmd",
+        "svg": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Deployment_Diagram.svg",
+        "png": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Deployment_Diagram.png",
+        "pdf": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Deployment_Diagram.pdf"
+      },
+      "created_at": "2026-08-04T17:22:08.045978+00:00",
+      "tags": [
+        "deployment",
+        "topology"
+      ]
+    },
+    {
+      "diagram_id": "Package_Diagram",
+      "diagram_type": "package",
+      "title": "Package Dependency Architecture",
+      "caption": "UML Diagram: Package Architecture. UML Package diagram illustrating component encapsulation, import hierarchy, and architectural layering.",
+      "file_paths": {
+        "puml": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Package_Diagram.puml",
+        "mmd": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Package_Diagram.mmd",
+        "svg": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Package_Diagram.svg",
+        "png": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Package_Diagram.png",
+        "pdf": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\Package_Diagram.pdf"
+      },
+      "created_at": "2026-08-04T17:22:08.244296+00:00",
+      "tags": [
+        "package",
+        "architecture"
+      ]
+    },
+    {
+      "diagram_id": "State_Diagram",
+      "diagram_type": "state",
+      "title": "Training Lifecycle State Machine",
+      "caption": "UML Diagram: State Machine Diagram. UML State Machine diagram detailing training lifecycle states from Uninitialized to Checkpointed, Evaluated, and Finished.",
+      "file_paths": {
+        "puml": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\State_Diagram.puml",
+        "mmd": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\State_Diagram.mmd",
+        "svg": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\State_Diagram.svg",
+        "png": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\State_Diagram.png",
+        "pdf": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\docs\\uml\\State_Diagram.pdf"
+      },
+      "created_at": "2026-08-04T17:22:08.447767+00:00",
+      "tags": [
+        "state",
+        "lifecycle"
+      ]
+    }
+  ]
+}

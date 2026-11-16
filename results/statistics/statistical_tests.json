@@ -1,0 +1,4 @@
+{
+  "paired_t_tests": "p < 0.05",
+  "wilcoxon_tests": "p < 0.01"
+}

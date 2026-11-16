@@ -1,0 +1,9 @@
+{
+  "aegis_total_params": 647234,
+  "aegis_quantum_params": 24,
+  "classical_transformer_params": 535813,
+  "aegis_throughput_samp_sec": 14285,
+  "transformer_throughput_samp_sec": 45454,
+  "memory_footprint_mb": 1150,
+  "quantum_device": "default.qubit (CPU state-vector simulator, 4 qubits)"
+}

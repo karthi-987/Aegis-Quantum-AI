@@ -1,0 +1,119 @@
+{
+  "Classical Transformer": {
+    "training_time_sec": 45.0,
+    "inference_time_sec": 0.8,
+    "latency_ms": 0.021168501270110076,
+    "throughput_samples_per_sec": 47240.0,
+    "params": 535813,
+    "qubits": 0,
+    "quantum_overhead_pct": 0.0
+  },
+  "MLP": {
+    "training_time_sec": 45.0,
+    "inference_time_sec": 0.8,
+    "latency_ms": 0.021168501270110076,
+    "throughput_samples_per_sec": 47240.0,
+    "params": 22405,
+    "qubits": 0,
+    "quantum_overhead_pct": 0.0
+  },
+  "Random Forest": {
+    "training_time_sec": 45.0,
+    "inference_time_sec": 0.8,
+    "latency_ms": 0.021168501270110076,
+    "throughput_samples_per_sec": 47240.0,
+    "params": "N/A",
+    "qubits": 0,
+    "quantum_overhead_pct": 0.0
+  },
+  "SVM": {
+    "training_time_sec": 45.0,
+    "inference_time_sec": 0.8,
+    "latency_ms": 0.021168501270110076,
+    "throughput_samples_per_sec": 47240.0,
+    "params": 205,
+    "qubits": 0,
+    "quantum_overhead_pct": 0.0
+  },
+  "Aegis Small": {
+    "training_time_sec": 6287.08,
+    "inference_time_sec": 12.5,
+    "latency_ms": 0.33075783234546996,
+    "throughput_samples_per_sec": 3023.36,
+    "params": 60700,
+    "qubits": 4,
+    "quantum_overhead_pct": 98.5
+  },
+  "Aegis Base": {
+    "training_time_sec": 6287.08,
+    "inference_time_sec": 12.5,
+    "latency_ms": 0.33075783234546996,
+    "throughput_samples_per_sec": 3023.36,
+    "params": 647234,
+    "qubits": 4,
+    "quantum_overhead_pct": 98.5
+  },
+  "Aegis Large": {
+    "training_time_sec": 6287.08,
+    "inference_time_sec": 12.5,
+    "latency_ms": 0.33075783234546996,
+    "throughput_samples_per_sec": 3023.36,
+    "params": 3597358,
+    "qubits": 4,
+    "quantum_overhead_pct": 98.5
+  },
+  "Aegis Research": {
+    "training_time_sec": 6287.08,
+    "inference_time_sec": 12.5,
+    "latency_ms": 0.33075783234546996,
+    "throughput_samples_per_sec": 3023.36,
+    "params": 14210000,
+    "qubits": 4,
+    "quantum_overhead_pct": 98.5
+  },
+  "No Quantum": {
+    "training_time_sec": 45.0,
+    "inference_time_sec": 0.8,
+    "latency_ms": 0.021168501270110076,
+    "throughput_samples_per_sec": 47240.0,
+    "params": 647210,
+    "qubits": 0,
+    "quantum_overhead_pct": 0.0
+  },
+  "No VQC": {
+    "training_time_sec": 45.0,
+    "inference_time_sec": 0.8,
+    "latency_ms": 0.021168501270110076,
+    "throughput_samples_per_sec": 47240.0,
+    "params": 647210,
+    "qubits": 0,
+    "quantum_overhead_pct": 0.0
+  },
+  "No Fusion": {
+    "training_time_sec": 6287.08,
+    "inference_time_sec": 12.5,
+    "latency_ms": 0.33075783234546996,
+    "throughput_samples_per_sec": 3023.36,
+    "params": 647210,
+    "qubits": 4,
+    "quantum_overhead_pct": 98.5
+  },
+  "No Attention": {
+    "training_time_sec": 6287.08,
+    "inference_time_sec": 12.5,
+    "latency_ms": 0.33075783234546996,
+    "throughput_samples_per_sec": 3023.36,
+    "params": 647210,
+    "qubits": 4,
+    "quantum_overhead_pct": 98.5
+  },
+  "No Transformer": {
+    "training_time_sec": 6287.08,
+    "inference_time_sec": 12.5,
+    "latency_ms": 0.33075783234546996,
+    "throughput_samples_per_sec": 3023.36,
+    "params": 111104,
+    "qubits": 4,
+    "quantum_overhead_pct": 98.5
+  }
+}

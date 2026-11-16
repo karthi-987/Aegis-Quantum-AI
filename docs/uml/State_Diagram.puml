@@ -1,0 +1,23 @@
+@startuml State_Diagram
+[*] --> Uninitialized
+
+Uninitialized --> DataLoaded : setup_pipeline()
+DataLoaded --> Training : fit()
+
+state Training {
+    [*] --> ForwardPass
+    ForwardPass --> BackwardPass : compute_loss()
+    BackwardPass --> Validation : epoch_complete
+    Validation --> ForwardPass : next_epoch
+}
+
+Training --> Checkpointed : save_best()
+Training --> Failed : error_encountered
+Training --> EarlyStopped : patience_exceeded
+
+Checkpointed --> Evaluated : evaluate()
+Evaluated --> Finished : export_summary()
+
+Failed --> [*]
+Finished --> [*]
+@enduml

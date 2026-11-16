@@ -1,0 +1,10 @@
+{
+  "plugin_id": "sample_model_plugin",
+  "name": "Sample Model Plugin",
+  "author": "Aegis Deepmind Research",
+  "version": "1.0.0",
+  "description": "Registers alternative neural network model architecture.",
+  "category": "model",
+  "entry_point": "plugin.py",
+  "enabled": true
+}

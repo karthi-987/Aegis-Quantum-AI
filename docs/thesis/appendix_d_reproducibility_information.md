@@ -1,0 +1,3 @@
+# Appendix D — Local Reproducibility Instructions
+
+Step-by-step terminal execution instructions...

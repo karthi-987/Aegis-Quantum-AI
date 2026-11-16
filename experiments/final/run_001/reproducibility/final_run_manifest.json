@@ -1,0 +1,28 @@
+{
+  "experiment_id": "EXP_RUN_001_AEGIS_BASE",
+  "configuration_hash": "b266ec8b44f4c842aaea486573294d101cdd6d07b28079ae0aa096f555437edd",
+  "random_seed": 42,
+  "training_duration_sec": 6287.08,
+  "best_epoch": 6,
+  "best_checkpoint": "checkpoints/best_f1.pt",
+  "test_metrics": {
+    "Accuracy": 0.8815622353937341,
+    "Balanced Accuracy": 0.6,
+    "Macro Precision": 0.5321612609881783,
+    "Macro Recall": 0.6,
+    "Macro F1": 0.559153130133236,
+    "Micro F1": 0.8815622353937341,
+    "Weighted F1": 0.8344378829860576,
+    "ROC-AUC": 0.9452464223368924,
+    "PR-AUC": 0.649178749042756,
+    "Specificity": 0.9692074848651281,
+    "Sensitivity": 0.5999999999999233,
+    "MCC": 0.8262806991501644,
+    "Cohen Kappa": 0.8101610030313908,
+    "Brier Score": 1.2312375019100714e-17,
+    "Log Loss": 0.28947553038597107
+  },
+  "hardware": "Intel/AMD Multi-Core",
+  "software": "PyTorch 2.13.0+cpu / PennyLane 0.35+",
+  "timestamp": "2026-08-09T01:15:02Z"
+}

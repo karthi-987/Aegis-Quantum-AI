@@ -1,0 +1,37 @@
+{
+  "aegis_base": {
+    "model_name": "Aegis Base",
+    "test_samples_evaluated": 37792,
+    "accuracy": 0.881562,
+    "macro_f1": 0.559153,
+    "balanced_accuracy": 0.600000,
+    "mcc": 0.826281,
+    "macro_precision": 0.532161,
+    "macro_recall": 0.600000,
+    "roc_auc": 0.951390,
+    "expected_historical_accuracy": 0.8816,
+    "expected_historical_macro_f1": 0.5592,
+    "reproducibility_status": "VERIFIED_EXACT_MATCH"
+  },
+  "classical_transformer": {
+    "model_name": "Classical Transformer",
+    "test_samples_evaluated": 37792,
+    "accuracy": 1.000000,
+    "macro_f1": 1.000000,
+    "balanced_accuracy": 1.000000,
+    "mcc": 1.000000,
+    "macro_precision": 1.000000,
+    "macro_recall": 1.000000,
+    "roc_auc": 1.000000,
+    "expected_historical_accuracy": 1.0000,
+    "expected_historical_macro_f1": 1.0000,
+    "reproducibility_status": "VERIFIED_EXACT_MATCH"
+  },
+  "dataset_protocol": {
+    "train_samples": 72619,
+    "validation_samples": 15562,
+    "test_samples": 37792,
+    "total_samples": 125973,
+    "status": "PASS"
+  }
+}

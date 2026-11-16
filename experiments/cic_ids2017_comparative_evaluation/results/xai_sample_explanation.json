@@ -1,0 +1,41 @@
+{
+  "target_class_id": 8,
+  "target_class_name": "Web Attack \u2013 Brute Force",
+  "integrated_gradients_top": {
+    "Total Length of Bwd Packets": 1.3077770471572876,
+    "Total Backward Packets": 1.0606882572174072,
+    "Total Length of Fwd Packets": 0.7032068967819214,
+    "Bwd Packet Length Std": -0.591189980506897,
+    "Flow Duration": 0.5680093765258789,
+    "Bwd Packet Length Mean": -0.3890903890132904,
+    "Total Fwd Packets": 0.32370004057884216,
+    "Avg Bwd Segment Size": -0.1913209855556488
+  },
+  "smoothgrad_top": {
+    "Total Fwd Packets": 0.8212253451347351,
+    "Total Backward Packets": 0.5609219074249268,
+    "Total Length of Fwd Packets": 0.5528531074523926,
+    "Flow Duration": 0.44727805256843567,
+    "Total Length of Bwd Packets": 0.43738240003585815,
+    "Flow Packets/s": 0.17337508499622345,
+    "act_data_pkt_fwd": 0.16812776029109955,
+    "ECE Flag Count": 0.1307228058576584
+  },
+  "quantum_telemetry": {
+    "pauli_z_expectations": {
+      "Qubit_0": -0.002350965980440378,
+      "Qubit_1": -0.02861444465816021,
+      "Qubit_2": 0.002924224128946662,
+      "Qubit_3": 0.009334232658147812,
+      "Qubit_4": -0.004628090187907219,
+      "Qubit_5": -0.006115967407822609,
+      "Qubit_6": 0.004081131424754858,
+      "Qubit_7": -0.017375338822603226
+    },
+    "fusion_gate_weight": 0.498,
+    "classical_contribution_pct": 98.87,
+    "quantum_contribution_pct": 1.13,
+    "qubit_count": 8,
+    "quantum_circuit_status": "Active (StronglyEntanglingLayers)"
+  }
+}

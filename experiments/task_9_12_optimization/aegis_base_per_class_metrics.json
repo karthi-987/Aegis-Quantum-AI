@@ -1,0 +1,45 @@
+{
+  "Normal": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 20032.0
+  },
+  "DoS": {
+    "precision": 0.6608063049408912,
+    "recall": 1.0,
+    "f1-score": 0.79576565066618,
+    "support": 8720.0
+  },
+  "Probe": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 4564.0
+  },
+  "R2L": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 3384.0
+  },
+  "U2R": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 1092.0
+  },
+  "accuracy": 0.8815622353937341,
+  "macro avg": {
+    "precision": 0.5321612609881783,
+    "recall": 0.6,
+    "f1-score": 0.559153130133236,
+    "support": 37792.0
+  },
+  "weighted avg": {
+    "precision": 0.8032978137988085,
+    "recall": 0.8815622353937341,
+    "f1-score": 0.8344378829860576,
+    "support": 37792.0
+  }
+}

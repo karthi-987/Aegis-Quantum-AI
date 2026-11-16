@@ -1,0 +1,25 @@
+graph TD
+    subgraph Research Workstation
+        CLI[run_pipeline.py CLI]
+    end
+
+    subgraph GPU Compute Server
+        PyTorch[PyTorch Engine]
+        Trainer[AegisTrainer]
+    end
+
+    subgraph Quantum Node
+        PQC[Pennylane Quantum Simulator]
+    end
+
+    subgraph Cloud Infrastructure
+        API[FastAPI REST API]
+        DB[(PostgreSQL / MLflow)]
+        Dashboard[Streamlit Dashboard]
+    end
+
+    CLI --> Trainer
+    Trainer --> PyTorch
+    PyTorch --> PQC
+    Trainer --> DB
+    API --> Dashboard

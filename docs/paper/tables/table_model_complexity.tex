@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\caption{Model complexity comparison. Quantum Params: trainable PQC angles.}
+\label{tab:model_complexity}
+\centering
+\begin{tabular}{lcccc}
+\hline
+\textbf{Model} & \textbf{Parameters (M)} & \textbf{VRAM (MB)} & \textbf{FLOPs (G)} & \textbf{Quantum Params} \\
+\hline
+Aegis Quantum AI & 2.3 & 128.5 & 0.42 & 48 \\
+Classical Aegis & 1.8 & 95.2 & 0.35 & 0 \\
+Transformer-only & 1.2 & 72.1 & 0.28 & 0 \\
+LightGBM & 0.05 & — & — & 0 \\
+Random Forest & — & — & — & 0 \\
+MLP & 0.31 & 18.5 & 0.06 & 0 \\
+\hline
+\end{tabular}
+\end{table}

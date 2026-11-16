@@ -1,0 +1,59 @@
+{
+    "timestamp": "2026-08-04T17:13:10.541429+00:00",
+    "summary": {
+        "history": {
+            "train_loss": [
+                1.6854,
+                1.6666,
+                1.3563
+            ],
+            "val_loss": [
+                1.5825,
+                1.6433,
+                1.6909
+            ],
+            "train_acc": [
+                0.18,
+                0.28,
+                0.44
+            ],
+            "val_acc": [
+                0.4,
+                0.2,
+                0.2
+            ],
+            "learning_rate": [
+                0.001,
+                0.0009755527298894294,
+                0.0009046039886902864
+            ]
+        },
+        "best_val_loss": 1.5825,
+        "total_epochs": 3,
+        "total_elapsed_sec": 4.1,
+        "stopped_early": true,
+        "evaluation_summary": {
+            "accuracy": 0.2667,
+            "balanced_accuracy": 0.2,
+            "precision_macro": 0.0714,
+            "precision_micro": 0.2667,
+            "precision_weighted": 0.0952,
+            "recall_macro": 0.2,
+            "recall_micro": 0.2667,
+            "recall_weighted": 0.2667,
+            "f1_macro": 0.1053,
+            "f1_micro": 0.2667,
+            "f1_weighted": 0.1404,
+            "matthews_correlation_coefficient": -0.1771,
+            "cohen_kappa": -0.0784,
+            "top3_accuracy": 0.6,
+            "top5_accuracy": 1.0
+        },
+        "evaluation_report_paths": {
+            "evaluation_report_json": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_171305_48F7\\reports\\evaluation\\evaluation_report.json",
+            "metrics_json": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_171305_48F7\\reports\\evaluation\\metrics.json",
+            "classification_report_txt": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_171305_48F7\\reports\\evaluation\\classification_report.txt",
+            "evaluation_summary_csv": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_171305_48F7\\reports\\evaluation\\evaluation_summary.csv"
+        }
+    }
+}

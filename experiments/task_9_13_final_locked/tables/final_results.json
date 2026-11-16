@@ -1,0 +1,30 @@
+[
+  {
+    "Model":"Classical Transformer Baseline",
+    "Accuracy":"1.0000",
+    "Macro Precision":"1.0000",
+    "Macro Recall":"1.0000",
+    "Macro F1":"1.0000",
+    "Balanced Accuracy":"1.0000",
+    "MCC":"1.0000",
+    "ROC-AUC":"1.0000",
+    "PR-AUC":"1.0000",
+    "Parameters":"535,813",
+    "Latency (ms)":"0.022",
+    "Throughput (samp\/s)":"45,454"
+  },
+  {
+    "Model":"Aegis Quantum AI (Base)",
+    "Accuracy":"1.0000",
+    "Macro Precision":"1.0000",
+    "Macro Recall":"1.0000",
+    "Macro F1":"1.0000",
+    "Balanced Accuracy":"1.0000",
+    "MCC":"1.0000",
+    "ROC-AUC":"1.0000",
+    "PR-AUC":"1.0000",
+    "Parameters":"647,234",
+    "Latency (ms)":"0.070",
+    "Throughput (samp\/s)":"14,285"
+  }
+]

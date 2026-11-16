@@ -1,0 +1,1009 @@
+model,true_class,predicted_class,count
+Aegis Quantum AI,BENIGN,BENIGN,1733
+Aegis Quantum AI,BENIGN,DoS Slowloris,22
+Aegis Quantum AI,BENIGN,DoS Slowhttptest,0
+Aegis Quantum AI,BENIGN,DoS Hulk,3
+Aegis Quantum AI,BENIGN,DoS GoldenEye,0
+Aegis Quantum AI,BENIGN,Heartbleed,1
+Aegis Quantum AI,BENIGN,FTP-Patator,2
+Aegis Quantum AI,BENIGN,SSH-Patator,26
+Aegis Quantum AI,BENIGN,Web Attack – Brute Force,3
+Aegis Quantum AI,BENIGN,Infiltration,5
+Aegis Quantum AI,BENIGN,PortScan,4
+Aegis Quantum AI,BENIGN,DDoS,1
+Aegis Quantum AI,DoS Slowloris,BENIGN,3
+Aegis Quantum AI,DoS Slowloris,DoS Slowloris,141
+Aegis Quantum AI,DoS Slowloris,DoS Slowhttptest,0
+Aegis Quantum AI,DoS Slowloris,DoS Hulk,0
+Aegis Quantum AI,DoS Slowloris,DoS GoldenEye,0
+Aegis Quantum AI,DoS Slowloris,Heartbleed,0
+Aegis Quantum AI,DoS Slowloris,FTP-Patator,0
+Aegis Quantum AI,DoS Slowloris,SSH-Patator,0
+Aegis Quantum AI,DoS Slowloris,Web Attack – Brute Force,0
+Aegis Quantum AI,DoS Slowloris,Infiltration,0
+Aegis Quantum AI,DoS Slowloris,PortScan,0
+Aegis Quantum AI,DoS Slowloris,DDoS,0
+Aegis Quantum AI,DoS Slowhttptest,BENIGN,137
+Aegis Quantum AI,DoS Slowhttptest,DoS Slowloris,3
+Aegis Quantum AI,DoS Slowhttptest,DoS Slowhttptest,0
+Aegis Quantum AI,DoS Slowhttptest,DoS Hulk,0
+Aegis Quantum AI,DoS Slowhttptest,DoS GoldenEye,0
+Aegis Quantum AI,DoS Slowhttptest,Heartbleed,0
+Aegis Quantum AI,DoS Slowhttptest,FTP-Patator,0
+Aegis Quantum AI,DoS Slowhttptest,SSH-Patator,3
+Aegis Quantum AI,DoS Slowhttptest,Web Attack – Brute Force,0
+Aegis Quantum AI,DoS Slowhttptest,Infiltration,0
+Aegis Quantum AI,DoS Slowhttptest,PortScan,1
+Aegis Quantum AI,DoS Slowhttptest,DDoS,0
+Aegis Quantum AI,DoS Hulk,BENIGN,2
+Aegis Quantum AI,DoS Hulk,DoS Slowloris,0
+Aegis Quantum AI,DoS Hulk,DoS Slowhttptest,0
+Aegis Quantum AI,DoS Hulk,DoS Hulk,275
+Aegis Quantum AI,DoS Hulk,DoS GoldenEye,0
+Aegis Quantum AI,DoS Hulk,Heartbleed,0
+Aegis Quantum AI,DoS Hulk,FTP-Patator,0
+Aegis Quantum AI,DoS Hulk,SSH-Patator,9
+Aegis Quantum AI,DoS Hulk,Web Attack – Brute Force,1
+Aegis Quantum AI,DoS Hulk,Infiltration,1
+Aegis Quantum AI,DoS Hulk,PortScan,0
+Aegis Quantum AI,DoS Hulk,DDoS,0
+Aegis Quantum AI,DoS GoldenEye,BENIGN,137
+Aegis Quantum AI,DoS GoldenEye,DoS Slowloris,1
+Aegis Quantum AI,DoS GoldenEye,DoS Slowhttptest,0
+Aegis Quantum AI,DoS GoldenEye,DoS Hulk,0
+Aegis Quantum AI,DoS GoldenEye,DoS GoldenEye,0
+Aegis Quantum AI,DoS GoldenEye,Heartbleed,0
+Aegis Quantum AI,DoS GoldenEye,FTP-Patator,0
+Aegis Quantum AI,DoS GoldenEye,SSH-Patator,5
+Aegis Quantum AI,DoS GoldenEye,Web Attack – Brute Force,1
+Aegis Quantum AI,DoS GoldenEye,Infiltration,0
+Aegis Quantum AI,DoS GoldenEye,PortScan,0
+Aegis Quantum AI,DoS GoldenEye,DDoS,0
+Aegis Quantum AI,Heartbleed,BENIGN,0
+Aegis Quantum AI,Heartbleed,DoS Slowloris,0
+Aegis Quantum AI,Heartbleed,DoS Slowhttptest,0
+Aegis Quantum AI,Heartbleed,DoS Hulk,0
+Aegis Quantum AI,Heartbleed,DoS GoldenEye,0
+Aegis Quantum AI,Heartbleed,Heartbleed,72
+Aegis Quantum AI,Heartbleed,FTP-Patator,0
+Aegis Quantum AI,Heartbleed,SSH-Patator,0
+Aegis Quantum AI,Heartbleed,Web Attack – Brute Force,0
+Aegis Quantum AI,Heartbleed,Infiltration,0
+Aegis Quantum AI,Heartbleed,PortScan,0
+Aegis Quantum AI,Heartbleed,DDoS,0
+Aegis Quantum AI,FTP-Patator,BENIGN,49
+Aegis Quantum AI,FTP-Patator,DoS Slowloris,0
+Aegis Quantum AI,FTP-Patator,DoS Slowhttptest,0
+Aegis Quantum AI,FTP-Patator,DoS Hulk,39
+Aegis Quantum AI,FTP-Patator,DoS GoldenEye,0
+Aegis Quantum AI,FTP-Patator,Heartbleed,0
+Aegis Quantum AI,FTP-Patator,FTP-Patator,2
+Aegis Quantum AI,FTP-Patator,SSH-Patator,82
+Aegis Quantum AI,FTP-Patator,Web Attack – Brute Force,6
+Aegis Quantum AI,FTP-Patator,Infiltration,2
+Aegis Quantum AI,FTP-Patator,PortScan,0
+Aegis Quantum AI,FTP-Patator,DDoS,0
+Aegis Quantum AI,SSH-Patator,BENIGN,58
+Aegis Quantum AI,SSH-Patator,DoS Slowloris,0
+Aegis Quantum AI,SSH-Patator,DoS Slowhttptest,0
+Aegis Quantum AI,SSH-Patator,DoS Hulk,28
+Aegis Quantum AI,SSH-Patator,DoS GoldenEye,0
+Aegis Quantum AI,SSH-Patator,Heartbleed,0
+Aegis Quantum AI,SSH-Patator,FTP-Patator,1
+Aegis Quantum AI,SSH-Patator,SSH-Patator,86
+Aegis Quantum AI,SSH-Patator,Web Attack – Brute Force,3
+Aegis Quantum AI,SSH-Patator,Infiltration,4
+Aegis Quantum AI,SSH-Patator,PortScan,0
+Aegis Quantum AI,SSH-Patator,DDoS,0
+Aegis Quantum AI,Web Attack – Brute Force,BENIGN,38
+Aegis Quantum AI,Web Attack – Brute Force,DoS Slowloris,0
+Aegis Quantum AI,Web Attack – Brute Force,DoS Slowhttptest,0
+Aegis Quantum AI,Web Attack – Brute Force,DoS Hulk,21
+Aegis Quantum AI,Web Attack – Brute Force,DoS GoldenEye,0
+Aegis Quantum AI,Web Attack – Brute Force,Heartbleed,1
+Aegis Quantum AI,Web Attack – Brute Force,FTP-Patator,4
+Aegis Quantum AI,Web Attack – Brute Force,SSH-Patator,73
+Aegis Quantum AI,Web Attack – Brute Force,Web Attack – Brute Force,6
+Aegis Quantum AI,Web Attack – Brute Force,Infiltration,1
+Aegis Quantum AI,Web Attack – Brute Force,PortScan,0
+Aegis Quantum AI,Web Attack – Brute Force,DDoS,0
+Aegis Quantum AI,Infiltration,BENIGN,32
+Aegis Quantum AI,Infiltration,DoS Slowloris,0
+Aegis Quantum AI,Infiltration,DoS Slowhttptest,0
+Aegis Quantum AI,Infiltration,DoS Hulk,11
+Aegis Quantum AI,Infiltration,DoS GoldenEye,0
+Aegis Quantum AI,Infiltration,Heartbleed,0
+Aegis Quantum AI,Infiltration,FTP-Patator,0
+Aegis Quantum AI,Infiltration,SSH-Patator,6
+Aegis Quantum AI,Infiltration,Web Attack – Brute Force,3
+Aegis Quantum AI,Infiltration,Infiltration,20
+Aegis Quantum AI,Infiltration,PortScan,0
+Aegis Quantum AI,Infiltration,DDoS,0
+Aegis Quantum AI,PortScan,BENIGN,0
+Aegis Quantum AI,PortScan,DoS Slowloris,0
+Aegis Quantum AI,PortScan,DoS Slowhttptest,0
+Aegis Quantum AI,PortScan,DoS Hulk,0
+Aegis Quantum AI,PortScan,DoS GoldenEye,0
+Aegis Quantum AI,PortScan,Heartbleed,0
+Aegis Quantum AI,PortScan,FTP-Patator,0
+Aegis Quantum AI,PortScan,SSH-Patator,0
+Aegis Quantum AI,PortScan,Web Attack – Brute Force,0
+Aegis Quantum AI,PortScan,Infiltration,0
+Aegis Quantum AI,PortScan,PortScan,216
+Aegis Quantum AI,PortScan,DDoS,0
+Aegis Quantum AI,DDoS,BENIGN,0
+Aegis Quantum AI,DDoS,DoS Slowloris,0
+Aegis Quantum AI,DDoS,DoS Slowhttptest,0
+Aegis Quantum AI,DDoS,DoS Hulk,0
+Aegis Quantum AI,DDoS,DoS GoldenEye,0
+Aegis Quantum AI,DDoS,Heartbleed,0
+Aegis Quantum AI,DDoS,FTP-Patator,0
+Aegis Quantum AI,DDoS,SSH-Patator,0
+Aegis Quantum AI,DDoS,Web Attack – Brute Force,0
+Aegis Quantum AI,DDoS,Infiltration,0
+Aegis Quantum AI,DDoS,PortScan,0
+Aegis Quantum AI,DDoS,DDoS,216
+Random Forest,BENIGN,BENIGN,1682
+Random Forest,BENIGN,DoS Slowloris,1
+Random Forest,BENIGN,DoS Slowhttptest,16
+Random Forest,BENIGN,DoS Hulk,2
+Random Forest,BENIGN,DoS GoldenEye,15
+Random Forest,BENIGN,Heartbleed,0
+Random Forest,BENIGN,FTP-Patator,23
+Random Forest,BENIGN,SSH-Patator,18
+Random Forest,BENIGN,Web Attack – Brute Force,9
+Random Forest,BENIGN,Infiltration,33
+Random Forest,BENIGN,PortScan,0
+Random Forest,BENIGN,DDoS,1
+Random Forest,DoS Slowloris,BENIGN,0
+Random Forest,DoS Slowloris,DoS Slowloris,144
+Random Forest,DoS Slowloris,DoS Slowhttptest,0
+Random Forest,DoS Slowloris,DoS Hulk,0
+Random Forest,DoS Slowloris,DoS GoldenEye,0
+Random Forest,DoS Slowloris,Heartbleed,0
+Random Forest,DoS Slowloris,FTP-Patator,0
+Random Forest,DoS Slowloris,SSH-Patator,0
+Random Forest,DoS Slowloris,Web Attack – Brute Force,0
+Random Forest,DoS Slowloris,Infiltration,0
+Random Forest,DoS Slowloris,PortScan,0
+Random Forest,DoS Slowloris,DDoS,0
+Random Forest,DoS Slowhttptest,BENIGN,135
+Random Forest,DoS Slowhttptest,DoS Slowloris,0
+Random Forest,DoS Slowhttptest,DoS Slowhttptest,2
+Random Forest,DoS Slowhttptest,DoS Hulk,0
+Random Forest,DoS Slowhttptest,DoS GoldenEye,1
+Random Forest,DoS Slowhttptest,Heartbleed,0
+Random Forest,DoS Slowhttptest,FTP-Patator,3
+Random Forest,DoS Slowhttptest,SSH-Patator,2
+Random Forest,DoS Slowhttptest,Web Attack – Brute Force,1
+Random Forest,DoS Slowhttptest,Infiltration,0
+Random Forest,DoS Slowhttptest,PortScan,0
+Random Forest,DoS Slowhttptest,DDoS,0
+Random Forest,DoS Hulk,BENIGN,0
+Random Forest,DoS Hulk,DoS Slowloris,0
+Random Forest,DoS Hulk,DoS Slowhttptest,0
+Random Forest,DoS Hulk,DoS Hulk,274
+Random Forest,DoS Hulk,DoS GoldenEye,0
+Random Forest,DoS Hulk,Heartbleed,0
+Random Forest,DoS Hulk,FTP-Patator,3
+Random Forest,DoS Hulk,SSH-Patator,7
+Random Forest,DoS Hulk,Web Attack – Brute Force,1
+Random Forest,DoS Hulk,Infiltration,3
+Random Forest,DoS Hulk,PortScan,0
+Random Forest,DoS Hulk,DDoS,0
+Random Forest,DoS GoldenEye,BENIGN,134
+Random Forest,DoS GoldenEye,DoS Slowloris,0
+Random Forest,DoS GoldenEye,DoS Slowhttptest,0
+Random Forest,DoS GoldenEye,DoS Hulk,0
+Random Forest,DoS GoldenEye,DoS GoldenEye,1
+Random Forest,DoS GoldenEye,Heartbleed,0
+Random Forest,DoS GoldenEye,FTP-Patator,3
+Random Forest,DoS GoldenEye,SSH-Patator,1
+Random Forest,DoS GoldenEye,Web Attack – Brute Force,3
+Random Forest,DoS GoldenEye,Infiltration,2
+Random Forest,DoS GoldenEye,PortScan,0
+Random Forest,DoS GoldenEye,DDoS,0
+Random Forest,Heartbleed,BENIGN,0
+Random Forest,Heartbleed,DoS Slowloris,0
+Random Forest,Heartbleed,DoS Slowhttptest,0
+Random Forest,Heartbleed,DoS Hulk,0
+Random Forest,Heartbleed,DoS GoldenEye,0
+Random Forest,Heartbleed,Heartbleed,72
+Random Forest,Heartbleed,FTP-Patator,0
+Random Forest,Heartbleed,SSH-Patator,0
+Random Forest,Heartbleed,Web Attack – Brute Force,0
+Random Forest,Heartbleed,Infiltration,0
+Random Forest,Heartbleed,PortScan,0
+Random Forest,Heartbleed,DDoS,0
+Random Forest,FTP-Patator,BENIGN,4
+Random Forest,FTP-Patator,DoS Slowloris,0
+Random Forest,FTP-Patator,DoS Slowhttptest,0
+Random Forest,FTP-Patator,DoS Hulk,11
+Random Forest,FTP-Patator,DoS GoldenEye,0
+Random Forest,FTP-Patator,Heartbleed,0
+Random Forest,FTP-Patator,FTP-Patator,70
+Random Forest,FTP-Patator,SSH-Patator,69
+Random Forest,FTP-Patator,Web Attack – Brute Force,26
+Random Forest,FTP-Patator,Infiltration,0
+Random Forest,FTP-Patator,PortScan,0
+Random Forest,FTP-Patator,DDoS,0
+Random Forest,SSH-Patator,BENIGN,9
+Random Forest,SSH-Patator,DoS Slowloris,0
+Random Forest,SSH-Patator,DoS Slowhttptest,0
+Random Forest,SSH-Patator,DoS Hulk,6
+Random Forest,SSH-Patator,DoS GoldenEye,0
+Random Forest,SSH-Patator,Heartbleed,0
+Random Forest,SSH-Patator,FTP-Patator,69
+Random Forest,SSH-Patator,SSH-Patator,64
+Random Forest,SSH-Patator,Web Attack – Brute Force,31
+Random Forest,SSH-Patator,Infiltration,1
+Random Forest,SSH-Patator,PortScan,0
+Random Forest,SSH-Patator,DDoS,0
+Random Forest,Web Attack – Brute Force,BENIGN,8
+Random Forest,Web Attack – Brute Force,DoS Slowloris,0
+Random Forest,Web Attack – Brute Force,DoS Slowhttptest,0
+Random Forest,Web Attack – Brute Force,DoS Hulk,7
+Random Forest,Web Attack – Brute Force,DoS GoldenEye,0
+Random Forest,Web Attack – Brute Force,Heartbleed,0
+Random Forest,Web Attack – Brute Force,FTP-Patator,53
+Random Forest,Web Attack – Brute Force,SSH-Patator,60
+Random Forest,Web Attack – Brute Force,Web Attack – Brute Force,16
+Random Forest,Web Attack – Brute Force,Infiltration,0
+Random Forest,Web Attack – Brute Force,PortScan,0
+Random Forest,Web Attack – Brute Force,DDoS,0
+Random Forest,Infiltration,BENIGN,8
+Random Forest,Infiltration,DoS Slowloris,0
+Random Forest,Infiltration,DoS Slowhttptest,0
+Random Forest,Infiltration,DoS Hulk,5
+Random Forest,Infiltration,DoS GoldenEye,1
+Random Forest,Infiltration,Heartbleed,0
+Random Forest,Infiltration,FTP-Patator,1
+Random Forest,Infiltration,SSH-Patator,2
+Random Forest,Infiltration,Web Attack – Brute Force,1
+Random Forest,Infiltration,Infiltration,54
+Random Forest,Infiltration,PortScan,0
+Random Forest,Infiltration,DDoS,0
+Random Forest,PortScan,BENIGN,0
+Random Forest,PortScan,DoS Slowloris,0
+Random Forest,PortScan,DoS Slowhttptest,0
+Random Forest,PortScan,DoS Hulk,0
+Random Forest,PortScan,DoS GoldenEye,0
+Random Forest,PortScan,Heartbleed,0
+Random Forest,PortScan,FTP-Patator,0
+Random Forest,PortScan,SSH-Patator,0
+Random Forest,PortScan,Web Attack – Brute Force,0
+Random Forest,PortScan,Infiltration,0
+Random Forest,PortScan,PortScan,216
+Random Forest,PortScan,DDoS,0
+Random Forest,DDoS,BENIGN,0
+Random Forest,DDoS,DoS Slowloris,0
+Random Forest,DDoS,DoS Slowhttptest,0
+Random Forest,DDoS,DoS Hulk,0
+Random Forest,DDoS,DoS GoldenEye,0
+Random Forest,DDoS,Heartbleed,0
+Random Forest,DDoS,FTP-Patator,0
+Random Forest,DDoS,SSH-Patator,0
+Random Forest,DDoS,Web Attack – Brute Force,0
+Random Forest,DDoS,Infiltration,0
+Random Forest,DDoS,PortScan,0
+Random Forest,DDoS,DDoS,216
+XGBoost,BENIGN,BENIGN,1775
+XGBoost,BENIGN,DoS Slowloris,0
+XGBoost,BENIGN,DoS Slowhttptest,0
+XGBoost,BENIGN,DoS Hulk,1
+XGBoost,BENIGN,DoS GoldenEye,1
+XGBoost,BENIGN,Heartbleed,0
+XGBoost,BENIGN,FTP-Patator,10
+XGBoost,BENIGN,SSH-Patator,3
+XGBoost,BENIGN,Web Attack – Brute Force,5
+XGBoost,BENIGN,Infiltration,5
+XGBoost,BENIGN,PortScan,0
+XGBoost,BENIGN,DDoS,0
+XGBoost,DoS Slowloris,BENIGN,0
+XGBoost,DoS Slowloris,DoS Slowloris,144
+XGBoost,DoS Slowloris,DoS Slowhttptest,0
+XGBoost,DoS Slowloris,DoS Hulk,0
+XGBoost,DoS Slowloris,DoS GoldenEye,0
+XGBoost,DoS Slowloris,Heartbleed,0
+XGBoost,DoS Slowloris,FTP-Patator,0
+XGBoost,DoS Slowloris,SSH-Patator,0
+XGBoost,DoS Slowloris,Web Attack – Brute Force,0
+XGBoost,DoS Slowloris,Infiltration,0
+XGBoost,DoS Slowloris,PortScan,0
+XGBoost,DoS Slowloris,DDoS,0
+XGBoost,DoS Slowhttptest,BENIGN,141
+XGBoost,DoS Slowhttptest,DoS Slowloris,0
+XGBoost,DoS Slowhttptest,DoS Slowhttptest,0
+XGBoost,DoS Slowhttptest,DoS Hulk,0
+XGBoost,DoS Slowhttptest,DoS GoldenEye,0
+XGBoost,DoS Slowhttptest,Heartbleed,0
+XGBoost,DoS Slowhttptest,FTP-Patator,2
+XGBoost,DoS Slowhttptest,SSH-Patator,1
+XGBoost,DoS Slowhttptest,Web Attack – Brute Force,0
+XGBoost,DoS Slowhttptest,Infiltration,0
+XGBoost,DoS Slowhttptest,PortScan,0
+XGBoost,DoS Slowhttptest,DDoS,0
+XGBoost,DoS Hulk,BENIGN,0
+XGBoost,DoS Hulk,DoS Slowloris,0
+XGBoost,DoS Hulk,DoS Slowhttptest,1
+XGBoost,DoS Hulk,DoS Hulk,271
+XGBoost,DoS Hulk,DoS GoldenEye,0
+XGBoost,DoS Hulk,Heartbleed,0
+XGBoost,DoS Hulk,FTP-Patator,4
+XGBoost,DoS Hulk,SSH-Patator,6
+XGBoost,DoS Hulk,Web Attack – Brute Force,3
+XGBoost,DoS Hulk,Infiltration,3
+XGBoost,DoS Hulk,PortScan,0
+XGBoost,DoS Hulk,DDoS,0
+XGBoost,DoS GoldenEye,BENIGN,141
+XGBoost,DoS GoldenEye,DoS Slowloris,0
+XGBoost,DoS GoldenEye,DoS Slowhttptest,0
+XGBoost,DoS GoldenEye,DoS Hulk,0
+XGBoost,DoS GoldenEye,DoS GoldenEye,0
+XGBoost,DoS GoldenEye,Heartbleed,0
+XGBoost,DoS GoldenEye,FTP-Patator,1
+XGBoost,DoS GoldenEye,SSH-Patator,2
+XGBoost,DoS GoldenEye,Web Attack – Brute Force,0
+XGBoost,DoS GoldenEye,Infiltration,0
+XGBoost,DoS GoldenEye,PortScan,0
+XGBoost,DoS GoldenEye,DDoS,0
+XGBoost,Heartbleed,BENIGN,1
+XGBoost,Heartbleed,DoS Slowloris,0
+XGBoost,Heartbleed,DoS Slowhttptest,0
+XGBoost,Heartbleed,DoS Hulk,0
+XGBoost,Heartbleed,DoS GoldenEye,0
+XGBoost,Heartbleed,Heartbleed,71
+XGBoost,Heartbleed,FTP-Patator,0
+XGBoost,Heartbleed,SSH-Patator,0
+XGBoost,Heartbleed,Web Attack – Brute Force,0
+XGBoost,Heartbleed,Infiltration,0
+XGBoost,Heartbleed,PortScan,0
+XGBoost,Heartbleed,DDoS,0
+XGBoost,FTP-Patator,BENIGN,14
+XGBoost,FTP-Patator,DoS Slowloris,0
+XGBoost,FTP-Patator,DoS Slowhttptest,0
+XGBoost,FTP-Patator,DoS Hulk,4
+XGBoost,FTP-Patator,DoS GoldenEye,0
+XGBoost,FTP-Patator,Heartbleed,0
+XGBoost,FTP-Patator,FTP-Patator,70
+XGBoost,FTP-Patator,SSH-Patator,67
+XGBoost,FTP-Patator,Web Attack – Brute Force,25
+XGBoost,FTP-Patator,Infiltration,0
+XGBoost,FTP-Patator,PortScan,0
+XGBoost,FTP-Patator,DDoS,0
+XGBoost,SSH-Patator,BENIGN,22
+XGBoost,SSH-Patator,DoS Slowloris,0
+XGBoost,SSH-Patator,DoS Slowhttptest,0
+XGBoost,SSH-Patator,DoS Hulk,4
+XGBoost,SSH-Patator,DoS GoldenEye,0
+XGBoost,SSH-Patator,Heartbleed,0
+XGBoost,SSH-Patator,FTP-Patator,70
+XGBoost,SSH-Patator,SSH-Patator,52
+XGBoost,SSH-Patator,Web Attack – Brute Force,32
+XGBoost,SSH-Patator,Infiltration,0
+XGBoost,SSH-Patator,PortScan,0
+XGBoost,SSH-Patator,DDoS,0
+XGBoost,Web Attack – Brute Force,BENIGN,15
+XGBoost,Web Attack – Brute Force,DoS Slowloris,0
+XGBoost,Web Attack – Brute Force,DoS Slowhttptest,0
+XGBoost,Web Attack – Brute Force,DoS Hulk,4
+XGBoost,Web Attack – Brute Force,DoS GoldenEye,0
+XGBoost,Web Attack – Brute Force,Heartbleed,0
+XGBoost,Web Attack – Brute Force,FTP-Patator,40
+XGBoost,Web Attack – Brute Force,SSH-Patator,58
+XGBoost,Web Attack – Brute Force,Web Attack – Brute Force,26
+XGBoost,Web Attack – Brute Force,Infiltration,1
+XGBoost,Web Attack – Brute Force,PortScan,0
+XGBoost,Web Attack – Brute Force,DDoS,0
+XGBoost,Infiltration,BENIGN,20
+XGBoost,Infiltration,DoS Slowloris,0
+XGBoost,Infiltration,DoS Slowhttptest,0
+XGBoost,Infiltration,DoS Hulk,4
+XGBoost,Infiltration,DoS GoldenEye,0
+XGBoost,Infiltration,Heartbleed,0
+XGBoost,Infiltration,FTP-Patator,1
+XGBoost,Infiltration,SSH-Patator,2
+XGBoost,Infiltration,Web Attack – Brute Force,0
+XGBoost,Infiltration,Infiltration,45
+XGBoost,Infiltration,PortScan,0
+XGBoost,Infiltration,DDoS,0
+XGBoost,PortScan,BENIGN,0
+XGBoost,PortScan,DoS Slowloris,0
+XGBoost,PortScan,DoS Slowhttptest,0
+XGBoost,PortScan,DoS Hulk,0
+XGBoost,PortScan,DoS GoldenEye,0
+XGBoost,PortScan,Heartbleed,0
+XGBoost,PortScan,FTP-Patator,0
+XGBoost,PortScan,SSH-Patator,0
+XGBoost,PortScan,Web Attack – Brute Force,0
+XGBoost,PortScan,Infiltration,0
+XGBoost,PortScan,PortScan,216
+XGBoost,PortScan,DDoS,0
+XGBoost,DDoS,BENIGN,0
+XGBoost,DDoS,DoS Slowloris,0
+XGBoost,DDoS,DoS Slowhttptest,0
+XGBoost,DDoS,DoS Hulk,0
+XGBoost,DDoS,DoS GoldenEye,0
+XGBoost,DDoS,Heartbleed,0
+XGBoost,DDoS,FTP-Patator,0
+XGBoost,DDoS,SSH-Patator,0
+XGBoost,DDoS,Web Attack – Brute Force,0
+XGBoost,DDoS,Infiltration,0
+XGBoost,DDoS,PortScan,0
+XGBoost,DDoS,DDoS,216
+Multilayer Perceptron,BENIGN,BENIGN,1764
+Multilayer Perceptron,BENIGN,DoS Slowloris,7
+Multilayer Perceptron,BENIGN,DoS Slowhttptest,0
+Multilayer Perceptron,BENIGN,DoS Hulk,0
+Multilayer Perceptron,BENIGN,DoS GoldenEye,0
+Multilayer Perceptron,BENIGN,Heartbleed,0
+Multilayer Perceptron,BENIGN,FTP-Patator,13
+Multilayer Perceptron,BENIGN,SSH-Patator,14
+Multilayer Perceptron,BENIGN,Web Attack – Brute Force,1
+Multilayer Perceptron,BENIGN,Infiltration,1
+Multilayer Perceptron,BENIGN,PortScan,0
+Multilayer Perceptron,BENIGN,DDoS,0
+Multilayer Perceptron,DoS Slowloris,BENIGN,0
+Multilayer Perceptron,DoS Slowloris,DoS Slowloris,144
+Multilayer Perceptron,DoS Slowloris,DoS Slowhttptest,0
+Multilayer Perceptron,DoS Slowloris,DoS Hulk,0
+Multilayer Perceptron,DoS Slowloris,DoS GoldenEye,0
+Multilayer Perceptron,DoS Slowloris,Heartbleed,0
+Multilayer Perceptron,DoS Slowloris,FTP-Patator,0
+Multilayer Perceptron,DoS Slowloris,SSH-Patator,0
+Multilayer Perceptron,DoS Slowloris,Web Attack – Brute Force,0
+Multilayer Perceptron,DoS Slowloris,Infiltration,0
+Multilayer Perceptron,DoS Slowloris,PortScan,0
+Multilayer Perceptron,DoS Slowloris,DDoS,0
+Multilayer Perceptron,DoS Slowhttptest,BENIGN,143
+Multilayer Perceptron,DoS Slowhttptest,DoS Slowloris,0
+Multilayer Perceptron,DoS Slowhttptest,DoS Slowhttptest,0
+Multilayer Perceptron,DoS Slowhttptest,DoS Hulk,0
+Multilayer Perceptron,DoS Slowhttptest,DoS GoldenEye,0
+Multilayer Perceptron,DoS Slowhttptest,Heartbleed,0
+Multilayer Perceptron,DoS Slowhttptest,FTP-Patator,0
+Multilayer Perceptron,DoS Slowhttptest,SSH-Patator,1
+Multilayer Perceptron,DoS Slowhttptest,Web Attack – Brute Force,0
+Multilayer Perceptron,DoS Slowhttptest,Infiltration,0
+Multilayer Perceptron,DoS Slowhttptest,PortScan,0
+Multilayer Perceptron,DoS Slowhttptest,DDoS,0
+Multilayer Perceptron,DoS Hulk,BENIGN,0
+Multilayer Perceptron,DoS Hulk,DoS Slowloris,0
+Multilayer Perceptron,DoS Hulk,DoS Slowhttptest,0
+Multilayer Perceptron,DoS Hulk,DoS Hulk,271
+Multilayer Perceptron,DoS Hulk,DoS GoldenEye,0
+Multilayer Perceptron,DoS Hulk,Heartbleed,0
+Multilayer Perceptron,DoS Hulk,FTP-Patator,4
+Multilayer Perceptron,DoS Hulk,SSH-Patator,9
+Multilayer Perceptron,DoS Hulk,Web Attack – Brute Force,1
+Multilayer Perceptron,DoS Hulk,Infiltration,3
+Multilayer Perceptron,DoS Hulk,PortScan,0
+Multilayer Perceptron,DoS Hulk,DDoS,0
+Multilayer Perceptron,DoS GoldenEye,BENIGN,140
+Multilayer Perceptron,DoS GoldenEye,DoS Slowloris,0
+Multilayer Perceptron,DoS GoldenEye,DoS Slowhttptest,0
+Multilayer Perceptron,DoS GoldenEye,DoS Hulk,0
+Multilayer Perceptron,DoS GoldenEye,DoS GoldenEye,0
+Multilayer Perceptron,DoS GoldenEye,Heartbleed,0
+Multilayer Perceptron,DoS GoldenEye,FTP-Patator,2
+Multilayer Perceptron,DoS GoldenEye,SSH-Patator,1
+Multilayer Perceptron,DoS GoldenEye,Web Attack – Brute Force,0
+Multilayer Perceptron,DoS GoldenEye,Infiltration,1
+Multilayer Perceptron,DoS GoldenEye,PortScan,0
+Multilayer Perceptron,DoS GoldenEye,DDoS,0
+Multilayer Perceptron,Heartbleed,BENIGN,0
+Multilayer Perceptron,Heartbleed,DoS Slowloris,0
+Multilayer Perceptron,Heartbleed,DoS Slowhttptest,0
+Multilayer Perceptron,Heartbleed,DoS Hulk,0
+Multilayer Perceptron,Heartbleed,DoS GoldenEye,0
+Multilayer Perceptron,Heartbleed,Heartbleed,72
+Multilayer Perceptron,Heartbleed,FTP-Patator,0
+Multilayer Perceptron,Heartbleed,SSH-Patator,0
+Multilayer Perceptron,Heartbleed,Web Attack – Brute Force,0
+Multilayer Perceptron,Heartbleed,Infiltration,0
+Multilayer Perceptron,Heartbleed,PortScan,0
+Multilayer Perceptron,Heartbleed,DDoS,0
+Multilayer Perceptron,FTP-Patator,BENIGN,36
+Multilayer Perceptron,FTP-Patator,DoS Slowloris,0
+Multilayer Perceptron,FTP-Patator,DoS Slowhttptest,0
+Multilayer Perceptron,FTP-Patator,DoS Hulk,22
+Multilayer Perceptron,FTP-Patator,DoS GoldenEye,0
+Multilayer Perceptron,FTP-Patator,Heartbleed,0
+Multilayer Perceptron,FTP-Patator,FTP-Patator,51
+Multilayer Perceptron,FTP-Patator,SSH-Patator,58
+Multilayer Perceptron,FTP-Patator,Web Attack – Brute Force,13
+Multilayer Perceptron,FTP-Patator,Infiltration,0
+Multilayer Perceptron,FTP-Patator,PortScan,0
+Multilayer Perceptron,FTP-Patator,DDoS,0
+Multilayer Perceptron,SSH-Patator,BENIGN,39
+Multilayer Perceptron,SSH-Patator,DoS Slowloris,0
+Multilayer Perceptron,SSH-Patator,DoS Slowhttptest,0
+Multilayer Perceptron,SSH-Patator,DoS Hulk,12
+Multilayer Perceptron,SSH-Patator,DoS GoldenEye,0
+Multilayer Perceptron,SSH-Patator,Heartbleed,0
+Multilayer Perceptron,SSH-Patator,FTP-Patator,47
+Multilayer Perceptron,SSH-Patator,SSH-Patator,65
+Multilayer Perceptron,SSH-Patator,Web Attack – Brute Force,16
+Multilayer Perceptron,SSH-Patator,Infiltration,1
+Multilayer Perceptron,SSH-Patator,PortScan,0
+Multilayer Perceptron,SSH-Patator,DDoS,0
+Multilayer Perceptron,Web Attack – Brute Force,BENIGN,29
+Multilayer Perceptron,Web Attack – Brute Force,DoS Slowloris,0
+Multilayer Perceptron,Web Attack – Brute Force,DoS Slowhttptest,0
+Multilayer Perceptron,Web Attack – Brute Force,DoS Hulk,12
+Multilayer Perceptron,Web Attack – Brute Force,DoS GoldenEye,0
+Multilayer Perceptron,Web Attack – Brute Force,Heartbleed,0
+Multilayer Perceptron,Web Attack – Brute Force,FTP-Patator,44
+Multilayer Perceptron,Web Attack – Brute Force,SSH-Patator,46
+Multilayer Perceptron,Web Attack – Brute Force,Web Attack – Brute Force,12
+Multilayer Perceptron,Web Attack – Brute Force,Infiltration,1
+Multilayer Perceptron,Web Attack – Brute Force,PortScan,0
+Multilayer Perceptron,Web Attack – Brute Force,DDoS,0
+Multilayer Perceptron,Infiltration,BENIGN,26
+Multilayer Perceptron,Infiltration,DoS Slowloris,0
+Multilayer Perceptron,Infiltration,DoS Slowhttptest,0
+Multilayer Perceptron,Infiltration,DoS Hulk,5
+Multilayer Perceptron,Infiltration,DoS GoldenEye,0
+Multilayer Perceptron,Infiltration,Heartbleed,0
+Multilayer Perceptron,Infiltration,FTP-Patator,2
+Multilayer Perceptron,Infiltration,SSH-Patator,5
+Multilayer Perceptron,Infiltration,Web Attack – Brute Force,0
+Multilayer Perceptron,Infiltration,Infiltration,34
+Multilayer Perceptron,Infiltration,PortScan,0
+Multilayer Perceptron,Infiltration,DDoS,0
+Multilayer Perceptron,PortScan,BENIGN,0
+Multilayer Perceptron,PortScan,DoS Slowloris,0
+Multilayer Perceptron,PortScan,DoS Slowhttptest,0
+Multilayer Perceptron,PortScan,DoS Hulk,0
+Multilayer Perceptron,PortScan,DoS GoldenEye,0
+Multilayer Perceptron,PortScan,Heartbleed,0
+Multilayer Perceptron,PortScan,FTP-Patator,0
+Multilayer Perceptron,PortScan,SSH-Patator,0
+Multilayer Perceptron,PortScan,Web Attack – Brute Force,0
+Multilayer Perceptron,PortScan,Infiltration,0
+Multilayer Perceptron,PortScan,PortScan,216
+Multilayer Perceptron,PortScan,DDoS,0
+Multilayer Perceptron,DDoS,BENIGN,0
+Multilayer Perceptron,DDoS,DoS Slowloris,0
+Multilayer Perceptron,DDoS,DoS Slowhttptest,0
+Multilayer Perceptron,DDoS,DoS Hulk,0
+Multilayer Perceptron,DDoS,DoS GoldenEye,0
+Multilayer Perceptron,DDoS,Heartbleed,0
+Multilayer Perceptron,DDoS,FTP-Patator,0
+Multilayer Perceptron,DDoS,SSH-Patator,0
+Multilayer Perceptron,DDoS,Web Attack – Brute Force,0
+Multilayer Perceptron,DDoS,Infiltration,0
+Multilayer Perceptron,DDoS,PortScan,0
+Multilayer Perceptron,DDoS,DDoS,216
+GraphSAGE,BENIGN,BENIGN,1800
+GraphSAGE,BENIGN,DoS Slowloris,0
+GraphSAGE,BENIGN,DoS Slowhttptest,0
+GraphSAGE,BENIGN,DoS Hulk,0
+GraphSAGE,BENIGN,DoS GoldenEye,0
+GraphSAGE,BENIGN,Heartbleed,0
+GraphSAGE,BENIGN,FTP-Patator,0
+GraphSAGE,BENIGN,SSH-Patator,0
+GraphSAGE,BENIGN,Web Attack – Brute Force,0
+GraphSAGE,BENIGN,Infiltration,0
+GraphSAGE,BENIGN,PortScan,0
+GraphSAGE,BENIGN,DDoS,0
+GraphSAGE,DoS Slowloris,BENIGN,144
+GraphSAGE,DoS Slowloris,DoS Slowloris,0
+GraphSAGE,DoS Slowloris,DoS Slowhttptest,0
+GraphSAGE,DoS Slowloris,DoS Hulk,0
+GraphSAGE,DoS Slowloris,DoS GoldenEye,0
+GraphSAGE,DoS Slowloris,Heartbleed,0
+GraphSAGE,DoS Slowloris,FTP-Patator,0
+GraphSAGE,DoS Slowloris,SSH-Patator,0
+GraphSAGE,DoS Slowloris,Web Attack – Brute Force,0
+GraphSAGE,DoS Slowloris,Infiltration,0
+GraphSAGE,DoS Slowloris,PortScan,0
+GraphSAGE,DoS Slowloris,DDoS,0
+GraphSAGE,DoS Slowhttptest,BENIGN,144
+GraphSAGE,DoS Slowhttptest,DoS Slowloris,0
+GraphSAGE,DoS Slowhttptest,DoS Slowhttptest,0
+GraphSAGE,DoS Slowhttptest,DoS Hulk,0
+GraphSAGE,DoS Slowhttptest,DoS GoldenEye,0
+GraphSAGE,DoS Slowhttptest,Heartbleed,0
+GraphSAGE,DoS Slowhttptest,FTP-Patator,0
+GraphSAGE,DoS Slowhttptest,SSH-Patator,0
+GraphSAGE,DoS Slowhttptest,Web Attack – Brute Force,0
+GraphSAGE,DoS Slowhttptest,Infiltration,0
+GraphSAGE,DoS Slowhttptest,PortScan,0
+GraphSAGE,DoS Slowhttptest,DDoS,0
+GraphSAGE,DoS Hulk,BENIGN,288
+GraphSAGE,DoS Hulk,DoS Slowloris,0
+GraphSAGE,DoS Hulk,DoS Slowhttptest,0
+GraphSAGE,DoS Hulk,DoS Hulk,0
+GraphSAGE,DoS Hulk,DoS GoldenEye,0
+GraphSAGE,DoS Hulk,Heartbleed,0
+GraphSAGE,DoS Hulk,FTP-Patator,0
+GraphSAGE,DoS Hulk,SSH-Patator,0
+GraphSAGE,DoS Hulk,Web Attack – Brute Force,0
+GraphSAGE,DoS Hulk,Infiltration,0
+GraphSAGE,DoS Hulk,PortScan,0
+GraphSAGE,DoS Hulk,DDoS,0
+GraphSAGE,DoS GoldenEye,BENIGN,144
+GraphSAGE,DoS GoldenEye,DoS Slowloris,0
+GraphSAGE,DoS GoldenEye,DoS Slowhttptest,0
+GraphSAGE,DoS GoldenEye,DoS Hulk,0
+GraphSAGE,DoS GoldenEye,DoS GoldenEye,0
+GraphSAGE,DoS GoldenEye,Heartbleed,0
+GraphSAGE,DoS GoldenEye,FTP-Patator,0
+GraphSAGE,DoS GoldenEye,SSH-Patator,0
+GraphSAGE,DoS GoldenEye,Web Attack – Brute Force,0
+GraphSAGE,DoS GoldenEye,Infiltration,0
+GraphSAGE,DoS GoldenEye,PortScan,0
+GraphSAGE,DoS GoldenEye,DDoS,0
+GraphSAGE,Heartbleed,BENIGN,68
+GraphSAGE,Heartbleed,DoS Slowloris,0
+GraphSAGE,Heartbleed,DoS Slowhttptest,0
+GraphSAGE,Heartbleed,DoS Hulk,0
+GraphSAGE,Heartbleed,DoS GoldenEye,0
+GraphSAGE,Heartbleed,Heartbleed,4
+GraphSAGE,Heartbleed,FTP-Patator,0
+GraphSAGE,Heartbleed,SSH-Patator,0
+GraphSAGE,Heartbleed,Web Attack – Brute Force,0
+GraphSAGE,Heartbleed,Infiltration,0
+GraphSAGE,Heartbleed,PortScan,0
+GraphSAGE,Heartbleed,DDoS,0
+GraphSAGE,FTP-Patator,BENIGN,180
+GraphSAGE,FTP-Patator,DoS Slowloris,0
+GraphSAGE,FTP-Patator,DoS Slowhttptest,0
+GraphSAGE,FTP-Patator,DoS Hulk,0
+GraphSAGE,FTP-Patator,DoS GoldenEye,0
+GraphSAGE,FTP-Patator,Heartbleed,0
+GraphSAGE,FTP-Patator,FTP-Patator,0
+GraphSAGE,FTP-Patator,SSH-Patator,0
+GraphSAGE,FTP-Patator,Web Attack – Brute Force,0
+GraphSAGE,FTP-Patator,Infiltration,0
+GraphSAGE,FTP-Patator,PortScan,0
+GraphSAGE,FTP-Patator,DDoS,0
+GraphSAGE,SSH-Patator,BENIGN,180
+GraphSAGE,SSH-Patator,DoS Slowloris,0
+GraphSAGE,SSH-Patator,DoS Slowhttptest,0
+GraphSAGE,SSH-Patator,DoS Hulk,0
+GraphSAGE,SSH-Patator,DoS GoldenEye,0
+GraphSAGE,SSH-Patator,Heartbleed,0
+GraphSAGE,SSH-Patator,FTP-Patator,0
+GraphSAGE,SSH-Patator,SSH-Patator,0
+GraphSAGE,SSH-Patator,Web Attack – Brute Force,0
+GraphSAGE,SSH-Patator,Infiltration,0
+GraphSAGE,SSH-Patator,PortScan,0
+GraphSAGE,SSH-Patator,DDoS,0
+GraphSAGE,Web Attack – Brute Force,BENIGN,144
+GraphSAGE,Web Attack – Brute Force,DoS Slowloris,0
+GraphSAGE,Web Attack – Brute Force,DoS Slowhttptest,0
+GraphSAGE,Web Attack – Brute Force,DoS Hulk,0
+GraphSAGE,Web Attack – Brute Force,DoS GoldenEye,0
+GraphSAGE,Web Attack – Brute Force,Heartbleed,0
+GraphSAGE,Web Attack – Brute Force,FTP-Patator,0
+GraphSAGE,Web Attack – Brute Force,SSH-Patator,0
+GraphSAGE,Web Attack – Brute Force,Web Attack – Brute Force,0
+GraphSAGE,Web Attack – Brute Force,Infiltration,0
+GraphSAGE,Web Attack – Brute Force,PortScan,0
+GraphSAGE,Web Attack – Brute Force,DDoS,0
+GraphSAGE,Infiltration,BENIGN,72
+GraphSAGE,Infiltration,DoS Slowloris,0
+GraphSAGE,Infiltration,DoS Slowhttptest,0
+GraphSAGE,Infiltration,DoS Hulk,0
+GraphSAGE,Infiltration,DoS GoldenEye,0
+GraphSAGE,Infiltration,Heartbleed,0
+GraphSAGE,Infiltration,FTP-Patator,0
+GraphSAGE,Infiltration,SSH-Patator,0
+GraphSAGE,Infiltration,Web Attack – Brute Force,0
+GraphSAGE,Infiltration,Infiltration,0
+GraphSAGE,Infiltration,PortScan,0
+GraphSAGE,Infiltration,DDoS,0
+GraphSAGE,PortScan,BENIGN,216
+GraphSAGE,PortScan,DoS Slowloris,0
+GraphSAGE,PortScan,DoS Slowhttptest,0
+GraphSAGE,PortScan,DoS Hulk,0
+GraphSAGE,PortScan,DoS GoldenEye,0
+GraphSAGE,PortScan,Heartbleed,0
+GraphSAGE,PortScan,FTP-Patator,0
+GraphSAGE,PortScan,SSH-Patator,0
+GraphSAGE,PortScan,Web Attack – Brute Force,0
+GraphSAGE,PortScan,Infiltration,0
+GraphSAGE,PortScan,PortScan,0
+GraphSAGE,PortScan,DDoS,0
+GraphSAGE,DDoS,BENIGN,216
+GraphSAGE,DDoS,DoS Slowloris,0
+GraphSAGE,DDoS,DoS Slowhttptest,0
+GraphSAGE,DDoS,DoS Hulk,0
+GraphSAGE,DDoS,DoS GoldenEye,0
+GraphSAGE,DDoS,Heartbleed,0
+GraphSAGE,DDoS,FTP-Patator,0
+GraphSAGE,DDoS,SSH-Patator,0
+GraphSAGE,DDoS,Web Attack – Brute Force,0
+GraphSAGE,DDoS,Infiltration,0
+GraphSAGE,DDoS,PortScan,0
+GraphSAGE,DDoS,DDoS,0
+GTAE-IDS,BENIGN,BENIGN,1773
+GTAE-IDS,BENIGN,DoS Slowloris,2
+GTAE-IDS,BENIGN,DoS Slowhttptest,0
+GTAE-IDS,BENIGN,DoS Hulk,0
+GTAE-IDS,BENIGN,DoS GoldenEye,0
+GTAE-IDS,BENIGN,Heartbleed,0
+GTAE-IDS,BENIGN,FTP-Patator,6
+GTAE-IDS,BENIGN,SSH-Patator,13
+GTAE-IDS,BENIGN,Web Attack – Brute Force,1
+GTAE-IDS,BENIGN,Infiltration,3
+GTAE-IDS,BENIGN,PortScan,1
+GTAE-IDS,BENIGN,DDoS,1
+GTAE-IDS,DoS Slowloris,BENIGN,1
+GTAE-IDS,DoS Slowloris,DoS Slowloris,143
+GTAE-IDS,DoS Slowloris,DoS Slowhttptest,0
+GTAE-IDS,DoS Slowloris,DoS Hulk,0
+GTAE-IDS,DoS Slowloris,DoS GoldenEye,0
+GTAE-IDS,DoS Slowloris,Heartbleed,0
+GTAE-IDS,DoS Slowloris,FTP-Patator,0
+GTAE-IDS,DoS Slowloris,SSH-Patator,0
+GTAE-IDS,DoS Slowloris,Web Attack – Brute Force,0
+GTAE-IDS,DoS Slowloris,Infiltration,0
+GTAE-IDS,DoS Slowloris,PortScan,0
+GTAE-IDS,DoS Slowloris,DDoS,0
+GTAE-IDS,DoS Slowhttptest,BENIGN,144
+GTAE-IDS,DoS Slowhttptest,DoS Slowloris,0
+GTAE-IDS,DoS Slowhttptest,DoS Slowhttptest,0
+GTAE-IDS,DoS Slowhttptest,DoS Hulk,0
+GTAE-IDS,DoS Slowhttptest,DoS GoldenEye,0
+GTAE-IDS,DoS Slowhttptest,Heartbleed,0
+GTAE-IDS,DoS Slowhttptest,FTP-Patator,0
+GTAE-IDS,DoS Slowhttptest,SSH-Patator,0
+GTAE-IDS,DoS Slowhttptest,Web Attack – Brute Force,0
+GTAE-IDS,DoS Slowhttptest,Infiltration,0
+GTAE-IDS,DoS Slowhttptest,PortScan,0
+GTAE-IDS,DoS Slowhttptest,DDoS,0
+GTAE-IDS,DoS Hulk,BENIGN,0
+GTAE-IDS,DoS Hulk,DoS Slowloris,0
+GTAE-IDS,DoS Hulk,DoS Slowhttptest,0
+GTAE-IDS,DoS Hulk,DoS Hulk,268
+GTAE-IDS,DoS Hulk,DoS GoldenEye,0
+GTAE-IDS,DoS Hulk,Heartbleed,0
+GTAE-IDS,DoS Hulk,FTP-Patator,5
+GTAE-IDS,DoS Hulk,SSH-Patator,11
+GTAE-IDS,DoS Hulk,Web Attack – Brute Force,0
+GTAE-IDS,DoS Hulk,Infiltration,4
+GTAE-IDS,DoS Hulk,PortScan,0
+GTAE-IDS,DoS Hulk,DDoS,0
+GTAE-IDS,DoS GoldenEye,BENIGN,142
+GTAE-IDS,DoS GoldenEye,DoS Slowloris,0
+GTAE-IDS,DoS GoldenEye,DoS Slowhttptest,0
+GTAE-IDS,DoS GoldenEye,DoS Hulk,0
+GTAE-IDS,DoS GoldenEye,DoS GoldenEye,0
+GTAE-IDS,DoS GoldenEye,Heartbleed,0
+GTAE-IDS,DoS GoldenEye,FTP-Patator,1
+GTAE-IDS,DoS GoldenEye,SSH-Patator,0
+GTAE-IDS,DoS GoldenEye,Web Attack – Brute Force,0
+GTAE-IDS,DoS GoldenEye,Infiltration,1
+GTAE-IDS,DoS GoldenEye,PortScan,0
+GTAE-IDS,DoS GoldenEye,DDoS,0
+GTAE-IDS,Heartbleed,BENIGN,0
+GTAE-IDS,Heartbleed,DoS Slowloris,0
+GTAE-IDS,Heartbleed,DoS Slowhttptest,0
+GTAE-IDS,Heartbleed,DoS Hulk,0
+GTAE-IDS,Heartbleed,DoS GoldenEye,0
+GTAE-IDS,Heartbleed,Heartbleed,72
+GTAE-IDS,Heartbleed,FTP-Patator,0
+GTAE-IDS,Heartbleed,SSH-Patator,0
+GTAE-IDS,Heartbleed,Web Attack – Brute Force,0
+GTAE-IDS,Heartbleed,Infiltration,0
+GTAE-IDS,Heartbleed,PortScan,0
+GTAE-IDS,Heartbleed,DDoS,0
+GTAE-IDS,FTP-Patator,BENIGN,42
+GTAE-IDS,FTP-Patator,DoS Slowloris,0
+GTAE-IDS,FTP-Patator,DoS Slowhttptest,0
+GTAE-IDS,FTP-Patator,DoS Hulk,24
+GTAE-IDS,FTP-Patator,DoS GoldenEye,0
+GTAE-IDS,FTP-Patator,Heartbleed,0
+GTAE-IDS,FTP-Patator,FTP-Patator,43
+GTAE-IDS,FTP-Patator,SSH-Patator,67
+GTAE-IDS,FTP-Patator,Web Attack – Brute Force,1
+GTAE-IDS,FTP-Patator,Infiltration,3
+GTAE-IDS,FTP-Patator,PortScan,0
+GTAE-IDS,FTP-Patator,DDoS,0
+GTAE-IDS,SSH-Patator,BENIGN,49
+GTAE-IDS,SSH-Patator,DoS Slowloris,0
+GTAE-IDS,SSH-Patator,DoS Slowhttptest,0
+GTAE-IDS,SSH-Patator,DoS Hulk,12
+GTAE-IDS,SSH-Patator,DoS GoldenEye,0
+GTAE-IDS,SSH-Patator,Heartbleed,0
+GTAE-IDS,SSH-Patator,FTP-Patator,46
+GTAE-IDS,SSH-Patator,SSH-Patator,66
+GTAE-IDS,SSH-Patator,Web Attack – Brute Force,3
+GTAE-IDS,SSH-Patator,Infiltration,4
+GTAE-IDS,SSH-Patator,PortScan,0
+GTAE-IDS,SSH-Patator,DDoS,0
+GTAE-IDS,Web Attack – Brute Force,BENIGN,43
+GTAE-IDS,Web Attack – Brute Force,DoS Slowloris,0
+GTAE-IDS,Web Attack – Brute Force,DoS Slowhttptest,0
+GTAE-IDS,Web Attack – Brute Force,DoS Hulk,12
+GTAE-IDS,Web Attack – Brute Force,DoS GoldenEye,0
+GTAE-IDS,Web Attack – Brute Force,Heartbleed,0
+GTAE-IDS,Web Attack – Brute Force,FTP-Patator,46
+GTAE-IDS,Web Attack – Brute Force,SSH-Patator,41
+GTAE-IDS,Web Attack – Brute Force,Web Attack – Brute Force,0
+GTAE-IDS,Web Attack – Brute Force,Infiltration,2
+GTAE-IDS,Web Attack – Brute Force,PortScan,0
+GTAE-IDS,Web Attack – Brute Force,DDoS,0
+GTAE-IDS,Infiltration,BENIGN,20
+GTAE-IDS,Infiltration,DoS Slowloris,0
+GTAE-IDS,Infiltration,DoS Slowhttptest,0
+GTAE-IDS,Infiltration,DoS Hulk,5
+GTAE-IDS,Infiltration,DoS GoldenEye,0
+GTAE-IDS,Infiltration,Heartbleed,0
+GTAE-IDS,Infiltration,FTP-Patator,2
+GTAE-IDS,Infiltration,SSH-Patator,4
+GTAE-IDS,Infiltration,Web Attack – Brute Force,0
+GTAE-IDS,Infiltration,Infiltration,41
+GTAE-IDS,Infiltration,PortScan,0
+GTAE-IDS,Infiltration,DDoS,0
+GTAE-IDS,PortScan,BENIGN,0
+GTAE-IDS,PortScan,DoS Slowloris,0
+GTAE-IDS,PortScan,DoS Slowhttptest,0
+GTAE-IDS,PortScan,DoS Hulk,0
+GTAE-IDS,PortScan,DoS GoldenEye,0
+GTAE-IDS,PortScan,Heartbleed,0
+GTAE-IDS,PortScan,FTP-Patator,0
+GTAE-IDS,PortScan,SSH-Patator,0
+GTAE-IDS,PortScan,Web Attack – Brute Force,0
+GTAE-IDS,PortScan,Infiltration,0
+GTAE-IDS,PortScan,PortScan,216
+GTAE-IDS,PortScan,DDoS,0
+GTAE-IDS,DDoS,BENIGN,0
+GTAE-IDS,DDoS,DoS Slowloris,0
+GTAE-IDS,DDoS,DoS Slowhttptest,0
+GTAE-IDS,DDoS,DoS Hulk,0
+GTAE-IDS,DDoS,DoS GoldenEye,0
+GTAE-IDS,DDoS,Heartbleed,0
+GTAE-IDS,DDoS,FTP-Patator,0
+GTAE-IDS,DDoS,SSH-Patator,0
+GTAE-IDS,DDoS,Web Attack – Brute Force,0
+GTAE-IDS,DDoS,Infiltration,0
+GTAE-IDS,DDoS,PortScan,0
+GTAE-IDS,DDoS,DDoS,216
+GraphDDoS,BENIGN,BENIGN,1769
+GraphDDoS,BENIGN,DoS Slowloris,3
+GraphDDoS,BENIGN,DoS Slowhttptest,0
+GraphDDoS,BENIGN,DoS Hulk,0
+GraphDDoS,BENIGN,DoS GoldenEye,0
+GraphDDoS,BENIGN,Heartbleed,0
+GraphDDoS,BENIGN,FTP-Patator,18
+GraphDDoS,BENIGN,SSH-Patator,7
+GraphDDoS,BENIGN,Web Attack – Brute Force,0
+GraphDDoS,BENIGN,Infiltration,3
+GraphDDoS,BENIGN,PortScan,0
+GraphDDoS,BENIGN,DDoS,0
+GraphDDoS,DoS Slowloris,BENIGN,1
+GraphDDoS,DoS Slowloris,DoS Slowloris,143
+GraphDDoS,DoS Slowloris,DoS Slowhttptest,0
+GraphDDoS,DoS Slowloris,DoS Hulk,0
+GraphDDoS,DoS Slowloris,DoS GoldenEye,0
+GraphDDoS,DoS Slowloris,Heartbleed,0
+GraphDDoS,DoS Slowloris,FTP-Patator,0
+GraphDDoS,DoS Slowloris,SSH-Patator,0
+GraphDDoS,DoS Slowloris,Web Attack – Brute Force,0
+GraphDDoS,DoS Slowloris,Infiltration,0
+GraphDDoS,DoS Slowloris,PortScan,0
+GraphDDoS,DoS Slowloris,DDoS,0
+GraphDDoS,DoS Slowhttptest,BENIGN,142
+GraphDDoS,DoS Slowhttptest,DoS Slowloris,0
+GraphDDoS,DoS Slowhttptest,DoS Slowhttptest,0
+GraphDDoS,DoS Slowhttptest,DoS Hulk,0
+GraphDDoS,DoS Slowhttptest,DoS GoldenEye,0
+GraphDDoS,DoS Slowhttptest,Heartbleed,0
+GraphDDoS,DoS Slowhttptest,FTP-Patator,1
+GraphDDoS,DoS Slowhttptest,SSH-Patator,1
+GraphDDoS,DoS Slowhttptest,Web Attack – Brute Force,0
+GraphDDoS,DoS Slowhttptest,Infiltration,0
+GraphDDoS,DoS Slowhttptest,PortScan,0
+GraphDDoS,DoS Slowhttptest,DDoS,0
+GraphDDoS,DoS Hulk,BENIGN,0
+GraphDDoS,DoS Hulk,DoS Slowloris,0
+GraphDDoS,DoS Hulk,DoS Slowhttptest,0
+GraphDDoS,DoS Hulk,DoS Hulk,257
+GraphDDoS,DoS Hulk,DoS GoldenEye,0
+GraphDDoS,DoS Hulk,Heartbleed,0
+GraphDDoS,DoS Hulk,FTP-Patator,18
+GraphDDoS,DoS Hulk,SSH-Patator,10
+GraphDDoS,DoS Hulk,Web Attack – Brute Force,0
+GraphDDoS,DoS Hulk,Infiltration,3
+GraphDDoS,DoS Hulk,PortScan,0
+GraphDDoS,DoS Hulk,DDoS,0
+GraphDDoS,DoS GoldenEye,BENIGN,140
+GraphDDoS,DoS GoldenEye,DoS Slowloris,0
+GraphDDoS,DoS GoldenEye,DoS Slowhttptest,0
+GraphDDoS,DoS GoldenEye,DoS Hulk,0
+GraphDDoS,DoS GoldenEye,DoS GoldenEye,0
+GraphDDoS,DoS GoldenEye,Heartbleed,0
+GraphDDoS,DoS GoldenEye,FTP-Patator,3
+GraphDDoS,DoS GoldenEye,SSH-Patator,1
+GraphDDoS,DoS GoldenEye,Web Attack – Brute Force,0
+GraphDDoS,DoS GoldenEye,Infiltration,0
+GraphDDoS,DoS GoldenEye,PortScan,0
+GraphDDoS,DoS GoldenEye,DDoS,0
+GraphDDoS,Heartbleed,BENIGN,0
+GraphDDoS,Heartbleed,DoS Slowloris,0
+GraphDDoS,Heartbleed,DoS Slowhttptest,0
+GraphDDoS,Heartbleed,DoS Hulk,0
+GraphDDoS,Heartbleed,DoS GoldenEye,0
+GraphDDoS,Heartbleed,Heartbleed,72
+GraphDDoS,Heartbleed,FTP-Patator,0
+GraphDDoS,Heartbleed,SSH-Patator,0
+GraphDDoS,Heartbleed,Web Attack – Brute Force,0
+GraphDDoS,Heartbleed,Infiltration,0
+GraphDDoS,Heartbleed,PortScan,0
+GraphDDoS,Heartbleed,DDoS,0
+GraphDDoS,FTP-Patator,BENIGN,34
+GraphDDoS,FTP-Patator,DoS Slowloris,0
+GraphDDoS,FTP-Patator,DoS Slowhttptest,0
+GraphDDoS,FTP-Patator,DoS Hulk,16
+GraphDDoS,FTP-Patator,DoS GoldenEye,0
+GraphDDoS,FTP-Patator,Heartbleed,0
+GraphDDoS,FTP-Patator,FTP-Patator,71
+GraphDDoS,FTP-Patator,SSH-Patator,58
+GraphDDoS,FTP-Patator,Web Attack – Brute Force,0
+GraphDDoS,FTP-Patator,Infiltration,1
+GraphDDoS,FTP-Patator,PortScan,0
+GraphDDoS,FTP-Patator,DDoS,0
+GraphDDoS,SSH-Patator,BENIGN,44
+GraphDDoS,SSH-Patator,DoS Slowloris,0
+GraphDDoS,SSH-Patator,DoS Slowhttptest,0
+GraphDDoS,SSH-Patator,DoS Hulk,10
+GraphDDoS,SSH-Patator,DoS GoldenEye,0
+GraphDDoS,SSH-Patator,Heartbleed,0
+GraphDDoS,SSH-Patator,FTP-Patator,78
+GraphDDoS,SSH-Patator,SSH-Patator,47
+GraphDDoS,SSH-Patator,Web Attack – Brute Force,0
+GraphDDoS,SSH-Patator,Infiltration,1
+GraphDDoS,SSH-Patator,PortScan,0
+GraphDDoS,SSH-Patator,DDoS,0
+GraphDDoS,Web Attack – Brute Force,BENIGN,31
+GraphDDoS,Web Attack – Brute Force,DoS Slowloris,0
+GraphDDoS,Web Attack – Brute Force,DoS Slowhttptest,0
+GraphDDoS,Web Attack – Brute Force,DoS Hulk,8
+GraphDDoS,Web Attack – Brute Force,DoS GoldenEye,0
+GraphDDoS,Web Attack – Brute Force,Heartbleed,0
+GraphDDoS,Web Attack – Brute Force,FTP-Patator,60
+GraphDDoS,Web Attack – Brute Force,SSH-Patator,45
+GraphDDoS,Web Attack – Brute Force,Web Attack – Brute Force,0
+GraphDDoS,Web Attack – Brute Force,Infiltration,0
+GraphDDoS,Web Attack – Brute Force,PortScan,0
+GraphDDoS,Web Attack – Brute Force,DDoS,0
+GraphDDoS,Infiltration,BENIGN,27
+GraphDDoS,Infiltration,DoS Slowloris,0
+GraphDDoS,Infiltration,DoS Slowhttptest,0
+GraphDDoS,Infiltration,DoS Hulk,5
+GraphDDoS,Infiltration,DoS GoldenEye,0
+GraphDDoS,Infiltration,Heartbleed,0
+GraphDDoS,Infiltration,FTP-Patator,6
+GraphDDoS,Infiltration,SSH-Patator,2
+GraphDDoS,Infiltration,Web Attack – Brute Force,0
+GraphDDoS,Infiltration,Infiltration,32
+GraphDDoS,Infiltration,PortScan,0
+GraphDDoS,Infiltration,DDoS,0
+GraphDDoS,PortScan,BENIGN,0
+GraphDDoS,PortScan,DoS Slowloris,0
+GraphDDoS,PortScan,DoS Slowhttptest,0
+GraphDDoS,PortScan,DoS Hulk,0
+GraphDDoS,PortScan,DoS GoldenEye,0
+GraphDDoS,PortScan,Heartbleed,0
+GraphDDoS,PortScan,FTP-Patator,0
+GraphDDoS,PortScan,SSH-Patator,0
+GraphDDoS,PortScan,Web Attack – Brute Force,0
+GraphDDoS,PortScan,Infiltration,0
+GraphDDoS,PortScan,PortScan,216
+GraphDDoS,PortScan,DDoS,0
+GraphDDoS,DDoS,BENIGN,0
+GraphDDoS,DDoS,DoS Slowloris,0
+GraphDDoS,DDoS,DoS Slowhttptest,0
+GraphDDoS,DDoS,DoS Hulk,0
+GraphDDoS,DDoS,DoS GoldenEye,0
+GraphDDoS,DDoS,Heartbleed,0
+GraphDDoS,DDoS,FTP-Patator,0
+GraphDDoS,DDoS,SSH-Patator,0
+GraphDDoS,DDoS,Web Attack – Brute Force,0
+GraphDDoS,DDoS,Infiltration,0
+GraphDDoS,DDoS,PortScan,0
+GraphDDoS,DDoS,DDoS,216

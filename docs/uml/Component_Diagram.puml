@@ -1,0 +1,26 @@
+@startuml Component_Diagram
+skinparam componentStyle uml2
+
+package "Aegis Core System" {
+    [AI Module
+(AegisQuantumAI)] as AI
+    [Training Module
+(AegisTrainer)] as Training
+    [Benchmark Module
+(Latency/Memory)] as Bench
+    [Explainability Module
+(SHAP/LIME/Saliency)] as XAI
+    [Experiment Tracker
+(MLflow/W&B Sync)] as ExpTrack
+    [Dashboard Module
+(Streamlit UI)] as UI
+}
+
+[Raw Dataset / CSV] --> Training
+Training --> AI : Trains
+AI --> Bench : Profiles
+AI --> XAI : Explains
+Training --> ExpTrack : Logs Run
+Bench --> UI : Displays Metrics
+XAI --> UI : Visualizes SHAP
+@enduml

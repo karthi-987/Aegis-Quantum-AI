@@ -1,0 +1,52 @@
+{
+  "pipeline_name": "aegis_pipeline",
+  "status": "FAILED",
+  "output_dir": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\results\\pipeline",
+  "elapsed_sec": 0.006,
+  "stage_results": {
+    "dataset": {
+      "stage_name": "dataset",
+      "status": "FAILED",
+      "elapsed_sec": 0.0,
+      "error": "No dataset directory or file path provided to AegisDataPipeline.",
+      "attempts": 1
+    }
+  },
+  "artifacts": {
+    "total_artifacts": 1,
+    "total_size_bytes": 454,
+    "artifacts": {
+      "pipeline_config": {
+        "artifact_id": "pipeline_config",
+        "artifact_type": "json",
+        "stage": "pipeline",
+        "path": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\results\\pipeline\\pipeline_config.json",
+        "description": "Pipeline configuration snapshot",
+        "size_bytes": 454,
+        "registered_at": "2026-11-16T08:42:37.540808+00:00",
+        "extra": {}
+      }
+    }
+  },
+  "config": {
+    "pipeline_name": "aegis_pipeline",
+    "output_dir": "results/pipeline",
+    "stages": [
+      "dataset",
+      "training",
+      "evaluation",
+      "explainability",
+      "benchmark",
+      "report"
+    ],
+    "model_config": null,
+    "training_config": null,
+    "dataset_config": null,
+    "experiment_config": null,
+    "benchmark_config": null,
+    "explainability_config": null,
+    "dashboard_config": null,
+    "deployment_config": null,
+    "extra": {}
+  }
+}

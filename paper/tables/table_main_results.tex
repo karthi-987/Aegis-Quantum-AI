@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\caption{Main Experimental Results across Aegis Variants and Classical Baselines}
+\label{tab:main_results}
+\begin{tabular}{lcccccccc}
+\hline
+Model & Acc & Bal Acc & Prec & Rec & Macro F1 & ROC-AUC & MCC & Params \\
+\hline
+Aegis Base (Ref) & 0.8816 & 0.6000 & 0.5322 & 0.6000 & 0.5592 & 0.9452 & 0.8263 & 647,234 \\
+Aegis Small & 0.9440 & 0.7606 & 0.9485 & 0.7606 & 0.7725 & 0.9684 & 0.9151 & 100,678 \\
+Aegis Large & 1.0000 & 1.0000 & 1.0000 & 1.0000 & 1.0000 & 1.0000 & 1.0000 & 4,651,054 \\
+Transformer & 1.0000 & 1.0000 & 1.0000 & 1.0000 & 1.0000 & 1.0000 & 1.0000 & 535,813 \\
+Random Forest & 1.0000 & 0.9998 & 0.9999 & 0.9998 & 0.9999 & 1.0000 & 1.0000 & 4,000 \\
+SVM & 0.9960 & 0.9905 & 0.9985 & 0.9905 & 0.9944 & 1.0000 & 0.9938 & 4,000 \\
+MLP & 0.9740 & 0.8000 & 0.7500 & 0.8000 & 0.7714 & 0.9946 & 0.9613 & 22,405 \\
+\hline
+\end{tabular}
+\end{table*}

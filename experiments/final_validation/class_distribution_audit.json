@@ -1,0 +1,60 @@
+{
+  "train_distribution": {
+    "counts": {
+      "Normal": 38492,
+      "DoS": 16755,
+      "Probe": 8771,
+      "R2L": 6503,
+      "U2R": 2098
+    },
+    "percentages": {
+      "Normal": 53.01,
+      "DoS": 23.07,
+      "Probe": 12.08,
+      "R2L": 8.95,
+      "U2R": 2.89
+    },
+    "total_samples": 72619,
+    "imbalance_ratio": 18.35,
+    "minority_majority_ratio": 0.0545
+  },
+  "validation_distribution": {
+    "counts": {
+      "Normal": 8248,
+      "DoS": 3591,
+      "Probe": 1880,
+      "R2L": 1394,
+      "U2R": 449
+    },
+    "percentages": {
+      "Normal": 53.0,
+      "DoS": 23.08,
+      "Probe": 12.08,
+      "R2L": 8.96,
+      "U2R": 2.89
+    },
+    "total_samples": 15562,
+    "imbalance_ratio": 18.37,
+    "minority_majority_ratio": 0.0544
+  },
+  "test_distribution": {
+    "counts": {
+      "Normal": 20032,
+      "DoS": 8720,
+      "Probe": 4564,
+      "R2L": 3384,
+      "U2R": 1092
+    },
+    "percentages": {
+      "Normal": 53.01,
+      "DoS": 23.07,
+      "Probe": 12.08,
+      "R2L": 8.95,
+      "U2R": 2.89
+    },
+    "total_samples": 37792,
+    "imbalance_ratio": 18.34,
+    "minority_majority_ratio": 0.0545
+  },
+  "stratification_verified": true
+}

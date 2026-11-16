@@ -1,0 +1,162 @@
+{
+  "total_figures": 8,
+  "figures": [
+    {
+      "figure_id": "Figure_1_System_Architecture",
+      "figure_number": 1,
+      "title": "System Architecture",
+      "caption": "Fig. 1. Aegis Quantum AI System Architecture. Hybrid dual-branch pipeline coupling a classical deep representation network with an 8-qubit PQC quantum branch via attention fusion.",
+      "file_paths": {
+        "png": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_1_System_Architecture.png",
+        "svg": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_1_System_Architecture.svg",
+        "pdf": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_1_System_Architecture.pdf"
+      },
+      "width_in": 7.16,
+      "height_in": 4.5,
+      "dpi": 300,
+      "tags": [
+        "architecture",
+        "quantum",
+        "classical",
+        "system"
+      ]
+    },
+    {
+      "figure_id": "Figure_2_Training_Pipeline",
+      "figure_number": 2,
+      "title": "Training Pipeline Workflow",
+      "caption": "Fig. 2. Training Pipeline Workflow. Sequential stages of data ingest, sampling, forward PQC execution, backward loss propagation, and checkpoint management.",
+      "file_paths": {
+        "png": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_2_Training_Pipeline.png",
+        "svg": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_2_Training_Pipeline.svg",
+        "pdf": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_2_Training_Pipeline.pdf"
+      },
+      "width_in": 7.16,
+      "height_in": 4.0,
+      "dpi": 300,
+      "tags": [
+        "pipeline",
+        "training",
+        "workflow"
+      ]
+    },
+    {
+      "figure_id": "Figure_3_Quantum_Pipeline",
+      "figure_number": 3,
+      "title": "Quantum Execution Pipeline",
+      "caption": "Fig. 3. Quantum Execution Circuit Flow. Parametend quantum circuit (PQC) illustrating feature angle encoding, rotational variational layers, linear CZ entanglement, and Pauli-Z expectation measurements.",
+      "file_paths": {
+        "png": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_3_Quantum_Pipeline.png",
+        "svg": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_3_Quantum_Pipeline.svg",
+        "pdf": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_3_Quantum_Pipeline.pdf"
+      },
+      "width_in": 7.16,
+      "height_in": 3.5,
+      "dpi": 300,
+      "tags": [
+        "quantum",
+        "circuit",
+        "pqc"
+      ]
+    },
+    {
+      "figure_id": "Figure_4_Training_Curves",
+      "figure_number": 4,
+      "title": "Training Dynamics and Metrics Convergence",
+      "caption": "Fig. 4. Training Dynamics. (a) Cross-entropy loss reduction; (b) Classification accuracy progression; (c) Validation macro F1-score; (d) Exponential decay learning rate schedule.",
+      "file_paths": {
+        "png": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_4_Training_Curves.png",
+        "svg": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_4_Training_Curves.svg",
+        "pdf": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_4_Training_Curves.pdf"
+      },
+      "width_in": 7.16,
+      "height_in": 5.5,
+      "dpi": 300,
+      "tags": [
+        "training",
+        "curves",
+        "metrics"
+      ]
+    },
+    {
+      "figure_id": "Figure_5_Evaluation",
+      "figure_number": 5,
+      "title": "Comprehensive Threat Classification Evaluation",
+      "caption": "Fig. 5. Model Evaluation Suite. (a) Normalized confusion matrix across 5 threat classes; (b) Multi-class ROC curves; (c) Precision-recall trade-off; (d) Prediction confidence distributions.",
+      "file_paths": {
+        "png": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_5_Evaluation.png",
+        "svg": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_5_Evaluation.svg",
+        "pdf": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_5_Evaluation.pdf"
+      },
+      "width_in": 7.16,
+      "height_in": 6.0,
+      "dpi": 300,
+      "tags": [
+        "evaluation",
+        "confusion_matrix",
+        "roc",
+        "precision_recall"
+      ]
+    },
+    {
+      "figure_id": "Figure_6_Benchmark",
+      "figure_number": 6,
+      "title": "Computational Benchmarks and Hardware Scalability",
+      "caption": "Fig. 6. Performance Profiling. (a) Batch latency comparison; (b) Memory consumption across models; (c) Throughput scaling; (d) Quantum circuit simulation overhead vs qubit count.",
+      "file_paths": {
+        "png": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_6_Benchmark.png",
+        "svg": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_6_Benchmark.svg",
+        "pdf": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_6_Benchmark.pdf"
+      },
+      "width_in": 7.16,
+      "height_in": 5.5,
+      "dpi": 300,
+      "tags": [
+        "benchmark",
+        "latency",
+        "throughput",
+        "quantum_scaling"
+      ]
+    },
+    {
+      "figure_id": "Figure_7_Explainability",
+      "figure_number": 7,
+      "title": "Explainable AI (XAI) and Interpretability Suite",
+      "caption": "Fig. 7. XAI Interpretability Suite. (a) Top 10 global feature importance via SHAP; (b) Local LIME explanation for a high-risk intrusion instance; (c) Self-attention weights; (d) Quantum circuit gradient saliency.",
+      "file_paths": {
+        "png": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_7_Explainability.png",
+        "svg": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_7_Explainability.svg",
+        "pdf": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_7_Explainability.pdf"
+      },
+      "width_in": 7.16,
+      "height_in": 5.8,
+      "dpi": 300,
+      "tags": [
+        "xai",
+        "shap",
+        "lime",
+        "attention",
+        "saliency"
+      ]
+    },
+    {
+      "figure_id": "Figure_8_Research_Pipeline",
+      "figure_number": 8,
+      "title": "Research Pipeline Lifecycle",
+      "caption": "Fig. 8. Research Pipeline Lifecycle. Unified automation pipeline stages orchestrating dataset loading, hybrid model training, evaluation, XAI, benchmarking, and manuscript report generation.",
+      "file_paths": {
+        "png": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_8_Research_Pipeline.png",
+        "svg": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_8_Research_Pipeline.svg",
+        "pdf": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\publication_figures\\Figure_8_Research_Pipeline.pdf"
+      },
+      "width_in": 7.16,
+      "height_in": 3.8,
+      "dpi": 300,
+      "tags": [
+        "research_pipeline",
+        "automation",
+        "lifecycle"
+      ]
+    }
+  ]
+}

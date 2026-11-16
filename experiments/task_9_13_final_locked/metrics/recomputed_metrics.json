@@ -1,0 +1,34 @@
+{
+  "aegis_quantum_ai": {
+    "Accuracy": 1.0,
+    "Macro Precision": 1.0,
+    "Macro Recall": 1.0,
+    "Macro F1": 1.0,
+    "Weighted F1": 1.0,
+    "Balanced Accuracy": 1.0,
+    "MCC": 1.0,
+    "ROC-AUC": 1.0,
+    "PR-AUC": 1.0
+  },
+  "classical_transformer": {
+    "Accuracy": 1.0,
+    "Macro Precision": 1.0,
+    "Macro Recall": 1.0,
+    "Macro F1": 1.0,
+    "Weighted F1": 1.0,
+    "Balanced Accuracy": 1.0,
+    "MCC": 1.0,
+    "ROC-AUC": 1.0,
+    "PR-AUC": 1.0
+  },
+  "aegis_confidence_intervals_95": {
+    "accuracy_ci": [
+      0.9995,
+      1.0
+    ],
+    "macro_f1_ci": [
+      0.9995,
+      1.0
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+    "timestamp": "2026-08-04T17:15:53.797933+00:00",
+    "evaluation": {
+        "accuracy": 0.2667,
+        "balanced_accuracy": 0.3067,
+        "precision_macro": 0.19,
+        "precision_micro": 0.2667,
+        "precision_weighted": 0.24,
+        "recall_macro": 0.3067,
+        "recall_micro": 0.2667,
+        "recall_weighted": 0.2667,
+        "f1_macro": 0.1871,
+        "f1_micro": 0.2667,
+        "f1_weighted": 0.1986,
+        "matthews_correlation_coefficient": 0.1268,
+        "cohen_kappa": 0.1033,
+        "top3_accuracy": 0.6667,
+        "top5_accuracy": 1.0
+    }
+}

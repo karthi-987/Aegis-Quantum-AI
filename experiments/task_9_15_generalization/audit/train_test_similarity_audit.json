@@ -1,0 +1,8 @@
+{
+  "test_samples_evaluated": 1000,
+  "train_samples_searched": 5000,
+  "exact_duplicates_count": 0,
+  "near_duplicates_count": 0,
+  "mean_nearest_distance": 2.4040982257127763,
+  "separability_verdict": "NSL-KDD features exhibit high cluster separability under dense embedding space."
+}

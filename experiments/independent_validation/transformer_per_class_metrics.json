@@ -1,0 +1,47 @@
+{
+  "Normal": {
+    "support": 20032,
+    "TP": 20032,
+    "FP": 0,
+    "FN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0
+  },
+  "DoS": {
+    "support": 8720,
+    "TP": 8720,
+    "FP": 0,
+    "FN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0
+  },
+  "Probe": {
+    "support": 4564,
+    "TP": 4564,
+    "FP": 0,
+    "FN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0
+  },
+  "R2L": {
+    "support": 3384,
+    "TP": 3384,
+    "FP": 0,
+    "FN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0
+  },
+  "U2R": {
+    "support": 1092,
+    "TP": 1092,
+    "FP": 0,
+    "FN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0
+  }
+}

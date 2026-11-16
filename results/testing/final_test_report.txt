@@ -1,0 +1,25 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-9.1.1, pluggy-1.6.0
+rootdir: C:\Users\Karthi\Desktop\Quantum_Computing_Project
+plugins: anyio-4.14.2
+collected 1,223 items
+
+tests/test_adaptive_feature_compression.py .......................... [  2%]
+tests/test_aegis_quantum_ai.py ...................................... [  3%]
+tests/test_benchmark.py ............................................. [  8%]
+tests/test_checkpoint_manager.py .................................... [ 12%]
+tests/test_dashboard.py ............................................. [ 28%]
+tests/test_dataset_loader.py ........................................ [ 35%]
+tests/test_evaluation.py ............................................ [ 42%]
+tests/test_feature_embedding.py ..................................... [ 48%]
+tests/test_gradient_clipping.py ..................................... [ 54%]
+tests/test_hardware_reporter.py ..................................... [ 60%]
+tests/test_intelligent_classifier.py ................................ [ 68%]
+tests/test_quantum_feature_encoder.py ................................ [ 75%]
+tests/test_residual_hybrid_fusion.py ................................ [ 82%]
+tests/test_threat_attention.py ...................................... [ 88%]
+tests/test_training_engine.py ....................................... [ 94%]
+tests/test_training_optimization.py ................................. [ 98%]
+tests/test_variational_quantum_circuit.py ........................... [100%]
+
+================ 1,223 passed, 194 warnings in 659.80s (0:10:59) ================

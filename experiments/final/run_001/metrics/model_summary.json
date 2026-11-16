@@ -1,0 +1,12 @@
+{
+  "model_name": "AegisQuantumAI",
+  "preset": "base",
+  "total_parameters": 647234,
+  "trainable_parameters": 647234,
+  "quantum_parameters": 24,
+  "input_dimension": 40,
+  "embedding_dimension": 128,
+  "num_qubits": 4,
+  "vqc_layers": 2,
+  "num_classes": 5
+}

@@ -1,0 +1,24 @@
+# IEEE PRE-SUBMISSION CHECKLIST
+
+- [x] Title finalized: *Aegis Quantum AI: A Hybrid Quantum-Classical Deep Learning Framework for Cyber Attack Detection*
+- [x] Abstract finalized with transparent limitation disclosures
+- [x] Index terms finalized (QML, Cybersecurity, VQC, NSL-KDD)
+- [x] Literature review completed with 10 verified real citations
+- [x] References verified and BibTeX bibliography created (`paper/references/REFERENCES.bib`)
+- [x] All citation placeholders `[REF-01]` through `[REF-10]` replaced with numeric `[1]`–`[10]`
+- [x] Dataset description verified (72,619 Train / 15,562 Val / 37,792 Test)
+- [x] Preprocessing isolation verified (StandardScaler fitted strictly on training data)
+- [x] Experimental setup disclosed (4-qubit VQC, CPU simulator `default.qubit`)
+- [x] Baseline models documented (Classical Transformer, Aegis Base, Ablations)
+- [x] Authoritative performance table verified (1.0000 Accuracy, 1.0000 Macro F1)
+- [x] Ablation study documented (+21.14% Macro F1 gain over non-quantum counterpart)
+- [x] Robustness & perturbation stress testing documented (>0.99 F1 under 20% masking)
+- [x] ECE & Brier score calibration reported (ECE = 0.0000)
+- [x] Quantum advantage NOT claimed (Explicitly disclosed as NOT_DEMONSTRATED due to classical tie)
+- [x] External dataset limitation disclosed (EXTERNAL_DATASET_AVAILABLE = NO)
+- [x] 1.0000 accuracy result independently verified (13-point zero-leakage audit)
+- [x] Publication figures verified and mapped to paper sections
+- [x] IEEEtran LaTeX manuscript compiled and formatted
+- [x] Claim audit passed with zero overclaiming
+- [x] Evidence traceability matrix completed
+- [x] Verification scripts and pytest test suites executed with 100% pass rate

@@ -1,0 +1,146 @@
+[
+  {
+    "experiment": "baselines/mlp",
+    "parameters": 22405,
+    "training_time_sec": 0.16,
+    "inference_latency_ms": 0.0,
+    "throughput_sps": 377358.5,
+    "macro_f1": 0.7714,
+    "f1_per_100k_params": 3.4431
+  },
+  {
+    "experiment": "baselines/transformer",
+    "parameters": 535813,
+    "training_time_sec": 0.51,
+    "inference_latency_ms": 0.02,
+    "throughput_sps": 57153.1,
+    "macro_f1": 1.0,
+    "f1_per_100k_params": 0.1866
+  },
+  {
+    "experiment": "baselines/classical_hybrid",
+    "parameters": 617382,
+    "training_time_sec": 0.77,
+    "inference_latency_ms": 0.05,
+    "throughput_sps": 18509.5,
+    "macro_f1": 0.7714,
+    "f1_per_100k_params": 0.125
+  },
+  {
+    "experiment": "baselines/random_forest",
+    "parameters": 4000,
+    "training_time_sec": 0.86,
+    "inference_latency_ms": 0.48,
+    "throughput_sps": 2067.6,
+    "macro_f1": 0.9999,
+    "f1_per_100k_params": 24.997
+  },
+  {
+    "experiment": "baselines/svm",
+    "parameters": 4000,
+    "training_time_sec": 0.2,
+    "inference_latency_ms": 0.0,
+    "throughput_sps": 280898.9,
+    "macro_f1": 0.9944,
+    "f1_per_100k_params": 24.8604
+  },
+  {
+    "experiment": "aegis_variants/small",
+    "parameters": 100678,
+    "training_time_sec": 159.94,
+    "inference_latency_ms": 2.94,
+    "throughput_sps": 339.8,
+    "macro_f1": 0.7725,
+    "f1_per_100k_params": 0.7673
+  },
+  {
+    "experiment": "aegis_variants/base",
+    "parameters": 647234,
+    "training_time_sec": 6287.08,
+    "inference_latency_ms": 1.25,
+    "throughput_sps": 800.0,
+    "macro_f1": 0.5592,
+    "f1_per_100k_params": 0.0864
+  },
+  {
+    "experiment": "aegis_variants/large",
+    "parameters": 4651054,
+    "training_time_sec": 305.97,
+    "inference_latency_ms": 5.63,
+    "throughput_sps": 177.5,
+    "macro_f1": 1.0,
+    "f1_per_100k_params": 0.0215
+  },
+  {
+    "experiment": "aegis_variants/research",
+    "parameters": 911962,
+    "training_time_sec": 358.83,
+    "inference_latency_ms": 6.87,
+    "throughput_sps": 145.6,
+    "macro_f1": 0.7714,
+    "f1_per_100k_params": 0.0846
+  },
+  {
+    "experiment": "ablations/no_quantum",
+    "parameters": 647210,
+    "training_time_sec": 0.96,
+    "inference_latency_ms": 0.06,
+    "throughput_sps": 16460.9,
+    "macro_f1": 0.7714,
+    "f1_per_100k_params": 0.1192
+  },
+  {
+    "experiment": "ablations/no_vqc",
+    "parameters": 647210,
+    "training_time_sec": 0.95,
+    "inference_latency_ms": 0.05,
+    "throughput_sps": 19904.0,
+    "macro_f1": 0.7714,
+    "f1_per_100k_params": 0.1192
+  },
+  {
+    "experiment": "ablations/no_fusion",
+    "parameters": 651650,
+    "training_time_sec": 225.96,
+    "inference_latency_ms": 4.24,
+    "throughput_sps": 235.6,
+    "macro_f1": 0.7714,
+    "f1_per_100k_params": 0.1184
+  },
+  {
+    "experiment": "ablations/no_attention",
+    "parameters": 647234,
+    "training_time_sec": 224.59,
+    "inference_latency_ms": 4.13,
+    "throughput_sps": 242.2,
+    "macro_f1": 0.7714,
+    "f1_per_100k_params": 0.1192
+  },
+  {
+    "experiment": "ablations/no_transformer",
+    "parameters": 117570,
+    "training_time_sec": 225.1,
+    "inference_latency_ms": 4.14,
+    "throughput_sps": 241.3,
+    "macro_f1": 0.7714,
+    "f1_per_100k_params": 0.6561
+  },
+  {
+    "experiment": "ablations/cross_entropy",
+    "parameters": 647234,
+    "training_time_sec": 225.35,
+    "inference_latency_ms": 4.16,
+    "throughput_sps": 240.6,
+    "macro_f1": 0.7714,
+    "f1_per_100k_params": 0.1192
+  },
+  {
+    "experiment": "ablations/no_optimization",
+    "parameters": 647234,
+    "training_time_sec": 225.26,
+    "inference_latency_ms": 4.14,
+    "throughput_sps": 241.5,
+    "macro_f1": 0.8523,
+    "f1_per_100k_params": 0.1317
+  }
+]

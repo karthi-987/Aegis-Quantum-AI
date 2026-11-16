@@ -1,0 +1,15 @@
+sequenceDiagram
+    autonumber
+    actor Analyst
+    participant API
+    participant Model as AegisQuantumAI
+    participant XAI as AegisExplainer
+
+    Analyst->>API: predict(packet)
+    API->>Model: forward(tensor)
+    Model-->>API: logits / threat_class
+    opt Explainable AI
+        API->>XAI: explain(tensor)
+        XAI-->>API: SHAP / LIME values
+    end
+    API-->>Analyst: Threat Alert & Report

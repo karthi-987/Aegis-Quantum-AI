@@ -1,0 +1,75 @@
+experiment_name: "Task 9.9 — Final Full-Dataset Apples-to-Apples Validation"
+dataset:
+  name: "NSL-KDD"
+  hash: "DS_20260804_007"
+  splits:
+    train: 72619
+    validation: 15562
+    test: 37792
+  features: 40
+  classes: 5
+  class_names: ["Normal", "DoS", "Probe", "R2L", "U2R"]
+
+preprocessing:
+  scaler: "StandardScaler"
+  fit_target: "X_train"
+
+models:
+  - name: "Classical Transformer"
+    preset: "classical_transformer"
+    params: 535813
+    seeds: [42, 123, 2026]
+  - name: "Aegis Base"
+    preset: "base"
+    params: 647234
+    qubits: 4
+    vqc_depth: 2
+    seeds: [42]
+  - name: "Aegis Small"
+    preset: "small"
+    params: 60700
+    qubits: 4
+    vqc_depth: 1
+    seeds: [42]
+  - name: "Aegis Large"
+    preset: "large"
+    params: 3597358
+    qubits: 4
+    vqc_depth: 3
+    seeds: [42]
+  - name: "MLP"
+    preset: "mlp"
+    params: 22405
+    seeds: [42, 123, 2026]
+  - name: "Random Forest"
+    preset: "rf_100"
+    params: "N/A"
+    seeds: [42, 123, 2026]
+  - name: "SVM"
+    preset: "sgd_log_loss"
+    params: 205
+    seeds: [42, 123, 2026]
+  - name: "No Quantum"
+    preset: "no_quantum"
+    params: 647210
+    seeds: [42, 123, 2026]
+  - name: "No VQC"
+    preset: "no_vqc"
+    params: 647210
+    seeds: [42, 123, 2026]
+
+metrics:
+  - "Accuracy"
+  - "Balanced Accuracy"
+  - "Macro Precision"
+  - "Macro Recall"
+  - "Macro F1"
+  - "Weighted F1"
+  - "ROC-AUC"
+  - "PR-AUC"
+  - "MCC"
+  - "Cohen Kappa"
+  - "Log Loss"
+  - "Brier Score"
+  - "Specificity"
+  - "Sensitivity"

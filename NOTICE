@@ -1,0 +1,22 @@
+========================================================================
+Aegis Quantum AI Third-Party Software Notices
+========================================================================
+
+This application incorporates open-source components under their respective licenses:
+
+1. PyTorch (BSD-style License)
+   Copyright (c) Facebook, Inc. and its affiliates.
+2. PennyLane (Apache License 2.0)
+   Copyright (c) Xanadu Quantum Technologies Inc.
+3. PySide6 (LGPL v3 / Commercial)
+   Copyright (c) The Qt Company Ltd.
+4. SHAP (MIT License)
+   Copyright (c) Scott Lundberg.
+5. LIME (BSD 2-Clause License)
+   Copyright (c) Marco Tulio Ribeiro.
+6. NumPy (BSD 3-Clause License)
+   Copyright (c) NumPy Developers.
+7. scikit-learn (BSD 3-Clause License)
+   Copyright (c) scikit-learn developers.
+8. Matplotlib (PSF / BSD License)
+   Copyright (c) Matplotlib Development Team.

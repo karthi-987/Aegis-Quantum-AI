@@ -1,0 +1,23 @@
+{
+  "classical_transformer": {
+    "prob_min": 2.1504939e-06,
+    "prob_max": 0.9999876,
+    "prob_mean": 0.1999999982882321,
+    "prob_std": 0.39998559758391017,
+    "max_confidence_mean": 0.9999711925891724
+  },
+  "aegis_base": {
+    "prob_min": 1.8930816000000002e-16,
+    "prob_max": 1.0,
+    "prob_mean": 0.20000000303829096,
+    "prob_std": 0.3548450703559908,
+    "max_confidence_mean": 0.8824765002233276
+  },
+  "aegis_large": {
+    "prob_min": 0.114082195,
+    "prob_max": 0.308398,
+    "prob_mean": 0.19999999999566045,
+    "prob_std": 0.02474498915893495,
+    "max_confidence_mean": 0.23536133067977355
+  }
+}

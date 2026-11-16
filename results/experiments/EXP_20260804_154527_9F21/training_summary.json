@@ -1,0 +1,54 @@
+{
+    "timestamp": "2026-08-04T15:45:33.111032+00:00",
+    "summary": {
+        "history": {
+            "train_loss": [
+                1.6354,
+                1.5102
+            ],
+            "val_loss": [
+                1.7191,
+                1.7369
+            ],
+            "train_acc": [
+                0.225,
+                0.35
+            ],
+            "val_acc": [
+                0.2,
+                0.2
+            ],
+            "learning_rate": [
+                0.001,
+                0.0005005000000000001
+            ]
+        },
+        "best_val_loss": 1.7191,
+        "total_epochs": 2,
+        "total_elapsed_sec": 4.44,
+        "stopped_early": false,
+        "evaluation_summary": {
+            "accuracy": 0.2,
+            "balanced_accuracy": 0.1714,
+            "precision_macro": 0.0429,
+            "precision_micro": 0.2,
+            "precision_weighted": 0.05,
+            "recall_macro": 0.1714,
+            "recall_micro": 0.2,
+            "recall_weighted": 0.2,
+            "f1_macro": 0.0686,
+            "f1_micro": 0.2,
+            "f1_weighted": 0.08,
+            "matthews_correlation_coefficient": -0.0965,
+            "cohen_kappa": -0.039,
+            "top3_accuracy": 0.6,
+            "top5_accuracy": 1.0
+        },
+        "evaluation_report_paths": {
+            "evaluation_report_json": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_154527_070B\\reports\\evaluation\\evaluation_report.json",
+            "metrics_json": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_154527_070B\\reports\\evaluation\\metrics.json",
+            "classification_report_txt": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_154527_070B\\reports\\evaluation\\classification_report.txt",
+            "evaluation_summary_csv": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_154527_070B\\reports\\evaluation\\evaluation_summary.csv"
+        }
+    }
+}

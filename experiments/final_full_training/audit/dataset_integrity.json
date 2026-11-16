@@ -1,0 +1,31 @@
+{
+  "dataset_name": "NSL-KDD Unified 5-Class Benchmark",
+  "class_mapping": {
+    "0": "Normal",
+    "1": "DoS",
+    "2": "Probe",
+    "3": "R2L",
+    "4": "U2R"
+  },
+  "counts": {
+    "train": 72619,
+    "validation": 15562,
+    "test": 37792,
+    "total": 125973
+  },
+  "sample_utilization": {
+    "train": "100%",
+    "validation": "100%",
+    "test": "100%"
+  },
+  "row_overlaps": {
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0
+  },
+  "leakage_checks": {
+    "scaler_fit_strictly_on_train": true,
+    "target_leakage_status": "PASS",
+    "feature_selection_leakage_status": "PASS"
+  }
+}

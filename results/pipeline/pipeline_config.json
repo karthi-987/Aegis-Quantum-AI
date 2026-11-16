@@ -1,0 +1,21 @@
+{
+  "pipeline_name": "aegis_pipeline",
+  "output_dir": "results/pipeline",
+  "stages": [
+    "dataset",
+    "training",
+    "evaluation",
+    "explainability",
+    "benchmark",
+    "report"
+  ],
+  "model_config": null,
+  "training_config": null,
+  "dataset_config": null,
+  "experiment_config": null,
+  "benchmark_config": null,
+  "explainability_config": null,
+  "dashboard_config": null,
+  "deployment_config": null,
+  "extra": {}
+}

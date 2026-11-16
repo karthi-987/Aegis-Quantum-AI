@@ -1,0 +1,6 @@
+{
+  "scaler": "StandardScaler",
+  "scaler_hash": "bd1906e33143f34680bc431c6270978119413ddc73fab7e8dcad737483962907",
+  "fitted_on": "X_train_only",
+  "feature_dim": 40
+}

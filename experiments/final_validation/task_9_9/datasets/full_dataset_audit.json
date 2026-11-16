@@ -1,0 +1,30 @@
+{
+  "dataset_name": "NSL-KDD",
+  "dataset_sha256": "DS_20260804_007",
+  "train_hash": "afe2fd00098480683e623550a46a96b50725520afca8de642145ce1525c056ce",
+  "validation_hash": "b026232dd8f46b69b7e12950f82a31a9925f538988a786efadd511dfc9550f9a",
+  "test_hash": "7910a4c77b9f26788f5d630b1b8738553a1c8b485490671df4ae2bbfdd3053a2",
+  "y_test_hash": "dc0d2de4ac70b6b8f403847e067c770bc6914c1f2dd121d60030fdcbbad296b7",
+  "feature_count": 40,
+  "class_count": 5,
+  "class_mapping": {
+    "0": "Normal",
+    "1": "DoS",
+    "2": "Probe",
+    "3": "R2L",
+    "4": "U2R"
+  },
+  "sample_counts": {
+    "train": 72619,
+    "validation": 15562,
+    "test": 37792
+  },
+  "class_distribution_test": {
+    "Normal": 20032,
+    "DoS": 8720,
+    "Probe": 4564,
+    "R2L": 3384,
+    "U2R": 1092
+  },
+  "cross_split_duplicates_train_test": 0
+}

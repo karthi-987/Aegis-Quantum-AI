@@ -1,0 +1,3 @@
+# Section XI — Conclusion & Future Work
+
+We presented AEGIS Quantum AI, a hybrid quantum-classical architecture for 5-class threat detection. Rigorous evaluation across 37,792 test samples established baseline performance (Accuracy: 0.8816, Macro F1: 0.5592, ROC-AUC: 0.9452). Controlled ablations demonstrated that classical Transformer self-attention layers drive predictive performance on tabular data, while current CPU-simulated VQCs introduce computational overhead without establishing quantum advantage. Future research will explore physical NISQ hardware execution and real-time network telemetry streams.

@@ -1,0 +1,2 @@
+accuracy,balanced_accuracy,precision_macro,precision_micro,precision_weighted,recall_macro,recall_micro,recall_weighted,f1_macro,f1_micro,f1_weighted,matthews_correlation_coefficient,cohen_kappa,top3_accuracy,top5_accuracy
+0.2,0.2667,0.1,0.2,0.0889,0.2667,0.2,0.2,0.1238,0.2,0.1048,0.1085,0.0625,0.7333,1.0

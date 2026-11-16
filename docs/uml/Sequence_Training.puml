@@ -1,0 +1,29 @@
+@startuml Sequence_Training
+autonumber
+actor Researcher
+participant "AegisTrainer" as Trainer
+participant "AegisDataPipeline" as Data
+participant "AegisQuantumAI" as Model
+participant "ExperimentTracker" as Tracker
+participant "CheckpointManager" as Checkpoint
+
+Researcher -> Trainer : fit()
+activate Trainer
+Trainer -> Data : setup_pipeline()
+activate Data
+Data --> Trainer : train_loader, val_loader
+deactivate Data
+
+loop for epoch in 1..epochs
+    Trainer -> Model : forward(x_batch)
+    activate Model
+    Model --> Trainer : logits
+    deactivate Model
+    Trainer -> Trainer : compute_loss() & backward()
+    Trainer -> Tracker : log_training(epoch, metrics)
+end
+
+Trainer -> Checkpoint : save_checkpoint()
+Trainer --> Researcher : fit_summary
+deactivate Trainer
+@startuml

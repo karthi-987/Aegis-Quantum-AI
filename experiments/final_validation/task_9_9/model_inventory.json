@@ -1,0 +1,65 @@
+{
+  "Aegis Base": {
+    "preset": "base",
+    "params": 647234,
+    "qubits": 4,
+    "vqc_depth": 2,
+    "quantum_params": 24
+  },
+  "Aegis Small": {
+    "preset": "small",
+    "params": 60700,
+    "qubits": 4,
+    "vqc_depth": 1,
+    "quantum_params": 12
+  },
+  "Classical Transformer": {
+    "preset": "classical_transformer",
+    "params": 535813,
+    "qubits": 0,
+    "vqc_depth": 0,
+    "quantum_params": 0
+  },
+  "Aegis Large": {
+    "preset": "large",
+    "params": 3597358,
+    "qubits": 4,
+    "vqc_depth": 3,
+    "quantum_params": 36
+  },
+  "MLP": {
+    "preset": "mlp",
+    "params": 22405,
+    "qubits": 0,
+    "vqc_depth": 0,
+    "quantum_params": 0
+  },
+  "Random Forest": {
+    "preset": "rf_100",
+    "params": "N/A",
+    "qubits": 0,
+    "vqc_depth": 0,
+    "quantum_params": 0
+  },
+  "SVM": {
+    "preset": "sgd_log_loss",
+    "params": 205,
+    "qubits": 0,
+    "vqc_depth": 0,
+    "quantum_params": 0
+  },
+  "No Quantum": {
+    "preset": "no_quantum",
+    "params": 647210,
+    "qubits": 0,
+    "vqc_depth": 0,
+    "quantum_params": 0
+  },
+  "No VQC": {
+    "preset": "no_vqc",
+    "params": 647210,
+    "qubits": 0,
+    "vqc_depth": 0,
+    "quantum_params": 0
+  }
+}

@@ -1,0 +1,66 @@
+{
+    "timestamp": "2026-11-16T08:43:33.151377+00:00",
+    "summary": {
+        "history": {
+            "train_loss": [
+                0.7595
+            ],
+            "val_loss": [
+                0.8321
+            ],
+            "train_acc": [
+                0.4933
+            ],
+            "val_acc": [
+                0.44
+            ],
+            "learning_rate": [
+                0.001
+            ]
+        },
+        "best_val_loss": 0.8321,
+        "total_epochs": 1,
+        "total_elapsed_sec": 2.82,
+        "stopped_early": false,
+        "evaluation_summary": {
+            "accuracy": 0.44,
+            "balanced_accuracy": 0.5,
+            "precision_macro": 0.22,
+            "macro_precision": 0.22,
+            "recall_macro": 0.5,
+            "macro_recall": 0.5,
+            "f1_macro": 0.3055555555555556,
+            "macro_f1": 0.3055555555555556,
+            "precision_weighted": 0.1936,
+            "recall_weighted": 0.44,
+            "f1_weighted": 0.26888888888888896,
+            "weighted_f1": 0.26888888888888896,
+            "precision_micro": 0.44,
+            "recall_micro": 0.44,
+            "f1_micro": 0.44,
+            "micro_f1": 0.44,
+            "sensitivity": 0.5,
+            "specificity": 0.5,
+            "matthews_correlation_coefficient": 0.0,
+            "mcc": 0.0,
+            "cohen_kappa": 0.0,
+            "roc_auc": 0.461038961038961,
+            "pr_auc": 0.5521002350726553,
+            "log_loss": 0.8457904300801706,
+            "brier_score": 0.6396161969360946,
+            "expected_calibration_error": 0.2654246938228607,
+            "ece": 0.2654246938228607,
+            "maximum_calibration_error": 0.3470697645097971,
+            "mce": 0.3470697645097971
+        },
+        "evaluation_report_paths": {
+            "evaluation_report_json": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20261116_084328_74B8\\reports\\evaluation\\evaluation_report.json",
+            "metrics_json": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20261116_084328_74B8\\reports\\evaluation\\metrics.json",
+            "classification_report_txt": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20261116_084328_74B8\\reports\\evaluation\\classification_report.txt",
+            "evaluation_summary_csv": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20261116_084328_74B8\\reports\\evaluation\\evaluation_summary.csv",
+            "evaluation_report_md": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20261116_084328_74B8\\reports\\evaluation\\evaluation_report.md",
+            "evaluation_report_html": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20261116_084328_74B8\\reports\\evaluation\\evaluation_report.html",
+            "publication_table_tex": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20261116_084328_74B8\\reports\\evaluation\\publication_table.tex"
+        }
+    }
+}

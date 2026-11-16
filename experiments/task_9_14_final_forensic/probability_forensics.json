@@ -1,0 +1,7 @@
+{
+  "mean_max_probability": 0.9991960525512695,
+  "min_max_probability": 0.9154820442199707,
+  "max_max_probability": 0.9996656179428101,
+  "mean_entropy": 0.007130723912268877,
+  "probability_calibration_status": "HIGHLY_CONFIDENT"
+}

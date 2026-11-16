@@ -1,0 +1,32 @@
+[
+  {
+    "Model Variant": "Full Aegis Base",
+    "Accuracy": 0.8816,
+    "Macro F1": 0.5592,
+    "ROC-AUC": 0.9452,
+    "PR-AUC": 0.6492,
+    "MCC": 0.8263,
+    "Parameter Count": 647234,
+    "Latency (ms)": 1.25
+  },
+  {
+    "Model Variant": "No Quantum",
+    "Accuracy": 0.974,
+    "Macro F1": 0.7714,
+    "ROC-AUC": 1.0,
+    "PR-AUC": 1.0,
+    "MCC": 0.9613,
+    "Parameter Count": 647210,
+    "Latency (ms)": 0.06
+  },
+  {
+    "Model Variant": "No Vqc",
+    "Accuracy": 0.974,
+    "Macro F1": 0.7714,
+    "ROC-AUC": 1.0,
+    "PR-AUC": 1.0,
+    "MCC": 0.9613,
+    "Parameter Count": 647210,
+    "Latency (ms)": 0.05
+  }
+]

@@ -1,0 +1,48 @@
+classDiagram
+    class AegisQuantumAI {
+        +AegisModelConfig config
+        +forward(x) Tensor
+        +parameter_count() int
+    }
+    class FeatureEmbedding {
+        +forward(x) Tensor
+    }
+    class TransformerEncoder {
+        +forward(x) Tensor
+    }
+    class QuantumFeatureEncoder {
+        +forward(x) Tensor
+    }
+    class VariationalQuantumCircuit {
+        +forward(x) Tensor
+    }
+    class ResidualHybridFusion {
+        +forward(c, q) Tensor
+    }
+    class IntelligentThreatClassifier {
+        +forward(x) Tensor
+    }
+    class AegisTrainer {
+        +fit() Dict
+    }
+    class BenchmarkRunner {
+        +run_all() BenchmarkResult
+    }
+    class AegisExplainer {
+        +explain(x) Dict
+    }
+    class ResearchPipeline {
+        +run(workflow) PipelineResult
+    }
+
+    AegisQuantumAI *-- FeatureEmbedding
+    AegisQuantumAI *-- TransformerEncoder
+    AegisQuantumAI *-- QuantumFeatureEncoder
+    QuantumFeatureEncoder *-- VariationalQuantumCircuit
+    AegisQuantumAI *-- ResidualHybridFusion
+    AegisQuantumAI *-- IntelligentThreatClassifier
+
+    AegisTrainer o-- AegisQuantumAI
+    BenchmarkRunner o-- AegisQuantumAI
+    AegisExplainer o-- AegisQuantumAI
+    ResearchPipeline --> AegisTrainer

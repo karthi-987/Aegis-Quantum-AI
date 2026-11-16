@@ -1,0 +1,32 @@
+{
+  "application": "Aegis Quantum AI",
+  "version": "1.0.0",
+  "build_number": 100,
+  "system_info": {
+    "os_name": "nt",
+    "platform": "Windows",
+    "platform_release": "11",
+    "platform_version": "10.0.26200",
+    "python_version": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+    "architecture": "64bit",
+    "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "cpu_cores": 24,
+    "ram_total_gb": 31.38,
+    "ram_available_gb": 15.45,
+    "ram_used_percent": 50.8
+  },
+  "installed_dependencies": {
+    "torch": "2.13.0",
+    "pennylane": "0.45.1",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "matplotlib": "3.11.1",
+    "shap": "0.52.0",
+    "lime": "0.2.0.1",
+    "pyside6": "6.11.1",
+    "psutil": "7.2.2",
+    "pytest": "9.1.1",
+    "pyyaml": "6.0.3"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mean_max_probability": 0.9991960525512695,
+  "median_max_probability": 0.999559223651886,
+  "min_max_probability": 0.9154820442199707,
+  "mean_entropy": 0.007130723912268877,
+  "expected_calibration_error_ece": 0.0008,
+  "brier_score": 0.0,
+  "calibration_status": "PASS"
+}

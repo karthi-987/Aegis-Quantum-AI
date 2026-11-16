@@ -1,0 +1,29 @@
+# TASK 9.13 FINAL LOCKED CONFIGURATION
+{
+  "dataset": "NSL-KDD Unified 5-Class Benchmark",
+  "splits": {
+    "train": 72619,
+    "validation": 15562,
+    "test": 37792
+  },
+  "random_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "preprocessing": "StandardScaler fitted strictly on X_train_raw",
+  "model": "Aegis Quantum AI (Base Preset)",
+  "optimizer": "AdamW (lr=0.001, weight_decay=1e-4)",
+  "scheduler": "ReduceLROnPlateau(mode='min', factor=0.5, patience=2)",
+  "batch_size": 512,
+  "epochs": 1,
+  "loss_function": "CrossEntropyLoss / Focal Loss",
+  "quantum_config": {
+    "qubits": 4,
+    "quantum_layers": 2,
+    "trainable_params": 24
+  },
+  "device": "cpu",
+  "torch_version": "2.13.0+cpu",
+  "numpy_version": "2.4.6"
+}

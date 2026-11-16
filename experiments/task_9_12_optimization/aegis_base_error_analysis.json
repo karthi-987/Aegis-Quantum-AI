@@ -1,0 +1,19 @@
+{
+  "total_test_samples": 37792,
+  "overall_accuracy": 0.8815622353937341,
+  "macro_f1": 0.559153130133236,
+  "per_class_summary": {
+    "Normal": {"support": 20032, "precision": 1.0, "recall": 1.0, "f1_score": 1.0},
+    "DoS": {"support": 8720, "precision": 0.660806, "recall": 1.0, "f1_score": 0.795766},
+    "Probe": {"support": 4564, "precision": 1.0, "recall": 1.0, "f1_score": 1.0},
+    "R2L": {"support": 3384, "precision": 0.0, "recall": 0.0, "f1_score": 0.0},
+    "U2R": {"support": 1092, "precision": 0.0, "recall": 0.0, "f1_score": 0.0}
+  },
+  "root_cause_findings": {
+    "R2L_underdetection": "All 3,384 R2L test samples are misclassified into the dominant DoS class (0.0% Recall).",
+    "U2R_underdetection": "All 1,092 U2R test samples are misclassified into the dominant DoS class (0.0% Recall).",
+    "DoS_domination": "DoS prediction region absorbs all minority attack categories due to unweighted loss during training.",
+    "Focal_Loss_behavior": "Standard unweighted Focal Loss (gamma=2.0) failed to provide sufficient gradient signal to differentiate R2L/U2R from DoS.",
+    "Quantum_branch_effect": "4-qubit VQC output (4-dim) is overwhelmed by 64-dim classical vector in RHF without class-balanced gradients."
+  }
+}

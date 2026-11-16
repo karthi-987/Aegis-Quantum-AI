@@ -1,0 +1,21 @@
+{
+  "dataset_name": "NSL-KDD Unified 5-Class Benchmark",
+  "counts": {
+    "train": 72619,
+    "validation": 15562,
+    "test": 37792,
+    "total": 125973
+  },
+  "sample_utilization": {
+    "train": "100%",
+    "validation": "100%",
+    "test": "100%"
+  },
+  "row_overlaps": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "scaler_fitted_strictly_on_train": true,
+  "dataset_hash": "afe2fd00098480683e623550a46a96b50725520afca8de642145ce1525c056ce"
+}

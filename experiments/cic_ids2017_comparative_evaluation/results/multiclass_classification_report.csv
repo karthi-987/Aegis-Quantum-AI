@@ -1,0 +1,85 @@
+model,class_name,precision,recall,f1-score,support
+Aegis Quantum AI,BENIGN,0.7917,0.9628,0.8689,1800
+Aegis Quantum AI,DoS Slowloris,0.8443,0.9792,0.9068,144
+Aegis Quantum AI,DoS Slowhttptest,0.0,0.0,0.0,144
+Aegis Quantum AI,DoS Hulk,0.7294,0.9549,0.8271,288
+Aegis Quantum AI,DoS GoldenEye,0.0,0.0,0.0,144
+Aegis Quantum AI,Heartbleed,0.973,1.0,0.9863,72
+Aegis Quantum AI,FTP-Patator,0.2222,0.0111,0.0212,180
+Aegis Quantum AI,SSH-Patator,0.2966,0.4778,0.366,180
+Aegis Quantum AI,Web Attack – Brute Force,0.2609,0.0417,0.0719,144
+Aegis Quantum AI,Infiltration,0.6061,0.2778,0.381,72
+Aegis Quantum AI,PortScan,0.9774,1.0,0.9886,216
+Aegis Quantum AI,DDoS,0.9954,1.0,0.9977,216
+Random Forest,BENIGN,0.8495,0.9344,0.8899,1800
+Random Forest,DoS Slowloris,0.9931,1.0,0.9965,144
+Random Forest,DoS Slowhttptest,0.1111,0.0139,0.0247,144
+Random Forest,DoS Hulk,0.8984,0.9514,0.9241,288
+Random Forest,DoS GoldenEye,0.0556,0.0069,0.0123,144
+Random Forest,Heartbleed,1.0,1.0,1.0,72
+Random Forest,FTP-Patator,0.3111,0.3889,0.3457,180
+Random Forest,SSH-Patator,0.287,0.3556,0.3176,180
+Random Forest,Web Attack – Brute Force,0.1818,0.1111,0.1379,144
+Random Forest,Infiltration,0.5806,0.75,0.6545,72
+Random Forest,PortScan,1.0,1.0,1.0,216
+Random Forest,DDoS,0.9954,1.0,0.9977,216
+XGBoost,BENIGN,0.8337,0.9861,0.9035,1800
+XGBoost,DoS Slowloris,1.0,1.0,1.0,144
+XGBoost,DoS Slowhttptest,0.0,0.0,0.0,144
+XGBoost,DoS Hulk,0.941,0.941,0.941,288
+XGBoost,DoS GoldenEye,0.0,0.0,0.0,144
+XGBoost,Heartbleed,1.0,0.9861,0.993,72
+XGBoost,FTP-Patator,0.3535,0.3889,0.3704,180
+XGBoost,SSH-Patator,0.2723,0.2889,0.2803,180
+XGBoost,Web Attack – Brute Force,0.2857,0.1806,0.2213,144
+XGBoost,Infiltration,0.8333,0.625,0.7143,72
+XGBoost,PortScan,1.0,1.0,1.0,216
+XGBoost,DDoS,1.0,1.0,1.0,216
+Multilayer Perceptron,BENIGN,0.8103,0.98,0.8871,1800
+Multilayer Perceptron,DoS Slowloris,0.9536,1.0,0.9763,144
+Multilayer Perceptron,DoS Slowhttptest,0.0,0.0,0.0,144
+Multilayer Perceptron,DoS Hulk,0.8416,0.941,0.8885,288
+Multilayer Perceptron,DoS GoldenEye,0.0,0.0,0.0,144
+Multilayer Perceptron,Heartbleed,1.0,1.0,1.0,72
+Multilayer Perceptron,FTP-Patator,0.3129,0.2833,0.2974,180
+Multilayer Perceptron,SSH-Patator,0.3266,0.3611,0.343,180
+Multilayer Perceptron,Web Attack – Brute Force,0.2791,0.0833,0.1283,144
+Multilayer Perceptron,Infiltration,0.8293,0.4722,0.6018,72
+Multilayer Perceptron,PortScan,1.0,1.0,1.0,216
+Multilayer Perceptron,DDoS,1.0,1.0,1.0,216
+GraphSAGE,BENIGN,0.5006,1.0,0.6672,1800
+GraphSAGE,DoS Slowloris,0.0,0.0,0.0,144
+GraphSAGE,DoS Slowhttptest,0.0,0.0,0.0,144
+GraphSAGE,DoS Hulk,0.0,0.0,0.0,288
+GraphSAGE,DoS GoldenEye,0.0,0.0,0.0,144
+GraphSAGE,Heartbleed,1.0,0.0556,0.1053,72
+GraphSAGE,FTP-Patator,0.0,0.0,0.0,180
+GraphSAGE,SSH-Patator,0.0,0.0,0.0,180
+GraphSAGE,Web Attack – Brute Force,0.0,0.0,0.0,144
+GraphSAGE,Infiltration,0.0,0.0,0.0,72
+GraphSAGE,PortScan,0.0,0.0,0.0,216
+GraphSAGE,DDoS,0.0,0.0,0.0,216
+GTAE-IDS,BENIGN,0.8008,0.985,0.8834,1800
+GTAE-IDS,DoS Slowloris,0.9862,0.9931,0.9896,144
+GTAE-IDS,DoS Slowhttptest,0.0,0.0,0.0,144
+GTAE-IDS,DoS Hulk,0.8349,0.9306,0.8801,288
+GTAE-IDS,DoS GoldenEye,0.0,0.0,0.0,144
+GTAE-IDS,Heartbleed,1.0,1.0,1.0,72
+GTAE-IDS,FTP-Patator,0.2886,0.2389,0.2614,180
+GTAE-IDS,SSH-Patator,0.3267,0.3667,0.3455,180
+GTAE-IDS,Web Attack – Brute Force,0.0,0.0,0.0,144
+GTAE-IDS,Infiltration,0.7069,0.5694,0.6308,72
+GTAE-IDS,PortScan,0.9954,1.0,0.9977,216
+GTAE-IDS,DDoS,0.9954,1.0,0.9977,216
+GraphDDoS,BENIGN,0.8085,0.9828,0.8872,1800
+GraphDDoS,DoS Slowloris,0.9795,0.9931,0.9862,144
+GraphDDoS,DoS Slowhttptest,0.0,0.0,0.0,144
+GraphDDoS,DoS Hulk,0.8682,0.8924,0.8801,288
+GraphDDoS,DoS GoldenEye,0.0,0.0,0.0,144
+GraphDDoS,Heartbleed,1.0,1.0,1.0,72
+GraphDDoS,FTP-Patator,0.2784,0.3944,0.3264,180
+GraphDDoS,SSH-Patator,0.2749,0.2611,0.2678,180
+GraphDDoS,Web Attack – Brute Force,0.0,0.0,0.0,144
+GraphDDoS,Infiltration,0.8,0.4444,0.5714,72
+GraphDDoS,PortScan,1.0,1.0,1.0,216
+GraphDDoS,DDoS,1.0,1.0,1.0,216

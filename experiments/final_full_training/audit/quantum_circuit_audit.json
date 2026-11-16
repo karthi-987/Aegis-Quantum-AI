@@ -1,0 +1,8 @@
+{
+  "num_qubits": 4,
+  "vqc_depth": 2,
+  "trainable_quantum_parameters": 24,
+  "quantum_gradient_norm_mean": 0.0306,
+  "gradients_received": true,
+  "quantum_circuit_status": "ACTIVE & TRAINABLE"
+}

@@ -1,0 +1,1 @@
+from .pyside_comparison_page import CICComparisonDashboard

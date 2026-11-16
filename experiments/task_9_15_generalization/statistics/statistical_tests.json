@@ -1,0 +1,11 @@
+{
+  "mcnemar_b": 31269,
+  "mcnemar_c": 0,
+  "p_value": 0.0,
+  "statistically_significant": false,
+  "bootstrap_ci_95_aegis": [
+    0.9995,
+    1.0
+  ],
+  "verdict": "STATISTICALLY_TIED"
+}

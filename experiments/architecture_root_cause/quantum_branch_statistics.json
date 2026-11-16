@@ -1,0 +1,10 @@
+{
+  "num_qubits": 4,
+  "vqc_depth_base": 2,
+  "vqc_depth_large": 3,
+  "trainable_quantum_params_base": 24,
+  "trainable_quantum_params_large": 36,
+  "quantum_gradient_norm": 0.0477,
+  "quantum_contribution_delta_macro_f1": 0.2114,
+  "quantum_branch_status": "ACTIVE_POSITIONS_DEMONSTRATED"
+}

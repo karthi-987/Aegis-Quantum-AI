@@ -1,0 +1,3 @@
+# Chapter 6 — Statistical Analysis
+
+Paired t-tests, Wilcoxon signed-rank tests, and confidence interval calculations...

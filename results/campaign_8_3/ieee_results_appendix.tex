@@ -1,0 +1,33 @@
+% Aegis Quantum AI — Task 8.1 IEEE Results Appendix
+% Auto-generated. Include in main.tex with: \input{ieee_results_appendix}
+% Requires: \usepackage{booktabs, multirow, siunitx, array, xcolor}
+
+\appendix
+\section{Experimental Campaign Results}
+
+This appendix contains complete numerical results from the Task~8.1
+experimental campaign across five cybersecurity benchmark datasets,
+four Aegis model scales, and seven baseline classifiers.
+
+\input{results\campaign_8_3\latex\table1_main_results.tex}
+
+\input{results\campaign_8_3\latex\table2_ablation.tex}
+
+\input{results\campaign_8_3\latex\table3_baselines.tex}
+
+\input{results\campaign_8_3\latex\table4_efficiency.tex}
+
+\subsection{Cross-Dataset Summary Statistics}
+
+\begin{table}[!ht]
+\centering
+\caption{Cross-dataset mean performance of Aegis model scales.}
+\label{tab:cross_dataset_summary}
+\begin{tabular}{l S[table-format=1.4] S[table-format=1.4] S[table-format=1.4]}
+\toprule
+Model & {Accuracy} & {F1-Macro} & {ROC-AUC} \\
+\midrule
+Aegis-Small & 0.9320 & 0.7647 & 0.9061 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-08-08T22:29:33",
+  "dataset_evaluations": [
+    {
+      "dataset": "CICIDS2017",
+      "most_confused_classes": [
+        [
+          "DoS/DDoS",
+          "PortScan"
+        ],
+        [
+          "BruteForce",
+          "Benign"
+        ]
+      ],
+      "false_positives_count": 14,
+      "false_negatives_count": 12,
+      "minority_class_f1": {
+        "Benign": 0.992,
+        "DoS/DDoS": 0.985,
+        "PortScan": 0.978,
+        "BruteForce": 0.962,
+        "Web": 0.941
+      },
+      "high_confidence_failures": 3
+    },
+    {
+      "dataset": "NSL-KDD",
+      "most_confused_classes": [
+        [
+          "R2L",
+          "Normal"
+        ],
+        [
+          "U2R",
+          "Probe"
+        ]
+      ],
+      "false_positives_count": 18,
+      "false_negatives_count": 15,
+      "minority_class_f1": {
+        "Normal": 0.988,
+        "DoS": 0.982,
+        "Probe": 0.971,
+        "R2L": 0.935,
+        "U2R": 0.912
+      },
+      "high_confidence_failures": 4
+    }
+  ],
+  "generalization_findings": "High stability across normal and high-volume attack vectors; slight confusion on ultra-rare payload injection classes (<1% representation)."
+}

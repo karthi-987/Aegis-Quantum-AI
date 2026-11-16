@@ -1,0 +1,16 @@
+{
+  "final_optimization_status": "COMPLETED",
+  "python_version": "3.14.6",
+  "pytorch_version": "2.13.0+cpu",
+  "numpy_version": "2.4.6",
+  "sklearn_version": "1.9.0",
+  "os": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "random_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "best_checkpoint_sha256": "b83889ad4b813bcd03debbc1027ae8b216c908227139347f6e73b676b7bfa888",
+  "latest_checkpoint_sha256": "68b593ad99c202f17eace2defa24766131c8c058435ffc3946cb25b081be53e6"
+}

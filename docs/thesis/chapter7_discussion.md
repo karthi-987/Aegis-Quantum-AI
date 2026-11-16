@@ -1,0 +1,3 @@
+# Chapter 7 — Discussion
+
+Detailed analysis of quantum component contributions, ablation drops, and latency tradeoffs...

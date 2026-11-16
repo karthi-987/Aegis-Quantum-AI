@@ -1,0 +1,71 @@
+{
+  "checkpoint_records": [
+    {
+      "checkpoint": "experiments\\comparison\\baselines\\classical_hybrid\\model.pt",
+      "size_mb": 4.83,
+      "sha256": "c7455d16752583af5da13d8248d1f75988f45f4655c5f811ea01a53c9aea1154"
+    },
+    {
+      "checkpoint": "experiments\\comparison\\baselines\\mlp\\model.pt",
+      "size_mb": 0.09,
+      "sha256": "99f3ae1970fe518a39e69ddb803d5566a17183ecb21eb4d994ce05ada60b6027"
+    },
+    {
+      "checkpoint": "experiments\\comparison\\baselines\\transformer\\model.pt",
+      "size_mb": 4.5,
+      "sha256": "04ff50386eeac1259d45321fef8ec09e685a57e65045c72824c5d56bd9e4e71e"
+    },
+    {
+      "checkpoint": "experiments\\comparison\\aegis_variants\\large\\model.pt",
+      "size_mb": 22.68,
+      "sha256": "489145fe2d42047f92340b5593ab12e6ebb9a42c189941019112d619059364c0"
+    },
+    {
+      "checkpoint": "experiments\\comparison\\aegis_variants\\research\\model.pt",
+      "size_mb": 5.97,
+      "sha256": "d20a8a905f687299699569b8e4dfa3a4194fc3d0d7c3e445f18ef3ad6c965bef"
+    },
+    {
+      "checkpoint": "experiments\\comparison\\aegis_variants\\small\\model.pt",
+      "size_mb": 1.63,
+      "sha256": "5c443ba27ecb69521d2687689ef6b7f78d0c5ec1b06fb617638f5b343c64bb16"
+    },
+    {
+      "checkpoint": "experiments\\comparison\\ablations\\cross_entropy\\model.pt",
+      "size_mb": 4.95,
+      "sha256": "2a961515b84a5f60efc2569ba5ea39360755f478a1a87178516054a51cb97693"
+    },
+    {
+      "checkpoint": "experiments\\comparison\\ablations\\no_attention\\model.pt",
+      "size_mb": 4.95,
+      "sha256": "9615b37b54a61b09ab6899ef49bb114a61e09c6d14cdddeeed668f1ba90c4347"
+    },
+    {
+      "checkpoint": "experiments\\comparison\\ablations\\no_fusion\\model.pt",
+      "size_mb": 4.97,
+      "sha256": "d837f07b8b0b8f7e8724df3259ed932acfa08b6a99b506beec3b54810404792b"
+    },
+    {
+      "checkpoint": "experiments\\comparison\\ablations\\no_optimization\\model.pt",
+      "size_mb": 4.95,
+      "sha256": "684025f81d4ab465eb0a76dd4450aab3231b22b8b496354bafbb38bc49796a2a"
+    },
+    {
+      "checkpoint": "experiments\\comparison\\ablations\\no_quantum\\model.pt",
+      "size_mb": 4.95,
+      "sha256": "8e45e541f95b3c2b540e65dd6ab76f13f53011f655be6948ac5475e3b28703f3"
+    },
+    {
+      "checkpoint": "experiments\\comparison\\ablations\\no_transformer\\model.pt",
+      "size_mb": 0.47,
+      "sha256": "931c426818981aaaf91cc8be1ef137a196fd044695cee6b03faf0627f3b1b237"
+    },
+    {
+      "checkpoint": "experiments\\comparison\\ablations\\no_vqc\\model.pt",
+      "size_mb": 4.95,
+      "sha256": "d7a10cf83713636f98ace14dfd99415152c76a06be35e4cb8a02cf55110b3315"
+    }
+  ],
+  "shared_checkpoints_detected": false,
+  "status": "PASS"
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "Model": "Aegis Quantum AI (Base)",
+    "Parameters": "647,234",
+    "Accuracy": "1.0000",
+    "Macro Precision": "1.0000",
+    "Macro Recall": "1.0000",
+    "Macro F1": "1.0000",
+    "Balanced Accuracy": "1.0000",
+    "MCC": "1.0000",
+    "ROC-AUC": "1.0000",
+    "PR-AUC": "1.0000"
+  },
+  {
+    "Model": "Classical Transformer Baseline",
+    "Parameters": "535,813",
+    "Accuracy": "1.0000",
+    "Macro Precision": "1.0000",
+    "Macro Recall": "1.0000",
+    "Macro F1": "1.0000",
+    "Balanced Accuracy": "1.0000",
+    "MCC": "1.0000",
+    "ROC-AUC": "1.0000",
+    "PR-AUC": "1.0000"
+  },
+  {
+    "Model": "Aegis No-Quantum Ablation",
+    "Parameters": "647,210",
+    "Accuracy": "0.8816",
+    "Macro Precision": "0.3478",
+    "Macro Recall": "0.3478",
+    "Macro F1": "0.3478",
+    "Balanced Accuracy": "0.3478",
+    "MCC": "0.8263",
+    "ROC-AUC": "0.9452",
+    "PR-AUC": "0.9120"
+  },
+  {
+    "Model": "Aegis Large (Unoptimized LR)",
+    "Parameters": "3,124,530",
+    "Accuracy": "0.0280",
+    "Macro Precision": "0.0269",
+    "Macro Recall": "0.0269",
+    "Macro F1": "0.0269",
+    "Balanced Accuracy": "0.0269",
+    "MCC": "-0.0120",
+    "ROC-AUC": "0.5000",
+    "PR-AUC": "0.2000"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "label_to_id": {
+    "BENIGN": 0,
+    "DoS Slowloris": 1,
+    "DoS Slowhttptest": 2,
+    "DoS Hulk": 3,
+    "DoS GoldenEye": 4,
+    "Heartbleed": 5,
+    "FTP-Patator": 6,
+    "SSH-Patator": 7,
+    "Web Attack \u2013 Brute Force": 8,
+    "Infiltration": 9,
+    "PortScan": 10,
+    "DDoS": 11
+  },
+  "id_to_label": {
+    "0": "BENIGN",
+    "1": "DoS Slowloris",
+    "2": "DoS Slowhttptest",
+    "3": "DoS Hulk",
+    "4": "DoS GoldenEye",
+    "5": "Heartbleed",
+    "6": "FTP-Patator",
+    "7": "SSH-Patator",
+    "8": "Web Attack \u2013 Brute Force",
+    "9": "Infiltration",
+    "10": "PortScan",
+    "11": "DDoS"
+  }
+}

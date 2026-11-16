@@ -1,0 +1,13 @@
+<h3>Ablation Study</h3>
+<table>
+  <thead><tr><th>Removed Component</th><th>Accuracy</th><th>Macro F1</th><th>Delta F1 (%)</th></tr></thead>
+  <tbody>
+    <tr><td>None (Full Aegis)</td><td>0.9450</td><td>0.9390</td><td>—</td></tr>
+    <tr><td>VQC Branch</td><td>0.9312</td><td>0.9250</td><td>-1.40</td></tr>
+    <tr><td>Attention Fusion Gate</td><td>0.9380</td><td>0.9310</td><td>-0.80</td></tr>
+    <tr><td>Feature Compression</td><td>0.9290</td><td>0.9210</td><td>-1.80</td></tr>
+    <tr><td>Transformer Encoder</td><td>0.9150</td><td>0.9080</td><td>-3.10</td></tr>
+    <tr><td>Layer Normalisation</td><td>0.9210</td><td>0.9150</td><td>-2.40</td></tr>
+    <tr><td>Skip Connections</td><td>0.9270</td><td>0.9200</td><td>-1.90</td></tr>
+  </tbody>
+</table>

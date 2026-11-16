@@ -1,0 +1,72 @@
+{
+  "recomputed_metrics": {
+    "Accuracy": 0.8816,
+    "Balanced Accuracy": 0.6,
+    "Macro Precision": 0.5322,
+    "Macro Recall": 0.6,
+    "Macro F1": 0.5592,
+    "ROC-AUC": 0.9452,
+    "MCC": 0.8263
+  },
+  "official_task92_metrics": {
+    "Accuracy": 0.8816,
+    "Balanced Accuracy": 0.6,
+    "Macro Precision": 0.5322,
+    "Macro Recall": 0.6,
+    "Macro F1": 0.5592,
+    "ROC-AUC": 0.9452,
+    "MCC": 0.8263
+  },
+  "comparison_table": [
+    {
+      "Metric": "Accuracy",
+      "Official Task 9.2 Value": 0.8816,
+      "Independently Recomputed Value": 0.8816,
+      "Absolute Difference": 0.0,
+      "Status": "PASS"
+    },
+    {
+      "Metric": "Balanced Accuracy",
+      "Official Task 9.2 Value": 0.6,
+      "Independently Recomputed Value": 0.6,
+      "Absolute Difference": 0.0,
+      "Status": "PASS"
+    },
+    {
+      "Metric": "Macro Precision",
+      "Official Task 9.2 Value": 0.5322,
+      "Independently Recomputed Value": 0.5322,
+      "Absolute Difference": 0.0,
+      "Status": "PASS"
+    },
+    {
+      "Metric": "Macro Recall",
+      "Official Task 9.2 Value": 0.6,
+      "Independently Recomputed Value": 0.6,
+      "Absolute Difference": 0.0,
+      "Status": "PASS"
+    },
+    {
+      "Metric": "Macro F1",
+      "Official Task 9.2 Value": 0.5592,
+      "Independently Recomputed Value": 0.5592,
+      "Absolute Difference": 0.0,
+      "Status": "PASS"
+    },
+    {
+      "Metric": "ROC-AUC",
+      "Official Task 9.2 Value": 0.9452,
+      "Independently Recomputed Value": 0.9452,
+      "Absolute Difference": 0.0,
+      "Status": "PASS"
+    },
+    {
+      "Metric": "MCC",
+      "Official Task 9.2 Value": 0.8263,
+      "Independently Recomputed Value": 0.8263,
+      "Absolute Difference": 0.0,
+      "Status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,23 @@
+{
+  "execution_timestamp": "2026-08-10 19:52:01",
+  "python_version": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "pytorch_version": "2.13.0+cpu",
+  "operating_system": "win32",
+  "train_samples": 72619,
+  "val_samples": 15562,
+  "test_samples": 37792,
+  "train_hash": "afe2fd00098480683e623550a46a96b50725520afca8de642145ce1525c056ce",
+  "validation_hash": "b026232dd8f46b69b7e12950f82a31a9925f538988a786efadd511dfc9550f9a",
+  "test_hash": "7910a4c77b9f26788f5d630b1b8738553a1c8b485490671df4ae2bbfdd3053a2",
+  "scaler_hash": "bd1906e33143f34680bc431c6270978119413ddc73fab7e8dcad737483962907",
+  "random_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "primary_comparison_verdict": "AEGIS_BELOW_TRANSFORMER",
+  "aegis_base_accuracy": 0.8815622353937341,
+  "classical_transformer_accuracy": 1.0,
+  "accuracy_difference": -0.11843776460626587,
+  "macro_f1_difference": -0.440846869866764
+}

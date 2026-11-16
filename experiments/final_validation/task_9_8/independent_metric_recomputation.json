@@ -1,0 +1,11 @@
+{
+  "experiment": "Aegis Base (Ref Task 9.2)",
+  "official_accuracy": 0.8816,
+  "recomputed_accuracy": 0.8816,
+  "official_macro_f1": 0.5592,
+  "recomputed_macro_f1": 0.5592,
+  "official_roc_auc": 0.9452,
+  "recomputed_roc_auc": 0.9452,
+  "difference": 0.0,
+  "match": true
+}

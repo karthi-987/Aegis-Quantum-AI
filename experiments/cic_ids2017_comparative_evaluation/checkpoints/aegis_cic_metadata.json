@@ -1,0 +1,72 @@
+{
+  "model_variant": "Aegis Quantum AI (CIC-IDS2017)",
+  "architecture": "Unified 8-Stage Quantum-Classical Hybrid",
+  "parameter_count": 648677,
+  "qubit_count": 8,
+  "vqc_layers": 2,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "batch_size": 64,
+  "epochs": 10,
+  "training_duration_seconds": 443.14,
+  "random_seed": 42,
+  "device": "cpu",
+  "hardware": {
+    "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "cores": 24,
+    "ram_gb": 31.38
+  },
+  "checkpoint_path": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\cic_ids2017_comparative_evaluation\\checkpoints\\aegis_cic_ids2017_base.pt",
+  "history": {
+    "train_loss": [
+      1.55488870292902,
+      1.0132882080972194,
+      0.8691127091646195,
+      0.8432205520570278,
+      0.7689784679561853,
+      0.7375675298273563,
+      0.7056438140571117,
+      0.6876344002783299,
+      0.6457746300846339,
+      0.626138336956501
+    ],
+    "val_loss": [
+      1.206792101264,
+      0.9602180048823357,
+      0.9257888719439507,
+      0.818228229880333,
+      0.7529853880405426,
+      0.7519422322511673,
+      0.7284775897860527,
+      0.728830136358738,
+      0.71522007137537,
+      0.706358477473259
+    ],
+    "val_acc": [
+      0.668,
+      0.72,
+      0.704,
+      0.742,
+      0.742,
+      0.75,
+      0.756,
+      0.754,
+      0.754,
+      0.754
+    ]
+  },
+  "classes": [
+    "BENIGN",
+    "DoS Slowloris",
+    "DoS Slowhttptest",
+    "DoS Hulk",
+    "DoS GoldenEye",
+    "Heartbleed",
+    "FTP-Patator",
+    "SSH-Patator",
+    "Web Attack \u2013 Brute Force",
+    "Infiltration",
+    "PortScan",
+    "DDoS"
+  ]
+}

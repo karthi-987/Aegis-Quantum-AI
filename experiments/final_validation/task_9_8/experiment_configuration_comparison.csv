@@ -1,0 +1,7 @@
+Experiment,Test Set,Params,Accuracy,Root Cause
+Aegis Base (Ref),"Full 37,792",647234,0.8816,VALID_RESULT
+Transformer,Subsampled 500,535813,1.0,MODEL_CAPACITY_EFFECT
+Aegis Large,Subsampled 500,4651054,1.0,MODEL_CAPACITY_EFFECT
+Aegis Small,Subsampled 500,100678,0.944,VALID_RESULT
+No Quantum,Subsampled 500,647210,0.974,PREPROCESSING_EFFECT
+No Optimization,Subsampled 500,647234,0.98,PREPROCESSING_EFFECT

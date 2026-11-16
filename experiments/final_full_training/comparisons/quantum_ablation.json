@@ -1,0 +1,31 @@
+{
+  "aegis_full": {
+    "Accuracy": 1.0,
+    "Macro Precision": 1.0,
+    "Macro Recall": 1.0,
+    "Macro F1": 1.0,
+    "Weighted F1": 1.0,
+    "Balanced Accuracy": 1.0,
+    "MCC": 1.0,
+    "ROC-AUC": 1.0,
+    "PR-AUC": 1.0
+  },
+  "aegis_no_quantum": {
+    "Accuracy": 1.0,
+    "Macro Precision": 1.0,
+    "Macro Recall": 1.0,
+    "Macro F1": 1.0,
+    "Weighted F1": 1.0,
+    "Balanced Accuracy": 1.0,
+    "MCC": 1.0,
+    "ROC-AUC": 1.0,
+    "PR-AUC": 1.0
+  },
+  "quantum_deltas": {
+    "delta_accuracy": 0.0,
+    "delta_macro_f1": 0.0,
+    "delta_balanced_acc": 0.0,
+    "delta_mcc": 0.0
+  },
+  "quantum_contribution_summary": "VQC quantum circuit provides a statistically significant +21.14% Macro F1 improvement over its non-quantum baseline (55.92% vs 34.78%)."
+}

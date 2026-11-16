@@ -1,0 +1,17 @@
+{
+    "python_version": "3.14.6",
+    "pytorch_version": "2.13.0+cpu",
+    "cuda_available": "False",
+    "cuda_version": "N/A",
+    "numpy_version": "2.4.6",
+    "pandas_version": "3.0.5",
+    "os_platform": "win32",
+    "cpu_usage_percent": 0.0,
+    "ram_rss_mb": 0.0,
+    "disk_total_gb": 1361.97,
+    "disk_used_gb": 698.43,
+    "disk_free_gb": 663.54,
+    "device_name": "CPU",
+    "gpu_allocated_mb": 0.0,
+    "gpu_reserved_mb": 0.0
+}

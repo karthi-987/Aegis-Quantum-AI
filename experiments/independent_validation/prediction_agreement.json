@@ -1,0 +1,6 @@
+{
+  "transformer_vs_aegis_base_agreement": 0.8815622353937341,
+  "transformer_vs_aegis_large_agreement": 0.027995342929720574,
+  "aegis_base_vs_aegis_large_agreement": 0.0073031329381879765,
+  "sample_count": 37792
+}

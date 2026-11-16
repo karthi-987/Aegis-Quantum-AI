@@ -1,0 +1,223 @@
+{
+  "explanation_result": {
+    "prediction": 0,
+    "prediction_probability": [
+      [
+        0.7868640422821045,
+        0.21313591301441193
+      ]
+    ],
+    "confidence": 0.7868640422821045,
+    "class_label": "0",
+    "feature_importance": {
+      "feature_0": 0.007291182082165726,
+      "feature_1": 0.07765675980331779,
+      "feature_2": 0.08320695721874638,
+      "feature_3": 0.024451021233160612,
+      "feature_4": 0.03132204874053027,
+      "feature_5": 0.010181292330630792,
+      "feature_6": 0.0564746665579921,
+      "feature_7": 0.021786041330197715,
+      "feature_8": 0.003407758966326613,
+      "feature_9": 0.05045634833684151
+    },
+    "normalized_importance": {
+      "feature_0": 0.019908529948541462,
+      "feature_1": 0.21204132756918062,
+      "feature_2": 0.2271961090874823,
+      "feature_3": 0.066763370192534,
+      "feature_4": 0.08552467053672856,
+      "feature_5": 0.027799959045737004,
+      "feature_6": 0.1542037460912944,
+      "feature_7": 0.05948665818445334,
+      "feature_8": 0.00930486588786057,
+      "feature_9": 0.13777076345618786
+    },
+    "top_features": [
+      [
+        "feature_2",
+        0.2272
+      ],
+      [
+        "feature_1",
+        0.212
+      ],
+      [
+        "feature_6",
+        0.1542
+      ],
+      [
+        "feature_9",
+        0.1378
+      ],
+      [
+        "feature_4",
+        0.0855
+      ],
+      [
+        "feature_3",
+        0.0668
+      ],
+      [
+        "feature_7",
+        0.0595
+      ],
+      [
+        "feature_5",
+        0.0278
+      ],
+      [
+        "feature_0",
+        0.0199
+      ],
+      [
+        "feature_8",
+        0.0093
+      ]
+    ],
+    "explanation_method": "shap_auto",
+    "execution_time": 0.004601499997079372,
+    "timestamp": "2026-08-05T12:57:37.506468+00:00",
+    "metadata": {
+      "explainer_type": "auto",
+      "expected_value": 0.5059625360369682,
+      "background_size": 50,
+      "sampling_strategy": "kmeans",
+      "statistics": {
+        "num_samples": 10,
+        "num_features": 2,
+        "mean_abs_shap": {
+          "feature_0": 0.0366234075794568,
+          "feature_1": 0.03662340774052511
+        },
+        "variance": {
+          "feature_0": 0.0013020622062583547,
+          "feature_1": 0.001302062187769663
+        },
+        "std_dev": {
+          "feature_0": 0.03608409907782588,
+          "feature_1": 0.036084098821636976
+        },
+        "feature_stability": {
+          "feature_0": 0.8,
+          "feature_1": 0.8
+        },
+        "overall_feature_stability": 0.8,
+        "ranking_consistency_spearman": -0.9999999999999999,
+        "sparsity": 0.0,
+        "entropy": 0.6931471805599453,
+        "top_k_coverage": 1.0
+      }
+    },
+    "warnings": [],
+    "errors": [],
+    "visualization_paths": [
+      "results/shap\\shap_summary.png",
+      "results/shap\\shap_bar.png",
+      "results/shap\\shap_waterfall.png",
+      "results/shap\\shap_force.html"
+    ],
+    "experiment_id": null,
+    "model_version": null,
+    "dataset_version": null,
+    "shap_summary": {
+      "expected_value": 0.5059625360369682,
+      "shap_values": [
+        [
+          [
+            -0.007291186759743385,
+            0.0072911774045880656
+          ],
+          [
+            0.07765676011812984,
+            -0.07765675948850574
+          ],
+          [
+            0.08320695204745618,
+            -0.08320696239003657
+          ],
+          [
+            0.0244510192318611,
+            -0.024451023234460127
+          ],
+          [
+            0.03132204694878579,
+            -0.031322050532274735
+          ],
+          [
+            -0.010181296597343169,
+            0.010181288063918414
+          ],
+          [
+            0.05647466459971512,
+            -0.056474668516269075
+          ],
+          [
+            -0.021786041956550612,
+            0.02178604070384482
+          ],
+          [
+            -0.00340775946107863,
+            0.0034077584715745957
+          ],
+          [
+            0.0504563480739041,
+            -0.05045634859977891
+          ]
+        ]
+      ]
+    },
+    "lime_explanation": {},
+    "attention_weights": {},
+    "quantum_importance": {},
+    "generated_reports": {}
+  },
+  "statistics": {
+    "num_samples": 10,
+    "num_features": 2,
+    "mean_abs_shap": {
+      "feature_0": 0.0366234075794568,
+      "feature_1": 0.03662340774052511
+    },
+    "variance": {
+      "feature_0": 0.0013020622062583547,
+      "feature_1": 0.001302062187769663
+    },
+    "std_dev": {
+      "feature_0": 0.03608409907782588,
+      "feature_1": 0.036084098821636976
+    },
+    "feature_stability": {
+      "feature_0": 0.8,
+      "feature_1": 0.8
+    },
+    "overall_feature_stability": 0.8,
+    "ranking_consistency_spearman": -0.9999999999999999,
+    "sparsity": 0.0,
+    "entropy": 0.6931471805599453,
+    "top_k_coverage": 1.0
+  },
+  "config": {
+    "explainer_type": "auto",
+    "background_size": 100,
+    "sampling_strategy": "kmeans",
+    "batch_size": 50,
+    "top_k_features": 10,
+    "normalize_values": true,
+    "absolute_values": false,
+    "interaction_values": false,
+    "random_seed": 42,
+    "device": "cpu",
+    "cache_enabled": true,
+    "visualization_enabled": true,
+    "export_formats": [
+      "json",
+      "csv",
+      "markdown",
+      "html"
+    ],
+    "output_dir": "results/shap",
+    "nsamples": 100,
+    "l1_reg": "auto"
+  }
+}

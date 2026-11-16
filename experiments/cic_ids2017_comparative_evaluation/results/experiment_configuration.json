@@ -1,0 +1,37 @@
+{
+  "experiment_id": "EXP_CICIDS2017_COMP_001",
+  "timestamp": "2026-11-16T09:03:14Z",
+  "dataset": "CIC-IDS2017",
+  "sample_count": 24000,
+  "train_samples": 16800,
+  "val_samples": 3600,
+  "test_samples": 3600,
+  "raw_features": 78,
+  "selected_features": 40,
+  "classes": [
+    "BENIGN",
+    "DoS Slowloris",
+    "DoS Slowhttptest",
+    "DoS Hulk",
+    "DoS GoldenEye",
+    "Heartbleed",
+    "FTP-Patator",
+    "SSH-Patator",
+    "Web Attack \u2013 Brute Force",
+    "Infiltration",
+    "PortScan",
+    "DDoS"
+  ],
+  "models_evaluated": [
+    "Aegis Quantum AI",
+    "Random Forest",
+    "XGBoost",
+    "Multilayer Perceptron",
+    "GraphSAGE",
+    "GTAE-IDS",
+    "GraphDDoS"
+  ],
+  "random_seed": 42,
+  "checkpoint": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\cic_ids2017_comparative_evaluation\\checkpoints\\aegis_cic_ids2017_base.pt",
+  "results_directory": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\cic_ids2017_comparative_evaluation\\results"
+}

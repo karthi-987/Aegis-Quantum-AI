@@ -1,0 +1,21 @@
+@startuml Activity_Training
+start
+:Load Raw CSV & Preprocess;
+:Validate Schema & Scale Features;
+:Instantiate PyTorch DataLoaders;
+:Initialize AegisQuantumAI Model;
+
+repeat
+    :Fetch Next Batch;
+    :Classical Feature Embedding;
+    :Quantum Angle Encoding & PQC;
+    :Attention Fusion & Classification;
+    :Compute Loss (CrossEntropy/Focal);
+    :Backpropagate & Update Weights;
+repeat while (Epochs Remaining?) is (yes)
+->no;
+
+:Evaluate on Test Dataset;
+:Save Best Checkpoint;
+stop
+@enduml

@@ -1,0 +1,25 @@
+@startuml Sequence_Inference
+autonumber
+actor SOC_Analyst as User
+participant "API / InferenceEngine" as Engine
+participant "FeatureScaler" as Scaler
+participant "AegisQuantumAI" as Model
+participant "AegisExplainer" as XAI
+
+User -> Engine : predict(network_packet)
+activate Engine
+Engine -> Scaler : transform(raw_features)
+Scaler --> Engine : x_tensor
+Engine -> Model : forward(x_tensor)
+activate Model
+Model --> Engine : probabilities, threat_class
+deactivate Model
+
+opt explain == True
+    Engine -> XAI : explain(x_tensor)
+    XAI --> Engine : shap_values, lime_exp
+end
+
+Engine --> User : ThreatAlert(class, prob, explanation)
+deactivate Engine
+@startuml

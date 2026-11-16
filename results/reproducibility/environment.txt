@@ -1,0 +1,4 @@
+Python=3.14
+PyTorch=2.0+
+PennyLane=0.35+
+scikit-learn=1.2+

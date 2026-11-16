@@ -1,0 +1,13 @@
+class_id,class_name,train_count,val_count,test_count,total_count,train_pct,val_pct,test_pct
+0,BENIGN,8400,1800,1800,12000,50.0,50.0,50.0
+1,DoS Slowloris,672,144,144,960,4.0,4.0,4.0
+2,DoS Slowhttptest,672,144,144,960,4.0,4.0,4.0
+3,DoS Hulk,1344,288,288,1920,8.0,8.0,8.0
+4,DoS GoldenEye,672,144,144,960,4.0,4.0,4.0
+5,Heartbleed,336,72,72,480,2.0,2.0,2.0
+6,FTP-Patator,840,180,180,1200,5.0,5.0,5.0
+7,SSH-Patator,840,180,180,1200,5.0,5.0,5.0
+8,Web Attack – Brute Force,672,144,144,960,4.0,4.0,4.0
+9,Infiltration,336,72,72,480,2.0,2.0,2.0
+10,PortScan,1008,216,216,1440,6.0,6.0,6.0
+11,DDoS,1008,216,216,1440,6.0,6.0,6.0

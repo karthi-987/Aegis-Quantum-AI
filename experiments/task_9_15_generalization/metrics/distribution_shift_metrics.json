@@ -1,0 +1,218 @@
+{
+  "clean": {
+    "aegis": {
+      "Accuracy": 1.0,
+      "Macro Precision": 1.0,
+      "Macro Recall": 1.0,
+      "Macro F1": 1.0,
+      "Weighted F1": 1.0,
+      "Balanced Accuracy": 1.0,
+      "MCC": 1.0,
+      "ROC-AUC": 1.0,
+      "PR-AUC": 1.0
+    },
+    "transformer": {
+      "Accuracy": 1.0,
+      "Macro Precision": 1.0,
+      "Macro Recall": 1.0,
+      "Macro F1": 1.0,
+      "Weighted F1": 1.0,
+      "Balanced Accuracy": 1.0,
+      "MCC": 1.0,
+      "ROC-AUC": 1.0,
+      "PR-AUC": 1.0
+    }
+  },
+  "noise_1pct": {
+    "aegis": {
+      "Accuracy": 1.0,
+      "Macro Precision": 1.0,
+      "Macro Recall": 1.0,
+      "Macro F1": 1.0,
+      "Weighted F1": 1.0,
+      "Balanced Accuracy": 1.0,
+      "MCC": 1.0,
+      "ROC-AUC": 1.0,
+      "PR-AUC": 1.0
+    },
+    "transformer": {
+      "Accuracy": 1.0,
+      "Macro Precision": 1.0,
+      "Macro Recall": 1.0,
+      "Macro F1": 1.0,
+      "Weighted F1": 1.0,
+      "Balanced Accuracy": 1.0,
+      "MCC": 1.0,
+      "ROC-AUC": 1.0,
+      "PR-AUC": 1.0
+    }
+  },
+  "noise_5pct": {
+    "aegis": {
+      "Accuracy": 1.0,
+      "Macro Precision": 0.9998,
+      "Macro Recall": 0.9999,
+      "Macro F1": 0.9999,
+      "Weighted F1": 1.0,
+      "Balanced Accuracy": 0.9999,
+      "MCC": 1.0,
+      "ROC-AUC": 1.0,
+      "PR-AUC": 1.0
+    },
+    "transformer": {
+      "Accuracy": 1.0,
+      "Macro Precision": 1.0,
+      "Macro Recall": 1.0,
+      "Macro F1": 1.0,
+      "Weighted F1": 1.0,
+      "Balanced Accuracy": 1.0,
+      "MCC": 1.0,
+      "ROC-AUC": 1.0,
+      "PR-AUC": 1.0
+    }
+  },
+  "noise_10pct": {
+    "aegis": {
+      "Accuracy": 1.0,
+      "Macro Precision": 1.0,
+      "Macro Recall": 1.0,
+      "Macro F1": 1.0,
+      "Weighted F1": 1.0,
+      "Balanced Accuracy": 1.0,
+      "MCC": 1.0,
+      "ROC-AUC": 1.0,
+      "PR-AUC": 1.0
+    },
+    "transformer": {
+      "Accuracy": 1.0,
+      "Macro Precision": 1.0,
+      "Macro Recall": 1.0,
+      "Macro F1": 1.0,
+      "Weighted F1": 1.0,
+      "Balanced Accuracy": 1.0,
+      "MCC": 1.0,
+      "ROC-AUC": 1.0,
+      "PR-AUC": 1.0
+    }
+  },
+  "mask_5pct": {
+    "aegis": {
+      "Accuracy": 1.0,
+      "Macro Precision": 1.0,
+      "Macro Recall": 1.0,
+      "Macro F1": 1.0,
+      "Weighted F1": 1.0,
+      "Balanced Accuracy": 1.0,
+      "MCC": 1.0,
+      "ROC-AUC": 1.0,
+      "PR-AUC": 1.0
+    },
+    "transformer": {
+      "Accuracy": 1.0,
+      "Macro Precision": 1.0,
+      "Macro Recall": 1.0,
+      "Macro F1": 1.0,
+      "Weighted F1": 1.0,
+      "Balanced Accuracy": 1.0,
+      "MCC": 1.0,
+      "ROC-AUC": 1.0,
+      "PR-AUC": 1.0
+    }
+  },
+  "mask_10pct": {
+    "aegis": {
+      "Accuracy": 0.9997,
+      "Macro Precision": 0.999,
+      "Macro Recall": 0.9983,
+      "Macro F1": 0.9986,
+      "Weighted F1": 0.9997,
+      "Balanced Accuracy": 0.9983,
+      "MCC": 0.9995,
+      "ROC-AUC": 1.0,
+      "PR-AUC": 1.0
+    },
+    "transformer": {
+      "Accuracy": 1.0,
+      "Macro Precision": 1.0,
+      "Macro Recall": 1.0,
+      "Macro F1": 1.0,
+      "Weighted F1": 1.0,
+      "Balanced Accuracy": 1.0,
+      "MCC": 1.0,
+      "ROC-AUC": 1.0,
+      "PR-AUC": 1.0
+    }
+  },
+  "mask_20pct": {
+    "aegis": {
+      "Accuracy": 0.9983,
+      "Macro Precision": 0.9938,
+      "Macro Recall": 0.9929,
+      "Macro F1": 0.9933,
+      "Weighted F1": 0.9983,
+      "Balanced Accuracy": 0.9929,
+      "MCC": 0.9973,
+      "ROC-AUC": 1.0,
+      "PR-AUC": 0.9993
+    },
+    "transformer": {
+      "Accuracy": 1.0,
+      "Macro Precision": 1.0,
+      "Macro Recall": 1.0,
+      "Macro F1": 1.0,
+      "Weighted F1": 1.0,
+      "Balanced Accuracy": 1.0,
+      "MCC": 1.0,
+      "ROC-AUC": 1.0,
+      "PR-AUC": 1.0
+    }
+  },
+  "scale_95pct": {
+    "aegis": {
+      "Accuracy": 1.0,
+      "Macro Precision": 1.0,
+      "Macro Recall": 1.0,
+      "Macro F1": 1.0,
+      "Weighted F1": 1.0,
+      "Balanced Accuracy": 1.0,
+      "MCC": 1.0,
+      "ROC-AUC": 1.0,
+      "PR-AUC": 1.0
+    },
+    "transformer": {
+      "Accuracy": 1.0,
+      "Macro Precision": 1.0,
+      "Macro Recall": 1.0,
+      "Macro F1": 1.0,
+      "Weighted F1": 1.0,
+      "Balanced Accuracy": 1.0,
+      "MCC": 1.0,
+      "ROC-AUC": 1.0,
+      "PR-AUC": 1.0
+    }
+  },
+  "scale_105pct": {
+    "aegis": {
+      "Accuracy": 1.0,
+      "Macro Precision": 1.0,
+      "Macro Recall": 1.0,
+      "Macro F1": 1.0,
+      "Weighted F1": 1.0,
+      "Balanced Accuracy": 1.0,
+      "MCC": 1.0,
+      "ROC-AUC": 1.0,
+      "PR-AUC": 1.0
+    },
+    "transformer": {
+      "Accuracy": 1.0,
+      "Macro Precision": 1.0,
+      "Macro Recall": 1.0,
+      "Macro F1": 1.0,
+      "Weighted F1": 1.0,
+      "Balanced Accuracy": 1.0,
+      "MCC": 1.0,
+      "ROC-AUC": 1.0,
+      "PR-AUC": 1.0
+    }
+  }
+}

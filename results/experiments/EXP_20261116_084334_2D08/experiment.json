@@ -1,0 +1,8 @@
+{
+    "experiment_id": "EXP_20261116_084334_2D08",
+    "timestamp": "2026-11-16T08:43:34.094118+00:00",
+    "configuration": {
+        "epochs": 1,
+        "output_dir": "C:\\Users\\Karthi\\AppData\\Local\\Temp\\pytest-of-Karthi\\pytest-3\\test_orchestrator_full_pipelin0"
+    }
+}

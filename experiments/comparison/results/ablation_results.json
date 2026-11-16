@@ -1,0 +1,86 @@
+[
+  {
+    "Ablation Component": "No Quantum",
+    "Accuracy": 0.974,
+    "Macro F1": 0.7714,
+    "ROC-AUC": 1.0,
+    "PR-AUC": 1.0,
+    "MCC": 0.9613,
+    "Macro F1 Drop": -0.2123,
+    "Accuracy Drop": -0.0924,
+    "ROC-AUC Drop": -0.0548,
+    "Importance Rank": 1
+  },
+  {
+    "Ablation Component": "No Vqc",
+    "Accuracy": 0.974,
+    "Macro F1": 0.7714,
+    "ROC-AUC": 1.0,
+    "PR-AUC": 1.0,
+    "MCC": 0.9613,
+    "Macro F1 Drop": -0.2123,
+    "Accuracy Drop": -0.0924,
+    "ROC-AUC Drop": -0.0548,
+    "Importance Rank": 2
+  },
+  {
+    "Ablation Component": "No Fusion",
+    "Accuracy": 0.974,
+    "Macro F1": 0.7714,
+    "ROC-AUC": 1.0,
+    "PR-AUC": 1.0,
+    "MCC": 0.9613,
+    "Macro F1 Drop": -0.2123,
+    "Accuracy Drop": -0.0924,
+    "ROC-AUC Drop": -0.0548,
+    "Importance Rank": 3
+  },
+  {
+    "Ablation Component": "No Attention",
+    "Accuracy": 0.974,
+    "Macro F1": 0.7714,
+    "ROC-AUC": 1.0,
+    "PR-AUC": 1.0,
+    "MCC": 0.9613,
+    "Macro F1 Drop": -0.2123,
+    "Accuracy Drop": -0.0924,
+    "ROC-AUC Drop": -0.0548,
+    "Importance Rank": 4
+  },
+  {
+    "Ablation Component": "No Transformer",
+    "Accuracy": 0.974,
+    "Macro F1": 0.7714,
+    "ROC-AUC": 0.9996,
+    "PR-AUC": 0.995,
+    "MCC": 0.9613,
+    "Macro F1 Drop": -0.2123,
+    "Accuracy Drop": -0.0924,
+    "ROC-AUC Drop": -0.0544,
+    "Importance Rank": 5
+  },
+  {
+    "Ablation Component": "Cross Entropy",
+    "Accuracy": 0.974,
+    "Macro F1": 0.7714,
+    "ROC-AUC": 1.0,
+    "PR-AUC": 1.0,
+    "MCC": 0.9613,
+    "Macro F1 Drop": -0.2123,
+    "Accuracy Drop": -0.0924,
+    "ROC-AUC Drop": -0.0548,
+    "Importance Rank": 6
+  },
+  {
+    "Ablation Component": "No Optimization",
+    "Accuracy": 0.98,
+    "Macro F1": 0.8523,
+    "ROC-AUC": 1.0,
+    "PR-AUC": 1.0,
+    "MCC": 0.9701,
+    "Macro F1 Drop": -0.2931,
+    "Accuracy Drop": -0.0984,
+    "ROC-AUC Drop": -0.0548,
+    "Importance Rank": 7
+  }
+]

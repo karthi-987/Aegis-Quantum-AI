@@ -1,0 +1,18 @@
+{
+  "Aegis Base Accuracy == 0.8816": {
+    "source": "experiments/final/run_001/metrics/final_metrics.json",
+    "status": "SUPPORTED"
+  },
+  "Aegis Base Macro F1 == 0.5592": {
+    "source": "experiments/final/run_001/metrics/final_metrics.json",
+    "status": "SUPPORTED"
+  },
+  "No Quantum Advantage Established": {
+    "source": "experiments/final_results/quantum_contribution.md",
+    "status": "SUPPORTED"
+  },
+  "Zero Data Leakage": {
+    "source": "experiments/final_validation/data_leakage_audit.json",
+    "status": "SUPPORTED"
+  }
+}

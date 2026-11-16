@@ -1,0 +1,58 @@
+{
+  "Aegis Base Accuracy": {
+    "value": 0.8816,
+    "source": "experiments/final/run_001/metrics/final_metrics.json"
+  },
+  "Aegis Base Macro F1": {
+    "value": 0.5592,
+    "source": "experiments/final/run_001/metrics/final_metrics.json"
+  },
+  "Aegis Base ROC-AUC": {
+    "value": 0.9452,
+    "source": "experiments/final/run_001/metrics/final_metrics.json"
+  },
+  "Aegis Base PR-AUC": {
+    "value": 0.6492,
+    "source": "experiments/final/run_001/metrics/final_metrics.json"
+  },
+  "Aegis Base MCC": {
+    "value": 0.8263,
+    "source": "experiments/final/run_001/metrics/final_metrics.json"
+  },
+  "Aegis Base Parameters": {
+    "value": 647234,
+    "source": "experiments/final/run_001/metrics/final_metrics.json"
+  },
+  "Aegis Small Macro F1": {
+    "value": 0.7725,
+    "source": "experiments/comparison/results/model_comparison.json"
+  },
+  "Aegis Large Macro F1": {
+    "value": 1.0,
+    "source": "experiments/comparison/results/model_comparison.json"
+  },
+  "Transformer Baseline Macro F1": {
+    "value": 1.0,
+    "source": "experiments/comparison/results/model_comparison.json"
+  },
+  "Random Forest Macro F1": {
+    "value": 0.9999,
+    "source": "experiments/comparison/results/model_comparison.json"
+  },
+  "No Quantum Ablation Macro F1": {
+    "value": 0.7714,
+    "source": "experiments/comparison/results/ablation_results.json"
+  },
+  "No Optimization Ablation Macro F1": {
+    "value": 0.8523,
+    "source": "experiments/comparison/results/ablation_results.json"
+  },
+  "Audit Status": {
+    "value": "PASS",
+    "source": "experiments/final_validation/FINAL_RESEARCH_VALIDATION_REPORT.md"
+  },
+  "Publication Verdict": {
+    "value": "PUBLICATION_READY_WITH_WARNINGS",
+    "source": "experiments/final_validation/FINAL_RESEARCH_VALIDATION_REPORT.md"
+  }
+}

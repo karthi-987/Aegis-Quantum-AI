@@ -1,0 +1,20 @@
+==========================================================================
+           AEGIS QUANTUM AI — EXPERIMENT SUMMARY REPORT                   
+==========================================================================
+Experiment ID    : EXP_20260804_183301_C50A
+Timestamp        : 2026-08-04T18:33:04.750086+00:00
+Device Name      : CPU
+PyTorch Version  : 2.13.0+cpu
+--------------------------------------------------------------------------
+TRAINING & VALIDATION PERFORMANCE:
+  Total Epochs Completed : 1
+  Best Validation Loss   : 1.6112
+  Training Time (min)    : 0.03
+--------------------------------------------------------------------------
+FINAL EVALUATION METRICS:
+  Accuracy               : 0.2667
+  Balanced Accuracy      : 0.1800
+  Macro F1-Score         : 0.1667
+  Weighted F1-Score      : 0.2556
+  MCC                    : 0.0192
+==========================================================================

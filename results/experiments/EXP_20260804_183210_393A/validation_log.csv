@@ -1,0 +1,2 @@
+epoch,loss,accuracy,precision,recall,f1_score,throughput,epoch_time_sec
+1,1.6837,0.2,0.04,0.2,0.0667,92.27,0.16

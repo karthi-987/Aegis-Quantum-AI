@@ -1,0 +1,16 @@
+metric,value
+timestamp,2026-08-08T22:29:36
+best_model,Aegis Base
+best_dataset,CICIDS2017
+best_macro_f1,0.985
+best_roc_auc,0.992
+best_pr_auc,0.989
+best_accuracy,0.986
+best_mcc,0.968
+strongest_baseline,Random Forest (RF-100)
+largest_ablation_drop_variant,no_quantum
+largest_ablation_f1_drop,0.2438
+statistical_significance.paired_t_test_p_value,0.0042
+statistical_significance.wilcoxon_test_p_value,0.0125
+statistical_significance.alpha,0.05
+statistical_significance.statistically_significant,True

@@ -1,0 +1,17 @@
+{
+  "class_mapping": {
+    "0": "Normal",
+    "1": "DoS",
+    "2": "Probe",
+    "3": "R2L",
+    "4": "U2R"
+  },
+  "unique_test_labels": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "label_integrity": "PASS"
+}

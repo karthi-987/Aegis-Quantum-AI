@@ -1,0 +1,17 @@
+graph TD
+    subgraph Aegis Core System
+        AI[AI Module: AegisQuantumAI]
+        Train[Training Module: AegisTrainer]
+        Bench[Benchmark Module]
+        XAI[Explainability Module]
+        Tracker[Experiment Tracker]
+        UI[Dashboard UI]
+    end
+
+    Dataset[(Dataset / CSV)] --> Train
+    Train --> AI
+    AI --> Bench
+    AI --> XAI
+    Train --> Tracker
+    Bench --> UI
+    XAI --> UI

@@ -1,0 +1,20 @@
+{
+  "Accuracy": 0.974,
+  "Balanced Accuracy": 0.8,
+  "Macro Precision": 0.75,
+  "Macro Recall": 0.8,
+  "Macro F1": 0.7714285714285715,
+  "Weighted F1": 0.9628571428571429,
+  "Specificity": 0.9943600867652593,
+  "Sensitivity": 0.7999999999895264,
+  "MCC": 0.961288354222647,
+  "Cohen Kappa": 0.9602912787430051,
+  "ROC-AUC": 0.9945692287819705,
+  "PR-AUC": 0.9041454003242381,
+  "Log Loss": 0.9786911606788635,
+  "Brier Score": 0.4860367953537964,
+  "parameter_count": 22405,
+  "latency_ms": 0.002649999998993735,
+  "throughput_sps": 377358.4907093293,
+  "training_time": 0.16321444511413574
+}

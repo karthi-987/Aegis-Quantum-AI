@@ -1,0 +1,6 @@
+variant,accuracy,macro_f1,weighted_f1,parameters,quantum_enabled,fusion_mechanism,delta_f1_vs_classical
+Variant A: Classical Transformer Only,0.7222,0.4876,0.664,536716,False,None,0.0
+Variant B: Quantum VQC Only,0.0217,0.0067,0.0035,484,True,None,-0.4809
+Variant C: Transformer + VQC (no RHF),0.6967,0.44,0.6218,586565,True,Concatenation,-0.0476
+Variant D: Transformer + VQC (with RHF),0.7056,0.4202,0.6214,616293,True,RHF,-0.0674
+Variant E: Complete Aegis Quantum AI,0.7686,0.5346,0.7056,648677,True,RHF,0.047

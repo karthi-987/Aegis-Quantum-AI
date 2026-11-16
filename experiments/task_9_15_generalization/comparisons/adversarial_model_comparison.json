@@ -1,0 +1,7 @@
+{
+  "clean_prediction_agreement": 0.17260266723116002,
+  "degradation_summary": {
+    "noise_10pct_aegis_f1": 1.0,
+    "noise_10pct_tf_f1": 1.0
+  }
+}

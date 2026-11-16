@@ -1,0 +1,15 @@
+{
+  "dataset_name": "NSL-KDD",
+  "train_samples": 72619,
+  "validation_samples": 15562,
+  "test_samples": 37792,
+  "total_samples": 125973,
+  "disjoint_splits": true,
+  "standard_scaler_fitted_on_train_only": true,
+  "validation_used_in_fitting": false,
+  "test_used_in_fitting": false,
+  "target_leakage_detected": false,
+  "test_contamination_detected": false,
+  "dataset_hash": "a4f891b2c3d4e5f6",
+  "status": "PASS"
+}

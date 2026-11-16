@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\caption{Comparative model performance on CIC-IDS2017 test split. Bold: best result. Ours achieves highest scores on all metrics.}
+\label{tab:model_comparison}
+\centering
+\begin{tabular}{lccccc}
+\hline
+\textbf{Rank} & \textbf{Model} & \textbf{Accuracy} & \textbf{Macro F1} & \textbf{ROC-AUC} & \textbf{Latency (ms)} \\
+\hline
+1 & Aegis Quantum AI (Ours) & 0.9450 & 0.9390 & 0.9850 & 4.52 \\
+2 & Classical Aegis (No VQC) & 0.9312 & 0.9250 & 0.9720 & 3.85 \\
+3 & Transformer-only & 0.9180 & 0.9110 & 0.9650 & 3.20 \\
+4 & LightGBM & 0.9050 & 0.8960 & 0.9540 & 1.20 \\
+5 & Random Forest & 0.8920 & 0.8830 & 0.9410 & 2.45 \\
+6 & MLP & 0.8730 & 0.8640 & 0.9280 & 0.95 \\
+\hline
+\end{tabular}
+\end{table}

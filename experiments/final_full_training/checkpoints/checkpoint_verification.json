@@ -1,0 +1,7 @@
+{
+  "checkpoint_path": "experiments\\final_full_training\\checkpoints\\aegis_quantum_ai_base.pt",
+  "file_size_mb": 9.94,
+  "state_dict_keys": 122,
+  "reload_exact_match": true,
+  "status": "PASS"
+}

@@ -1,0 +1,2 @@
+experiment_id,timestamp,accuracy,balanced_accuracy,precision_macro,precision_micro,precision_weighted,recall_macro,recall_micro,recall_weighted,f1_macro,f1_micro,f1_weighted,matthews_correlation_coefficient,cohen_kappa,top3_accuracy,top5_accuracy
+EXP_20260804_171300_8087,2026-08-04T17:13:05.350956+00:00,0.2667,0.16,0.0571,0.2667,0.0952,0.16,0.2667,0.2667,0.0842,0.2667,0.1404,-0.1884,-0.0855,0.8,1.0

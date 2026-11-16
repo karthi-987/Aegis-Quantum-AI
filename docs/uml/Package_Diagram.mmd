@@ -1,0 +1,21 @@
+graph TD
+    subgraph Package Hierarchy
+        Core[app.core]
+        AI[app.ai.model]
+        Train[app.training]
+        Bench[app.benchmark]
+        XAI[app.explainability]
+        Pipe[app.pipeline]
+        Pub[app.publication]
+        Doc[app.documentation]
+    end
+
+    AI --> Core
+    Train --> AI
+    Bench --> AI
+    XAI --> AI
+    Pipe --> Train
+    Pipe --> Bench
+    Pipe --> XAI
+    Pub --> Pipe
+    Doc --> Pub

@@ -1,0 +1,20 @@
+{
+  "os": "Windows",
+  "os_version": "10.0.26200",
+  "architecture": "AMD64",
+  "cpu": "Intel/AMD Multi-Core",
+  "cpu_cores": 24,
+  "ram_gb": 16.0,
+  "gpu": "None (CPU Execution)",
+  "gpu_vram_gb": 0.0,
+  "cuda_available": false,
+  "cuda_version": "N/A",
+  "python_version": "3.14.6",
+  "pytorch_version": "2.13.0+cpu",
+  "pennylane_version": "0.35+",
+  "numpy_version": "2.4.6",
+  "pandas_version": "3.0.5",
+  "scikit_learn_version": "1.9.0",
+  "quantum_backend": "PennyLane default.qubit (CPU Simulator)",
+  "timestamp": "2026-08-08T23:13:24Z"
+}

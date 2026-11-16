@@ -1,0 +1,18 @@
+{
+  "task_id": "Task 9.3 Controlled Comparison Experiments",
+  "total_experiments_evaluated": 16,
+  "primary_reference_model": "Aegis Base (v1.0-Base Preset)",
+  "strongest_classical_baseline": "Large",
+  "top_ranked_model": "Transformer",
+  "timestamp": "2026-08-09T17:09:31Z",
+  "metrics_evaluated": [
+    "Accuracy",
+    "Balanced Accuracy",
+    "Macro Precision",
+    "Macro Recall",
+    "Macro F1",
+    "ROC-AUC",
+    "PR-AUC",
+    "MCC"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "Classical Transformer 1.0000": "MODEL_CAPACITY_EFFECT",
+  "Aegis Large 1.0000": "MODEL_CAPACITY_EFFECT",
+  "No Optimization 0.9800": "PREPROCESSING_EFFECT",
+  "Ablation Plateau 0.9740": "PREPROCESSING_EFFECT",
+  "Aegis Base 0.8816": "VALID_RESULT"
+}

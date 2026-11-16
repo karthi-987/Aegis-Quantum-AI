@@ -1,0 +1,12 @@
+flowchart TD
+    Start([Receive Packet]) --> Scale[Scale Features]
+    Scale --> Classical[Classical Branch]
+    Scale --> Quantum[Quantum Branch]
+    Classical --> Fusion[Attention Fusion]
+    Quantum --> Fusion
+    Fusion --> Classify[Classify Logits]
+    Classify --> Decision{Threat?}
+    Decision -- Yes --> Alert[Trigger SOC Alert & XAI]
+    Decision -- No --> Log[Log Normal Event]
+    Alert --> End([Stop])
+    Log --> End

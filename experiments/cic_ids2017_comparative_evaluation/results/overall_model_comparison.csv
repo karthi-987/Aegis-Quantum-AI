@@ -1,0 +1,8 @@
+model,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1
+Aegis Quantum AI,0.7686,0.5581,0.5588,0.5346,0.7056
+Random Forest,0.7808,0.6053,0.626,0.6084,0.7519
+XGBoost,0.8017,0.6266,0.6164,0.6186,0.7626
+Multilayer Perceptron,0.7903,0.6128,0.5934,0.5935,0.7429
+GraphSAGE,0.5011,0.125,0.088,0.0644,0.3357
+GTAE-IDS,0.7883,0.5779,0.5903,0.5822,0.7344
+GraphDDoS,0.7842,0.5841,0.5807,0.5766,0.7346

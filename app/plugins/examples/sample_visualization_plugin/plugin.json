@@ -1,0 +1,10 @@
+{
+  "plugin_id": "sample_visualization_plugin",
+  "name": "Sample Visualization Plugin",
+  "author": "Aegis Deepmind Research",
+  "version": "1.0.0",
+  "description": "Renders custom threat attention charts.",
+  "category": "visualization",
+  "entry_point": "plugin.py",
+  "enabled": true
+}

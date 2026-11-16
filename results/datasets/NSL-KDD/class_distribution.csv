@@ -1,0 +1,6 @@
+class_id,class_name,train_count,val_count,test_count,train_pct,val_pct,test_pct
+0,Normal,202,47,62,51.79,52.22,51.67
+1,DoS,89,20,27,22.82,22.22,22.5
+2,Probe,45,11,14,11.54,12.22,11.67
+3,R2L,43,10,14,11.03,11.11,11.67
+4,U2R,11,2,3,2.82,2.22,2.5

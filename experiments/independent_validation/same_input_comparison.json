@@ -1,0 +1,12 @@
+{
+  "test_sample_count": 37792,
+  "models_evaluated": [
+    "Classical Transformer",
+    "Aegis Base",
+    "Aegis Large"
+  ],
+  "classical_transformer_accuracy": 1.0,
+  "aegis_base_accuracy": 0.8815622353937341,
+  "aegis_large_accuracy": 0.027995342929720574,
+  "same_input_verification": "PASS"
+}

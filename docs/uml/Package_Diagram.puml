@@ -1,0 +1,52 @@
+@startuml Package_Diagram
+package "app.core" {
+    [logging]
+    [config]
+}
+
+package "app.ai.model" {
+    [aegis_quantum_ai]
+    [classical_branch]
+    [quantum_branch]
+    [fusion_layer]
+}
+
+package "app.training" {
+    [engine]
+    [data]
+    [config as train_config]
+}
+
+package "app.benchmark" {
+    [profilers]
+    [runner]
+}
+
+package "app.explainability" {
+    [explainer]
+    [shap_lime]
+}
+
+package "app.pipeline" {
+    [research_pipeline]
+    [automation]
+}
+
+package "app.publication" {
+    [figure_generator]
+}
+
+package "app.documentation" {
+    [uml_generator]
+}
+
+"app.ai.model" ..> "app.core" : imports
+"app.training" ..> "app.ai.model" : trains
+"app.benchmark" ..> "app.ai.model" : profiles
+"app.explainability" ..> "app.ai.model" : interprets
+"app.pipeline" ..> "app.training" : orchestrates
+"app.pipeline" ..> "app.benchmark"
+"app.pipeline" ..> "app.explainability"
+"app.publication" ..> "app.pipeline"
+"app.documentation" ..> "app.publication"
+@enduml

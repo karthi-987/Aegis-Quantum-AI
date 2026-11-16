@@ -1,0 +1,27 @@
+@startuml Deployment_Diagram
+node "Research Workstation" {
+    [CLI / run_pipeline.py]
+    [Jupyter Notebook]
+}
+
+node "GPU Compute Server (NVIDIA CUDA)" {
+    [PyTorch C++ Backend]
+    [AegisTrainer Runtime]
+}
+
+node "Quantum Simulator / QPU Node" {
+    [Pennylane / Qiskit Engine]
+    [PQC State Simulator]
+}
+
+node "Cloud SOC Infrastructure" {
+    [FastAPI / REST Endpoint]
+    [Streamlit Dashboard]
+    database "PostgreSQL / MLflow Index" as DB
+}
+
+[CLI / run_pipeline.py] --> [AegisTrainer Runtime] : Trigger Pipeline
+[AegisTrainer Runtime] --> [Pennylane / Qiskit Engine] : Execute PQC
+[AegisTrainer Runtime] --> DB : Save Checkpoints
+[FastAPI / REST Endpoint] --> [Streamlit Dashboard] : Serves Predictions
+@enduml

@@ -1,0 +1,113 @@
+@startuml Class_Diagram
+skinparam classAttributeIconSize 0
+skinparam backgroundColor #FFFFFF
+skinparam class {
+    BackgroundColor #E6F2FF
+    BorderColor #1F77B4
+    ArrowColor #333333
+}
+
+package "app.ai.model" {
+    class AegisQuantumAI {
+        +config: AegisModelConfig
+        +classical_branch: nn.Module
+        +quantum_branch: nn.Module
+        +fusion_layer: ResidualHybridFusion
+        +classifier: IntelligentThreatClassifier
+        +forward(x: Tensor): Tensor
+        +parameter_count(): int
+    }
+
+    class FeatureEmbedding {
+        +input_dim: int
+        +embed_dim: int
+        +forward(x: Tensor): Tensor
+    }
+
+    class TransformerEncoder {
+        +num_layers: int
+        +num_heads: int
+        +forward(x: Tensor): Tensor
+    }
+
+    class AdaptiveFeatureCompression {
+        +compressed_dim: int
+        +forward(x: Tensor): Tensor
+    }
+
+    class QuantumFeatureEncoder {
+        +num_qubits: int
+        +forward(x: Tensor): Tensor
+    }
+
+    class VariationalQuantumCircuit {
+        +n_qubits: int
+        +n_layers: int
+        +weights: Parameter
+        +forward(x: Tensor): Tensor
+    }
+
+    class ResidualHybridFusion {
+        +fusion_dim: int
+        +forward(classical: Tensor, quantum: Tensor): Tensor
+    }
+
+    class ThreatAttentionRefinement {
+        +heads: int
+        +forward(x: Tensor): Tensor
+    }
+
+    class IntelligentThreatClassifier {
+        +num_classes: int
+        +forward(x: Tensor): Tensor
+    }
+}
+
+package "app.training" {
+    class AegisTrainer {
+        +model: AegisQuantumAI
+        +config: TrainingConfig
+        +fit(): Dict
+        +train_epoch(epoch: int): Dict
+        +validate(epoch: int): Dict
+    }
+}
+
+package "app.benchmark" {
+    class BenchmarkRunner {
+        +model: nn.Module
+        +run_all(): BenchmarkResult
+    }
+}
+
+package "app.explainability" {
+    class AegisExplainer {
+        +model: nn.Module
+        +explain(x: Tensor): Dict
+    }
+}
+
+package "app.pipeline" {
+    class ResearchPipeline {
+        +config: PipelineConfig
+        +run(workflow: str): PipelineResult
+    }
+}
+
+AegisQuantumAI *-- FeatureEmbedding
+AegisQuantumAI *-- TransformerEncoder
+AegisQuantumAI *-- AdaptiveFeatureCompression
+AegisQuantumAI *-- QuantumFeatureEncoder
+QuantumFeatureEncoder *-- VariationalQuantumCircuit
+AegisQuantumAI *-- ResidualHybridFusion
+ResidualHybridFusion *-- ThreatAttentionRefinement
+AegisQuantumAI *-- IntelligentThreatClassifier
+
+AegisTrainer o-- AegisQuantumAI
+BenchmarkRunner o-- AegisQuantumAI
+AegisExplainer o-- AegisQuantumAI
+ResearchPipeline --> AegisTrainer
+ResearchPipeline --> BenchmarkRunner
+ResearchPipeline --> AegisExplainer
+
+@enduml

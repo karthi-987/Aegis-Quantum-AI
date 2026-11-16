@@ -1,0 +1,18 @@
+sequenceDiagram
+    autonumber
+    actor R as Researcher
+    participant T as AegisTrainer
+    participant D as DataPipeline
+    participant M as AegisQuantumAI
+    participant E as ExpTracker
+
+    R->>T: fit()
+    T->>D: setup_pipeline()
+    D-->>T: DataLoaders
+    loop Each Epoch
+        T->>M: forward(batch)
+        M-->>T: logits
+        T->>T: loss.backward() & optimizer.step()
+        T->>E: log_metrics()
+    end
+    T-->>R: Training Summary

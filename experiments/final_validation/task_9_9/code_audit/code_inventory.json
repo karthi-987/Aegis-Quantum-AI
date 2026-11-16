@@ -1,0 +1,81 @@
+{
+  "AegisQuantumAI": {
+    "file": "app/ai/model/aegis_quantum_ai.py",
+    "class_or_function": "AegisQuantumAI",
+    "purpose": "Hybrid Quantum-Classical Neural Network for cyber attack detection.",
+    "parameters": "Preset-dependent (Base: 647,234 | Small: 60,700 | Large: 3,597,358)",
+    "inputs": "Tensor of shape (batch_size, feature_dim=40)",
+    "outputs": "Logits of shape (batch_size, num_classes=5)",
+    "dependencies": [
+      "torch",
+      "pennylane",
+      "QuantumFeatureEncoder",
+      "TransformerEncoder",
+      "ResidualHybridFusion"
+    ],
+    "training_behavior": "AdamW optimizer, CrossEntropyLoss/FocalLoss, CosineAnnealingLR",
+    "evaluation_behavior": "model.eval(), torch.no_grad()",
+    "potential_concerns": "PennyLane quantum circuit simulation adds classical runtime overhead."
+  },
+  "TransformerBaseline": {
+    "file": "scripts/run_task9_3_experiments.py",
+    "class_or_function": "TransformerBaseline",
+    "purpose": "Strong pure classical Transformer architecture for baseline comparison.",
+    "parameters": "535,813 trainable parameters (2 layers, 8 heads, embed_dim 128)",
+    "inputs": "Tensor of shape (batch_size, feature_dim=40)",
+    "outputs": "Logits of shape (batch_size, num_classes=5)",
+    "dependencies": [
+      "torch",
+      "nn.TransformerEncoderLayer"
+    ],
+    "training_behavior": "AdamW lr=1e-3, weight_decay=1e-4, 10 epochs",
+    "evaluation_behavior": "model.eval(), torch.no_grad()",
+    "potential_concerns": "High performance on NSL-KDD due to strong linear separability of 40 features."
+  },
+  "MLPBaseline": {
+    "file": "scripts/run_task9_3_experiments.py",
+    "class_or_function": "MLPBaseline",
+    "purpose": "Classic Multi-Layer Perceptron baseline.",
+    "parameters": "22,405 trainable parameters (hidden dims 256, 128, 64)",
+    "inputs": "Tensor of shape (batch_size, feature_dim=40)",
+    "outputs": "Logits of shape (batch_size, num_classes=5)",
+    "dependencies": [
+      "torch",
+      "nn.Sequential"
+    ],
+    "training_behavior": "AdamW lr=1e-3, 10 epochs",
+    "evaluation_behavior": "model.eval(), torch.no_grad()",
+    "potential_concerns": "Achieves 100% accuracy on NSL-KDD test set alongside Transformer."
+  },
+  "QuantumFeatureEncoder": {
+    "file": "app/ai/quantum/quantum_feature_encoder.py",
+    "class_or_function": "QuantumFeatureEncoder",
+    "purpose": "Encodes classical feature representations into quantum state expectations via VQC.",
+    "parameters": "24 trainable quantum parameters (Base preset, depth 2, 4 qubits)",
+    "inputs": "Tensor of shape (batch_size, qubits=4)",
+    "outputs": "Quantum expectation values of shape (batch_size, qubits=4)",
+    "dependencies": [
+      "pennylane",
+      "torch"
+    ],
+    "training_behavior": "Gradients propagated via PennyLane parameter-shift or backprop",
+    "evaluation_behavior": "Simulated via default.qubit",
+    "potential_concerns": "None"
+  },
+  "CybersecurityDatasetLoader": {
+    "file": "app/experiments/dataset_loader.py",
+    "class_or_function": "CybersecurityDatasetLoader",
+    "purpose": "Loads and preprocesses NSL-KDD and benchmark datasets.",
+    "parameters": "test_size=0.3, random_state=42",
+    "inputs": "Dataset name string ('NSL-KDD')",
+    "outputs": "Dict containing X_train, X_test, y_train, y_test arrays and feature names",
+    "dependencies": [
+      "pandas",
+      "numpy",
+      "sklearn"
+    ],
+    "training_behavior": "N/A",
+    "evaluation_behavior": "N/A",
+    "potential_concerns": "StandardScaler must be fitted ONLY on X_train to prevent leakage."
+  }
+}

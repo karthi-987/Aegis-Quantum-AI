@@ -1,0 +1,20 @@
+{
+  "name": "AegisSmall_ForwardLatency",
+  "warmup_iterations": 2,
+  "timed_iterations": 5,
+  "mean_ms": 71.9062,
+  "median_ms": 68.9833,
+  "std_ms": 6.3315,
+  "variance_ms": 40.0877,
+  "min_ms": 65.9617,
+  "max_ms": 80.6835,
+  "ci95_lower_ms": 64.0446,
+  "ci95_upper_ms": 79.7678,
+  "samples_ms": [
+    67.5113,
+    65.9617,
+    76.3911,
+    80.6835,
+    68.9833
+  ]
+}

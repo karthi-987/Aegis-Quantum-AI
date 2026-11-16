@@ -1,0 +1,26 @@
+{
+  "dataset_name": "NSL-KDD Unified 5-Class Benchmark",
+  "dataset_version": "Official NSL-KDD Train+ & Test+",
+  "total_samples": 125973,
+  "raw_features_count": 40,
+  "class_labels": [
+    "Normal",
+    "DoS",
+    "Probe",
+    "R2L",
+    "U2R"
+  ],
+  "target_column": "label_mapped_5class",
+  "splits": {
+    "train_size": 72619,
+    "validation_size": 15562,
+    "test_size": 37792
+  },
+  "verdict": {
+    "dataset_identity": "PASS",
+    "dataset_size": "PASS",
+    "feature_count": "PASS",
+    "label_mapping": "PASS",
+    "split_sizes": "PASS"
+  }
+}

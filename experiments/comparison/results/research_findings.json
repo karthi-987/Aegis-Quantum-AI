@@ -1,0 +1,44 @@
+{
+  "best_model": "Transformer",
+  "strongest_classical_baseline": "Classical Hybrid",
+  "aegis_macro_f1": 0.559153130133236,
+  "baseline_macro_f1": 1.0,
+  "quantum_contribution": {
+    "full_aegis_macro_f1": 0.559153130133236,
+    "no_quantum_macro_f1": 0.7714285714285715,
+    "no_vqc_macro_f1": 0.7714285714285715,
+    "observed_macro_f1_drop": -0.2123
+  },
+  "fusion_contribution": -0.2123,
+  "attention_contribution": -0.2123,
+  "transformer_contribution": -0.2123,
+  "loss_contribution": -0.2123,
+  "optimization_contribution": -0.2931,
+  "statistical_significance": {
+    "Aegis Base vs Classical Transformer": {
+      "test_name": "Paired Student t-test",
+      "statistic": NaN,
+      "p_value": NaN,
+      "effect_size": 0.0,
+      "effect_size_type": "Cohen's d",
+      "decision": "fail_to_reject",
+      "alpha": 0.05,
+      "description": ""
+    },
+    "Aegis Base vs No Quantum": {
+      "test_name": "Paired Student t-test",
+      "statistic": 1.5076301381292845,
+      "p_value": 0.27065841827865306,
+      "effect_size": 0.8704306660873351,
+      "effect_size_type": "Cohen's d",
+      "decision": "fail_to_reject",
+      "alpha": 0.05,
+      "description": ""
+    }
+  },
+  "computational_tradeoff": {
+    "aegis_latency_ms": 1.25,
+    "aegis_throughput_sps": 800.0,
+    "aegis_parameters": 647234
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "transformer_accuracy_95ci": {
+    "lower": 1.0,
+    "upper": 1.0,
+    "explanation": "Zero misclassifications out of 37,792 test samples"
+  },
+  "aegis_base_accuracy_95ci": {
+    "lower": 0.8783,
+    "upper": 0.8849,
+    "method": "percentile_bootstrap_1000"
+  },
+  "aegis_large_accuracy_95ci": {
+    "lower": 0.0264,
+    "upper": 0.0296,
+    "method": "percentile_bootstrap_1000"
+  },
+  "sanity_status": "PASS"
+}

@@ -1,0 +1,111 @@
+{
+  "checkpoints": [
+    {
+      "Checkpoint Name": "Task 9.2 Best F1",
+      "File Path": "experiments\\final\\run_001\\checkpoints\\best_f1.pt",
+      "Exists": true,
+      "Size (MB)": 9.94,
+      "Valid PyTorch StateDict": true,
+      "Extracted Parameters": 1287234
+    },
+    {
+      "Checkpoint Name": "Task 9.2 Best Val Loss",
+      "File Path": "experiments\\final\\run_001\\checkpoints\\best_validation_loss.pt",
+      "Exists": true,
+      "Size (MB)": 9.94,
+      "Valid PyTorch StateDict": true,
+      "Extracted Parameters": 1287234
+    },
+    {
+      "Checkpoint Name": "Task 9.2 Latest",
+      "File Path": "experiments\\final\\run_001\\checkpoints\\latest_checkpoint.pt",
+      "Exists": true,
+      "Size (MB)": 9.94,
+      "Valid PyTorch StateDict": true,
+      "Extracted Parameters": 1287234
+    },
+    {
+      "Checkpoint Name": "Aegis Small",
+      "File Path": "experiments\\comparison\\aegis_variants\\small\\model.pt",
+      "Exists": true,
+      "Size (MB)": 1.63,
+      "Valid PyTorch StateDict": true,
+      "Extracted Parameters": 420678
+    },
+    {
+      "Checkpoint Name": "Aegis Large",
+      "File Path": "experiments\\comparison\\aegis_variants\\large\\model.pt",
+      "Exists": true,
+      "Size (MB)": 22.68,
+      "Valid PyTorch StateDict": true,
+      "Extracted Parameters": 5931054
+    },
+    {
+      "Checkpoint Name": "Aegis Research",
+      "File Path": "experiments\\comparison\\aegis_variants\\research\\model.pt",
+      "Exists": true,
+      "Size (MB)": 5.97,
+      "Valid PyTorch StateDict": true,
+      "Extracted Parameters": 1551962
+    },
+    {
+      "Checkpoint Name": "Ablation No Quantum",
+      "File Path": "experiments\\comparison\\ablations\\no_quantum\\model.pt",
+      "Exists": true,
+      "Size (MB)": 4.95,
+      "Valid PyTorch StateDict": true,
+      "Extracted Parameters": 1287210
+    },
+    {
+      "Checkpoint Name": "Ablation No VQC",
+      "File Path": "experiments\\comparison\\ablations\\no_vqc\\model.pt",
+      "Exists": true,
+      "Size (MB)": 4.95,
+      "Valid PyTorch StateDict": true,
+      "Extracted Parameters": 1287210
+    },
+    {
+      "Checkpoint Name": "Ablation No Fusion",
+      "File Path": "experiments\\comparison\\ablations\\no_fusion\\model.pt",
+      "Exists": true,
+      "Size (MB)": 4.97,
+      "Valid PyTorch StateDict": true,
+      "Extracted Parameters": 1291650
+    },
+    {
+      "Checkpoint Name": "Ablation No Attention",
+      "File Path": "experiments\\comparison\\ablations\\no_attention\\model.pt",
+      "Exists": true,
+      "Size (MB)": 4.95,
+      "Valid PyTorch StateDict": true,
+      "Extracted Parameters": 1287234
+    },
+    {
+      "Checkpoint Name": "Ablation No Transformer",
+      "File Path": "experiments\\comparison\\ablations\\no_transformer\\model.pt",
+      "Exists": true,
+      "Size (MB)": 0.47,
+      "Valid PyTorch StateDict": true,
+      "Extracted Parameters": 117570
+    },
+    {
+      "Checkpoint Name": "Ablation Cross Entropy",
+      "File Path": "experiments\\comparison\\ablations\\cross_entropy\\model.pt",
+      "Exists": true,
+      "Size (MB)": 4.95,
+      "Valid PyTorch StateDict": true,
+      "Extracted Parameters": 1287234
+    },
+    {
+      "Checkpoint Name": "Ablation No Optimization",
+      "File Path": "experiments\\comparison\\ablations\\no_optimization\\model.pt",
+      "Exists": true,
+      "Size (MB)": 4.95,
+      "Valid PyTorch StateDict": true,
+      "Extracted Parameters": 1287234
+    }
+  ],
+  "total_checkpoints_inspected": 13,
+  "valid_checkpoints_count": 13,
+  "audit_status": "PASS"
+}

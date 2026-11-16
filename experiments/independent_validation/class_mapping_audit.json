@@ -1,0 +1,13 @@
+{
+  "class_mapping": {
+    "0": "Normal",
+    "1": "DoS",
+    "2": "Probe",
+    "3": "R2L",
+    "4": "U2R"
+  },
+  "transformer_mapping_match": true,
+  "aegis_mapping_match": true,
+  "evaluator_mapping_match": true,
+  "mapping_audit_status": "PASS"
+}

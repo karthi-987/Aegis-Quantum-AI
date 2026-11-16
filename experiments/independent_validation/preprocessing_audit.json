@@ -1,0 +1,11 @@
+{
+  "scaler": "StandardScaler",
+  "fit_split": "X_train (72,619 samples)",
+  "transform_splits": [
+    "X_val (15,562 samples)",
+    "X_test (37,792 samples)"
+  ],
+  "scaler_mean_hash": "18433941484e4f402b392cb736da5de79da8f21820c6731001560361df437647",
+  "scaler_scale_hash": "8c3c5cffeb43aa9102c0064dcec7b922896a3bd913b9fa6375b02223a87b3d6b",
+  "preprocessing_status": "PASS"
+}

@@ -1,0 +1,12 @@
+{
+  "training_samples_seen": 72619,
+  "validation_samples_seen": 15562,
+  "test_samples_evaluated": 37792,
+  "data_usage_percentage": {
+    "train": 100.0,
+    "validation": 100.0,
+    "test": 100.0
+  },
+  "subsampling_detected": false,
+  "official_result_validity": "VALID_FOR_FINAL_COMPARISON"
+}

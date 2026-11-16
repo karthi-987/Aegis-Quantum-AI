@@ -1,0 +1,3 @@
+# Appendix B — Full Experimental Data Tables
+
+Complete tabular data for all seed runs...

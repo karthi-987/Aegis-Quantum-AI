@@ -1,0 +1,68 @@
+{
+    "timestamp": "2026-08-04T19:14:47.481549+00:00",
+    "summary": {
+        "history": {
+            "train_loss": [
+                1.6267
+            ],
+            "val_loss": [
+                1.6487
+            ],
+            "train_acc": [
+                0.2333
+            ],
+            "val_acc": [
+                0.1333
+            ],
+            "learning_rate": [
+                0.0012399967836846098
+            ]
+        },
+        "best_val_loss": 1.6487,
+        "total_epochs": 1,
+        "total_elapsed_sec": 0.67,
+        "stopped_early": false,
+        "evaluation_summary": {
+            "accuracy": 0.3333333333333333,
+            "balanced_accuracy": 0.33999999999999997,
+            "precision_macro": 0.26,
+            "macro_precision": 0.26,
+            "recall_macro": 0.33999999999999997,
+            "macro_recall": 0.33999999999999997,
+            "f1_macro": 0.24945054945054945,
+            "macro_f1": 0.24945054945054945,
+            "precision_weighted": 0.29333333333333333,
+            "recall_weighted": 0.3333333333333333,
+            "f1_weighted": 0.2542124542124542,
+            "weighted_f1": 0.2542124542124542,
+            "precision_micro": 0.3333333333333333,
+            "recall_micro": 0.3333333333333333,
+            "f1_micro": 0.3333333333333333,
+            "micro_f1": 0.3333333333333333,
+            "sensitivity": 0.33999999999999997,
+            "specificity": 0.8336630036630035,
+            "matthews_correlation_coefficient": 0.2136327344609569,
+            "mcc": 0.2136327344609569,
+            "cohen_kappa": 0.16666666666666663,
+            "roc_auc": 0.7241278721278721,
+            "pr_auc": 0.39203030303030306,
+            "log_loss": 1.6052162761003568,
+            "brier_score": 0.7972577910465277,
+            "expected_calibration_error": 0.10106290578842161,
+            "ece": 0.10106290578842161,
+            "maximum_calibration_error": 0.10106290578842161,
+            "mce": 0.10106290578842161,
+            "top_3_accuracy": 0.7333333333333333,
+            "top_5_accuracy": 1.0
+        },
+        "evaluation_report_paths": {
+            "evaluation_report_json": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_191445_39F9\\reports\\evaluation\\evaluation_report.json",
+            "metrics_json": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_191445_39F9\\reports\\evaluation\\metrics.json",
+            "classification_report_txt": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_191445_39F9\\reports\\evaluation\\classification_report.txt",
+            "evaluation_summary_csv": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_191445_39F9\\reports\\evaluation\\evaluation_summary.csv",
+            "evaluation_report_md": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_191445_39F9\\reports\\evaluation\\evaluation_report.md",
+            "evaluation_report_html": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_191445_39F9\\reports\\evaluation\\evaluation_report.html",
+            "publication_table_tex": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\experiments\\EXP_20260804_191445_39F9\\reports\\evaluation\\publication_table.tex"
+        }
+    }
+}

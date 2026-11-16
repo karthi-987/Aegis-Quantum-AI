@@ -1,0 +1,23 @@
+@startuml Activity_Inference
+start
+:Receive Live Network Packet;
+:Extract 40 Traffic Features;
+:Apply MinMax / Standard Scaler;
+
+fork
+    :Pass to Classical Dense Branch;
+fork again
+    :Pass to Quantum PQC Branch;
+end fork
+
+:Execute Residual Attention Fusion;
+:Softmax Classification Logits;
+
+if (Threat Detected?) then (yes)
+    :Trigger High-Priority SOC Alert;
+    :Generate SHAP/LIME Explanation;
+else (no)
+    :Log Normal Packet Event;
+endif
+stop
+@enduml

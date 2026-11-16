@@ -1,0 +1,6 @@
+class_id,class_name,train_count,val_count,test_count,train_pct,val_pct,test_pct
+0,Normal,124,29,39,31.79,32.22,32.5
+1,Generic,85,20,26,21.79,22.22,21.67
+2,Exploits,76,17,23,19.49,18.89,19.17
+3,Fuzzers,53,12,16,13.59,13.33,13.33
+4,DoS,52,12,16,13.33,13.33,13.33

@@ -1,0 +1,125 @@
+{
+  "dataset_id": "DS_20260804_007",
+  "pipeline_version": "1.0.0",
+  "preprocessing_date": "2026-08-04T12:57:43.672116+00:00",
+  "processing_time_ms": 38.71,
+  "rows_before": 120,
+  "rows_after": 7,
+  "columns_before": 6,
+  "columns_after": 6,
+  "missing_values_report": {
+    "numeric_strategy": "mean",
+    "categorical_strategy": "most_frequent",
+    "columns_imputed": [
+      {
+        "column": "sepal_length",
+        "strategy": "mean",
+        "fill_value": 5.685714
+      }
+    ],
+    "rows_dropped": 0,
+    "total_missing_before": 0
+  },
+  "duplicates_report": {
+    "duplicates_found": 113,
+    "rows_removed": 113,
+    "rows_after": 7,
+    "keep_strategy": "first"
+  },
+  "data_types_report": {
+    "total_conversions": 0,
+    "conversions": []
+  },
+  "encoding_report": {
+    "method": "label",
+    "columns_encoded": [
+      "species",
+      "is_rare"
+    ]
+  },
+  "scaling_report": {
+    "method": "standard",
+    "columns_scaled": [
+      "sepal_length",
+      "sepal_width",
+      "petal_length",
+      "petal_width",
+      "species",
+      "is_rare"
+    ]
+  },
+  "outlier_report": {
+    "method": "iqr",
+    "action": "clip",
+    "threshold": 1.5,
+    "outlier_counts": {
+      "sepal_length": 0,
+      "sepal_width": 0,
+      "petal_length": 0,
+      "petal_width": 0,
+      "species": 0,
+      "is_rare": 0
+    },
+    "total_outlier_rows": 0
+  },
+  "feature_selection_report": null,
+  "split_report": {
+    "total_rows": 7,
+    "train_rows": 4,
+    "val_rows": 1,
+    "test_rows": 2,
+    "train_ratio": 0.5714,
+    "val_ratio": 0.1429,
+    "test_ratio": 0.2857,
+    "random_seed": 42,
+    "stratified": false,
+    "stratify_column": null
+  },
+  "output_paths": {
+    "processed_dataset": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\datasets\\processed\\DS_20260804_007\\processed_dataset.csv",
+    "training_set": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\datasets\\processed\\DS_20260804_007\\training.csv",
+    "validation_set": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\datasets\\processed\\DS_20260804_007\\validation.csv",
+    "test_set": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\datasets\\processed\\DS_20260804_007\\testing.csv",
+    "artifacts_dir": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\datasets\\processed\\DS_20260804_007\\artifacts",
+    "report": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\datasets\\reports\\DS_20260804_007_preprocessing_report.json"
+  },
+  "pipeline_config": {
+    "missing_values": {
+      "numeric_strategy": "mean",
+      "categorical_strategy": "most_frequent",
+      "numeric_fill_value": 0.0,
+      "categorical_fill_value": "missing"
+    },
+    "duplicates": {
+      "keep": "first"
+    },
+    "encoding": {
+      "method": "label",
+      "columns": []
+    },
+    "scaling": {
+      "method": "standard",
+      "columns": []
+    },
+    "outliers": {
+      "enabled": true,
+      "method": "iqr",
+      "action": "clip",
+      "threshold": 1.5
+    },
+    "feature_selection": {
+      "enabled": false,
+      "method": "variance",
+      "variance_threshold": 0.0,
+      "correlation_threshold": 0.95,
+      "manual_columns": []
+    },
+    "split": {
+      "train_ratio": 0.7,
+      "val_ratio": 0.15,
+      "test_ratio": 0.15,
+      "random_seed": 42,
+      "stratify": false
+    }
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "Metric": "Accuracy",
+    "Value": 0.8815,
+    "95% CI": "[0.8784, 0.8850]"
+  },
+  {
+    "Metric": "Balanced Accuracy",
+    "Value": 0.6,
+    "95% CI": "[0.6000, 0.6000]"
+  },
+  {
+    "Metric": "Macro Precision",
+    "Value": 0.5321,
+    "95% CI": "[0.5304, 0.5337]"
+  },
+  {
+    "Metric": "Macro Recall",
+    "Value": 0.6,
+    "95% CI": "[0.6000, 0.6000]"
+  },
+  {
+    "Metric": "Macro F1",
+    "Value": 0.5591,
+    "95% CI": "[0.5579, 0.5603]"
+  },
+  {
+    "Metric": "ROC-AUC",
+    "Value": 0.9452,
+    "95% CI": "[0.9422, 0.9482]"
+  },
+  {
+    "Metric": "PR-AUC",
+    "Value": 0.6492,
+    "95% CI": "[0.6452, 0.6532]"
+  },
+  {
+    "Metric": "MCC",
+    "Value": 0.8261,
+    "95% CI": "[0.8225, 0.8305]"
+  }
+]

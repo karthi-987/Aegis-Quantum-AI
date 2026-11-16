@@ -1,0 +1,58 @@
+{
+  "Aegis Base": {
+    "Transformer": "ACTIVE",
+    "Attention": "ACTIVE",
+    "Quantum": "ACTIVE",
+    "Fusion": "ACTIVE",
+    "Classifier": "ACTIVE"
+  },
+  "No Quantum": {
+    "Transformer": "ACTIVE",
+    "Attention": "ACTIVE",
+    "Quantum": "BYPASSED",
+    "Fusion": "BYPASSED",
+    "Classifier": "ACTIVE"
+  },
+  "No VQC": {
+    "Transformer": "ACTIVE",
+    "Attention": "ACTIVE",
+    "Quantum": "BYPASSED (Linear Only)",
+    "Fusion": "ACTIVE",
+    "Classifier": "ACTIVE"
+  },
+  "No Fusion": {
+    "Transformer": "ACTIVE",
+    "Attention": "ACTIVE",
+    "Quantum": "ACTIVE",
+    "Fusion": "BYPASSED (Concat)",
+    "Classifier": "ACTIVE"
+  },
+  "No Attention": {
+    "Transformer": "ACTIVE",
+    "Attention": "BYPASSED",
+    "Quantum": "ACTIVE",
+    "Fusion": "ACTIVE",
+    "Classifier": "ACTIVE"
+  },
+  "No Transformer": {
+    "Transformer": "BYPASSED",
+    "Attention": "ACTIVE",
+    "Quantum": "ACTIVE",
+    "Fusion": "ACTIVE",
+    "Classifier": "ACTIVE"
+  },
+  "Cross Entropy": {
+    "Transformer": "ACTIVE",
+    "Attention": "ACTIVE",
+    "Quantum": "ACTIVE",
+    "Fusion": "ACTIVE",
+    "Classifier": "ACTIVE (CE Loss)"
+  },
+  "No Optimization": {
+    "Transformer": "ACTIVE (Un-trained)",
+    "Attention": "ACTIVE",
+    "Quantum": "ACTIVE",
+    "Fusion": "ACTIVE",
+    "Classifier": "ACTIVE"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "split": "test",
+  "n_samples": 150,
+  "n_classes": 5,
+  "class_names": [
+    "Normal",
+    "DoS/DDoS",
+    "Probe",
+    "R2L",
+    "U2R"
+  ],
+  "accuracy": 0.86,
+  "csv_path": "C:\\Users\\Karthi\\Desktop\\Quantum_Computing_Project\\results\\experiments\\NSL-KDD\\large\\seed_42\\predictions_test.csv"
+}

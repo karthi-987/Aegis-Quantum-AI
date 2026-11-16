@@ -1,0 +1,23 @@
+{
+  "scaling_fit_strictly_on_train": true,
+  "encoder_fit_strictly_on_train": true,
+  "feature_selection_uses_test_labels": false,
+  "class_weights_from_train_only": true,
+  "balanced_samplers_from_train_only": true,
+  "test_data_used_in_optimization": false,
+  "validation_data_used_for_final_test_metrics": false,
+  "preprocessing_includes_test_statistics": false,
+  "train_val_overlap_count": 0,
+  "train_test_overlap_count": 0,
+  "val_test_overlap_count": 0,
+  "train_val_overlap_pct": 0.0,
+  "train_test_overlap_pct": 0.0,
+  "val_test_overlap_pct": 0.0,
+  "dataset_split_sizes": {
+    "train": 72619,
+    "validation": 15562,
+    "test": 37792,
+    "total": 125973
+  },
+  "audit_status": "PASS"
+}

@@ -1,0 +1,12 @@
+flowchart TD
+    Start([Start Training]) --> Load[Load & Preprocess Data]
+    Load --> Dataloader[Build DataLoaders]
+    Dataloader --> Init[Initialize AegisQuantumAI]
+    Init --> Batch[Fetch Batch]
+    Batch --> Forward[Classical & PQC Forward Pass]
+    Forward --> Fusion[Residual Attention Fusion]
+    Fusion --> Loss[Compute Loss & Backprop]
+    Loss --> Check{Epochs Left?}
+    Check -- Yes --> Batch
+    Check -- No --> Eval[Evaluate Best Checkpoint]
+    Eval --> End([End Training])

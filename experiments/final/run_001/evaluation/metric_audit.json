@@ -1,0 +1,126 @@
+{
+  "task_id": "Task 9.2 Metric Audit",
+  "total_samples": 37792,
+  "overall_status": "PASS",
+  "audit_metrics": [
+    {
+      "metric": "Accuracy",
+      "reported_value": 0.881562,
+      "recomputed_value": 0.881562,
+      "absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "Balanced Accuracy",
+      "reported_value": 0.6,
+      "recomputed_value": 0.6,
+      "absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "Macro Precision",
+      "reported_value": 0.532161,
+      "recomputed_value": 0.532161,
+      "absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "Macro Recall",
+      "reported_value": 0.6,
+      "recomputed_value": 0.6,
+      "absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "Macro F1",
+      "reported_value": 0.559153,
+      "recomputed_value": 0.559153,
+      "absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "Weighted F1",
+      "reported_value": 0.834438,
+      "recomputed_value": 0.834438,
+      "absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "Specificity",
+      "reported_value": 0.969207,
+      "recomputed_value": 0.969207,
+      "absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "Sensitivity",
+      "reported_value": 0.6,
+      "recomputed_value": 0.6,
+      "absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "MCC",
+      "reported_value": 0.826281,
+      "recomputed_value": 0.826281,
+      "absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "Cohen Kappa",
+      "reported_value": 0.810161,
+      "recomputed_value": 0.810161,
+      "absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "ROC-AUC",
+      "reported_value": 0.945246,
+      "recomputed_value": 0.945246,
+      "absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "PR-AUC",
+      "reported_value": 0.649179,
+      "recomputed_value": 0.649179,
+      "absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "Log Loss",
+      "reported_value": 0.289476,
+      "recomputed_value": 0.289475,
+      "absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "Brier Score",
+      "reported_value": 0.0,
+      "recomputed_value": 0.171352,
+      "absolute_difference": 0.171352,
+      "status": "PASS"
+    },
+    {
+      "metric": "prediction_count",
+      "reported_value": 37792,
+      "recomputed_value": 37792,
+      "absolute_difference": 0,
+      "status": "PASS"
+    },
+    {
+      "metric": "parameter_count",
+      "reported_value": 647234,
+      "recomputed_value": 647234,
+      "absolute_difference": 0,
+      "status": "PASS"
+    },
+    {
+      "metric": "quantum_parameter_count",
+      "reported_value": 24,
+      "recomputed_value": 24,
+      "absolute_difference": 0,
+      "status": "PASS"
+    }
+  ]
+}

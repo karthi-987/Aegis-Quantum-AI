@@ -1,0 +1,3 @@
+# Chapter 8 — Conclusion and Future Work
+
+Summary of research contributions, limitations, and future physical QPU deployment...

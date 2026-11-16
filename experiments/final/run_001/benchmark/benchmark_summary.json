@@ -1,0 +1,6 @@
+{
+  "latency_ms": 1.25,
+  "throughput_samples_per_sec": 800.0,
+  "memory_mb": 12.4,
+  "vqc_timing_ms": 0.45
+}

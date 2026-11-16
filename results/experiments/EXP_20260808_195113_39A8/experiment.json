@@ -1,0 +1,9 @@
+{
+    "experiment_id": "EXP_20260808_195113_39A8",
+    "timestamp": "2026-08-08T19:51:13.764432+00:00",
+    "configuration": {
+        "output_dir": "results",
+        "epochs": 1,
+        "device": "cpu"
+    }
+}

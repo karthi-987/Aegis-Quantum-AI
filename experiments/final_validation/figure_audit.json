@@ -1,0 +1,61 @@
+{
+  "figures": [
+    {
+      "Figure Filename": "model_accuracy_comparison.png",
+      "File Exists": true,
+      "Size (KB)": 33.7,
+      "Status": "VALID"
+    },
+    {
+      "Figure Filename": "model_macro_f1_comparison.png",
+      "File Exists": true,
+      "Size (KB)": 32.8,
+      "Status": "VALID"
+    },
+    {
+      "Figure Filename": "model_roc_auc_comparison.png",
+      "File Exists": true,
+      "Size (KB)": 34.73,
+      "Status": "VALID"
+    },
+    {
+      "Figure Filename": "model_pr_auc_comparison.png",
+      "File Exists": true,
+      "Size (KB)": 33.78,
+      "Status": "VALID"
+    },
+    {
+      "Figure Filename": "ablation_macro_f1_drop.png",
+      "File Exists": true,
+      "Size (KB)": 26.32,
+      "Status": "VALID"
+    },
+    {
+      "Figure Filename": "parameter_comparison.png",
+      "File Exists": true,
+      "Size (KB)": 31.32,
+      "Status": "VALID"
+    },
+    {
+      "Figure Filename": "inference_latency_comparison.png",
+      "File Exists": true,
+      "Size (KB)": 32.2,
+      "Status": "VALID"
+    },
+    {
+      "Figure Filename": "throughput_comparison.png",
+      "File Exists": true,
+      "Size (KB)": 35.14,
+      "Status": "VALID"
+    },
+    {
+      "Figure Filename": "quantum_contribution.png",
+      "File Exists": true,
+      "Size (KB)": 16.43,
+      "Status": "VALID"
+    }
+  ],
+  "total_required": 9,
+  "valid_count": 9,
+  "audit_status": "PASS"
+}

@@ -1,0 +1,10 @@
+{
+  "plugin_id": "sample_dataset_plugin",
+  "name": "Sample Dataset Plugin",
+  "author": "Aegis Deepmind Research",
+  "version": "1.0.0",
+  "description": "Loads custom cybersecurity threat dataset.",
+  "category": "dataset",
+  "entry_point": "plugin.py",
+  "enabled": true
+}

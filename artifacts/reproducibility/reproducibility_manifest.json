@@ -1,0 +1,20 @@
+{
+  "experiment_id": "EXP_FREEZE_AEGIS_V1_B266EC8B",
+  "experiment_config": "configs/final_experiment.yaml",
+  "dataset_profile": "artifacts/reproducibility/dataset_profile.json",
+  "environment": "artifacts/reproducibility/environment_info.json",
+  "random_seed": 42,
+  "git_commit": "UNKNOWN",
+  "git_branch": "master",
+  "repository_dirty": true,
+  "python_version": "3.14.6",
+  "pytorch_version": "2.13.0+cpu",
+  "pennylane_version": "0.35+",
+  "created_at": "2026-08-08T23:13:24Z",
+  "configuration_hash": "b630712f49ee027cca15a92b8cad0751c52bb3d902f00ab229395f262382ce4e",
+  "file_hashes": {
+    "configs/final_experiment.yaml": "b266ec8b44f4c842aaea486573294d101cdd6d07b28079ae0aa096f555437edd",
+    "dataset_profile.json": "579cdd21afc044559647610c7c32a75108dec3c436d2538e4e30ddafd96b906c",
+    "environment_info.json": "48f701f30a415b195c86c338670f81ec13139b25e9cdb8951682c3f5047352f8"
+  }
+}

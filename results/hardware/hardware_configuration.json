@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-08-09T01:15:02",
+  "operating_system": {
+    "system": "Windows",
+    "release": "11",
+    "version": "10.0.26200",
+    "node": "DESKTOP-AJ3SKK9"
+  },
+  "cpu": {
+    "model": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "physical_cores": 24,
+    "logical_cores": 24,
+    "architecture": "AMD64"
+  },
+  "ram": {
+    "total_gb": 33.69,
+    "available_gb": 18.69,
+    "used_gb": 15.0,
+    "percent_used": 44.5
+  },
+  "gpu": {
+    "cuda_available": false,
+    "cuda_version": "N/A",
+    "gpu_count": 0,
+    "gpus": [],
+    "selected_device": "cpu"
+  },
+  "disk": {
+    "total_gb": 1462.41,
+    "used_gb": 853.25,
+    "free_gb": 609.16
+  },
+  "software": {
+    "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+    "pytorch": "2.13.0+cpu",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.0",
+    "pennylane": "0.45.1",
+    "pandas": "3.0.5"
+  },
+  "compute_device": "cpu"
+}
